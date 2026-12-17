@@ -1,61 +1,56 @@
-#!/bin/bash
+#!/usr/bin/env bash
+# Tajima's D across the MCHR2 region, per 1000 Genomes population.
+# Produces all_tajima.txt: tab-delimited, one column per population,
+# joined on window start.
+set -euo pipefail
 
-# --- Configuration ---
 VCF_FILE="../../Basic_data/1000g/chr6_MCHR2_5mb.vcf"
 SAMPLE_PANEL="../../Basic_data/1000g/integrated_call_samples_v3.20130502.ALL.panel"
 OUTPUT_DIR="tajima_d_results"
-WINDOW_SIZE="10000" # Window size in bp for Tajima's D
-OUTPUT_PLOT="TajimaD_plot.png"
+WINDOW_SIZE=10000                      # bp, per-window Tajima's D
+REGION_START=98420000                  # hg38; region retained for plotting
+REGION_END=101420000
+POPULATIONS=(CEU CHB PJL PEL YRI)      # European, Han Chinese, Punjabi, Peruvian, Yoruba
 
-# --- Populations to Analyze ---
-POPULATIONS=("CEU" "YRI" "CHB" "PJL" "PEL") # Europeans, Yorubans, Chinese Han, Punjabi, American (Lima Peru)
-
-# --- Create Output Directory ---
 mkdir -p "$OUTPUT_DIR"
 
-# --- Function to Get Sample IDs for a Population ---
-get_samples_for_pop() {
-  local pop="$1"
-  awk -v pop="$pop" '$2 == pop {print $1}' "$SAMPLE_PANEL"
-}
+for POP in "${POPULATIONS[@]}"; do
+  echo "Processing $POP"
+  # one sample ID per line - bcftools -S requires this, not a comma-separated list
+  awk -v pop="$POP" '$2 == pop {print $1}' "$SAMPLE_PANEL" > "$OUTPUT_DIR/${POP}_samples.txt"
+  echo "  $(wc -l < "$OUTPUT_DIR/${POP}_samples.txt") samples"
 
-# --- Main Loop ---
-for i in "${!POPULATIONS[@]}"; do
-  POP="${POPULATIONS[$i]}"
-  echo "Processing population: $POP"
+  bcftools view -S "$OUTPUT_DIR/${POP}_samples.txt" "$VCF_FILE" \
+    -Oz -o "$OUTPUT_DIR/${POP}_chr6.vcf.gz"
 
-  # Get sample IDs for this population
-  SAMPLES=$(get_samples_for_pop "$POP")
-  SAMPLES_STR=$(IFS=, ; echo "$SAMPLES") # Convert array to comma-separated string
-
-  # Save sample IDs to a file
-  echo "$SAMPLES_STR" > "$OUTPUT_DIR/${POP}_samples.txt"
-
-  # Subset the VCF
-  echo "  Subsetting VCF..."
-  bcftools view -S "$OUTPUT_DIR/${POP}_samples.txt" "$VCF_FILE" -Oz -o "$OUTPUT_DIR/${POP}_chr6.vcf.gz"
-
-  # Run Tajima's D
-  echo "  Calculating Tajima's D..."
-  vcftools --gzvcf "$OUTPUT_DIR/${POP}_chr6.vcf.gz" --TajimaD "$WINDOW_SIZE" --out "$OUTPUT_DIR/${POP}_Tajima"
-
-  echo "Finished processing population: $POP"
+  vcftools --gzvcf "$OUTPUT_DIR/${POP}_chr6.vcf.gz" \
+    --TajimaD "$WINDOW_SIZE" --out "$OUTPUT_DIR/${POP}_Tajima"
 done
 
-# --- Extract Tajima's D Values and Create a Combined File ---
-echo "Creating combined data file..."
+echo "Merging populations on window start"
+python3 - "$OUTPUT_DIR" "$REGION_START" "$REGION_END" "${POPULATIONS[@]}" <<'PY'
+import sys, csv
+outdir, start, end, *pops = sys.argv[1:]
+start, end = int(start), int(end)
 
-# Create an empty header file
-echo "pos,CEU,YRI,CHB,MXL,PEL" > all_tajima.txt
+cols = {}
+chrom = {}
+for p in pops:
+    with open(f"{outdir}/{p}_Tajima.Tajima.D") as fh:
+        r = csv.DictReader(fh, delimiter="\t")
+        for row in r:
+            b = int(row["BIN_START"])
+            if not (start <= b <= end):
+                continue
+            chrom[b] = row["CHROM"]
+            cols.setdefault(b, {})[p] = row["TajimaD"]
 
-# Loop through populations and extract Tajima's D values
-for i in "${!POPULATIONS[@]}"; do
-  POP="${POPULATIONS[$i]}"
-  echo "  Extracting data for $POP..."
-  awk 'NR>1 {print $2}' "$OUTPUT_DIR/${POP}_Tajima.Tajima.D" | sed "s/^/${POP}/" | awk -F, '{print $1","$2","$3","$4","$5","$6}' >> all_tajima.txt
-done
+with open("all_tajima.txt", "w", newline="") as out:
+    w = csv.writer(out, delimiter="\t")
+    w.writerow(["CHROM", "BIN_START"] + pops)
+    for b in sorted(cols):
+        w.writerow([chrom[b], b] + [cols[b].get(p, "NA") for p in pops])
+print(f"wrote all_tajima.txt ({len(cols)} windows, {len(pops)} populations)")
+PY
 
-# Add a header row
-sed -i '1i \pos,CEU,YRI,CHB,MXL,PEL' all_tajima.txt
-
-echo "Done!"
+echo "Done."
