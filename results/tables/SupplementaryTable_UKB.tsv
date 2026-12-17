@@ -1,0 +1,1420 @@
+Category	Phenotype	Trait type	N cases	N controls	N total	Effective N	Effect allele freq	Allele count	Case allele freq	Control allele freq	Imputation quality	Effect (beta or logOR)	SE	P	Min detectable effect (80% power)
+respiratory	Asthma	binary	26167	373887	400054	97822	6.8e-05	54	0.00017	6.1e-05	NA	3.5	0.98	0.00043	OR 4.46
+genitourinary	Vascular disorders of kidney/hypertrophy	binary	80	395834	395914	320	7e-05	55	0.0063	6.9e-05	NA	210.0	60.0	0.00067	OR 153753724876.09
+circulatory system	Atherosclerosis of renal artery	binary	113	398705	398818	452	6.9e-05	55	0.0044	6.7e-05	NA	140.0	44.0	0.001	OR 3026974983.08
+genitourinary	Nephritis and nephropathy without mention of glomerulonephritis	binary	246	395834	396080	983	7e-05	55	0.0023	6.9e-05	NA	76.0	24.0	0.0013	OR 2403272.40
+genitourinary	Nephritis and nephropathy with pathological lesion	binary	252	395835	396087	1007	7e-05	55	0.0022	6.9e-05	NA	74.0	23.0	0.0014	OR 2015724.55
+sense organs	Otitis media	binary	1763	403147	404910	7021	6.9e-05	56	0.0006	6.7e-05	NA	16.0	5.1	0.0015	OR 254.22
+infectious diseases	E. coli	binary	2728	392083	394811	10837	7e-05	55	0.00046	6.7e-05	NA	12.0	3.7	0.0016	OR 83.59
+sense organs	Otitis media and Eustachian tube disorders	binary	2150	403146	405296	8554	6.9e-05	56	0.00051	6.7e-05	NA	14.0	4.5	0.0018	OR 151.03
+genitourinary	Erectile dysfunction [ED]	binary	277	167467	167744	1106	5.9e-05	20	0.0019	5.6e-05	NA	66.0	22.0	0.0026	OR 3573650.90
+congenital anomalies	Congenital anomalies of urinary system	binary	839	405003	405842	3349	6.9e-05	56	0.00086	6.8e-05	NA	27.0	8.9	0.0026	OR 3037.92
+genitourinary	Other inflammatory disorders of male genital organs	binary	302	169005	169307	1206	5.8e-05	20	0.0017	5.5e-05	NA	64.0	22.0	0.0029	OR 2139462.06
+digestive	Sialolithiasis	binary	312	401593	401905	1247	6.8e-05	55	0.0016	6.7e-05	NA	54.0	18.0	0.0034	OR 561067.50
+endocrine/metabolic	Proteinuria	binary	337	406470	406807	1347	6.9e-05	56	0.0015	6.8e-05	NA	51.0	18.0	0.0037	OR 310155.26
+circulatory system	Giant cell arteritis	binary	386	398702	399088	1543	6.9e-05	55	0.0014	6.7e-05	NA	38.0	13.0	0.0039	OR 135379.14
+respiratory	Bronchitis	binary	625	373884	374509	2496	6.2e-05	46	0.00089	6.1e-05	NA	36.0	13.0	0.004	OR 18022.24
+genitourinary	Kidney replaced by transpant	binary	367	395835	396202	1467	7e-05	55	0.0014	6.9e-05	NA	46.0	16.0	0.004	OR 167833.39
+symptoms	Nonspecific findings on examination of blood	binary	150	400616	400766	600	6.9e-05	55	0.0027	6.8e-05	NA	87.0	30.0	0.004	OR 169587880.68
+digestive	Atrophic gastritis	binary	368	376447	376815	1471	6.7e-05	50	0.0013	6.6e-05	NA	43.0	15.0	0.0051	OR 215495.15
+symptoms	Neuralgia, neuritis, and radiculitis NOS	binary	1168	403747	404915	4659	6.9e-05	56	0.00063	6.8e-05	NA	17.0	6.2	0.0051	OR 897.07
+congenital anomalies	Cystic kidney disease	binary	428	405002	405430	1710	6.9e-05	56	0.0012	6.8e-05	NA	37.0	13.0	0.0055	OR 74728.43
+digestive	Diseases of the oral soft tissues, excluding lesions specific for gingiva and tongue	binary	3875	401592	405467	15352	7e-05	57	0.0003	6.7e-05	NA	7.9	2.9	0.0059	OR 41.20
+genitourinary	Renal dialysis	binary	495	395832	396327	1978	7e-05	55	0.001	6.9e-05	NA	34.0	12.0	0.0064	OR 31595.81
+hematopoietic	Iron deficiency anemia secondary to blood loss (chronic)	binary	451	388396	388847	1802	6.9e-05	54	0.0011	6.7e-05	NA	31.0	12.0	0.0067	OR 55954.99
+congenital anomalies	Genitourinary congenital anomalies	binary	1529	405004	406533	6093	6.9e-05	56	0.00049	6.8e-05	NA	14.0	5.2	0.0071	OR 381.89
+congenital anomalies	Congenital anomalies of face and neck	binary	302	406848	407150	1207	6.9e-05	56	0.0014	6.8e-05	NA	45.0	17.0	0.0073	OR 632159.59
+injuries & poisonings	Intracranial hemorrhage (injury)	binary	521	403783	404304	2081	7e-05	57	0.00096	6.8e-05	NA	30.0	11.0	0.0073	OR 24322.32
+digestive	Personal history of diseases of digestive system	binary	15316	333367	348683	58573	7e-05	49	0.00017	6.5e-05	NA	3.1	1.2	0.0079	OR 6.71
+neurological	Other paralytic syndromes	binary	657	393433	394090	2624	6.9e-05	54	0.0008	6.8e-05	NA	25.0	9.4	0.0081	OR 8604.04
+sense organs	Retinal vascular changes and abnomalities	binary	846	395156	396002	3377	7e-05	55	0.00069	6.9e-05	NA	20.0	7.4	0.0087	OR 2775.86
+hematopoietic	Anemia of chronic disease	binary	698	388394	389092	2787	6.9e-05	54	0.00073	6.7e-05	NA	21.0	8.2	0.011	OR 6571.06
+circulatory system	Polyarteritis nodosa and allied conditions	binary	822	398703	399525	3281	6.9e-05	55	0.00067	6.7e-05	NA	18.0	7.2	0.011	OR 3299.03
+respiratory	Voice disturbance	binary	1078	388553	389631	4300	6.7e-05	52	0.00053	6.6e-05	NA	17.0	6.6	0.011	OR 1315.13
+mental disorders	Agorophobia, social phobia, and panic disorder	binary	707	363984	364691	2823	6.7e-05	49	0.00071	6.6e-05	NA	19.0	7.7	0.013	OR 7075.11
+respiratory	Other dyspnea	binary	912	398129	399041	3640	7e-05	56	0.00059	6.8e-05	NA	18.0	7.0	0.013	OR 2073.53
+digestive	Functional digestive disorders	binary	21937	333366	355303	82330	7e-05	50	0.00014	6.5e-05	NA	2.3	0.93	0.013	OR 4.98
+infectious diseases	Gram negative septicemia	binary	848	392085	392933	3385	6.8e-05	53	0.0006	6.7e-05	NA	18.0	7.2	0.014	OR 3087.32
+respiratory	Chronic airway obstruction	binary	10516	373881	384397	40913	6.3e-05	48	0.00016	6.1e-05	NA	3.9	1.6	0.014	OR 11.03
+endocrine/metabolic	Hyperpotassemia	binary	968	399785	400753	3863	7e-05	56	0.00054	6.9e-05	NA	16.0	6.6	0.015	OR 1657.88
+genitourinary	Mucous polyp of cervix	binary	3443	207568	211011	13547	8e-05	34	0.0003	7.6e-05	NA	5.8	2.4	0.016	OR 40.56
+neoplasms	Malignant neoplasm of kidney, except pelvis	binary	1032	403024	404056	4117	6.9e-05	56	0.0005	6.8e-05	NA	15.0	6.3	0.017	OR 1383.10
+circulatory system	Hypertensive chronic kidney disease	binary	1541	328788	330329	6135	6.5e-05	43	0.00036	6.3e-05	NA	14.0	5.7	0.017	OR 447.74
+genitourinary	Chronic glomerulonephritis, NOS	binary	877	395835	396712	3500	7e-05	56	0.00057	6.9e-05	NA	15.0	6.4	0.017	OR 2410.56
+neoplasms	Cancer of kidney and renal pelvis	binary	1072	403023	404095	4277	6.9e-05	56	0.00049	6.8e-05	NA	14.0	6.1	0.018	OR 1207.40
+circulatory system	Hypertensive heart and/or renal disease	binary	1895	328789	330684	7537	6.5e-05	43	0.00032	6.3e-05	NA	12.0	5.0	0.018	OR 246.55
+symptoms	Cervicalgia	binary	1791	405411	407202	7132	6.9e-05	56	0.00036	6.8e-05	NA	9.4	4.0	0.02	OR 243.44
+mental disorders	Altered mental status	binary	2178	400600	402778	8665	7e-05	56	0.00032	6.8e-05	NA	8.4	3.6	0.021	OR 141.12
+musculoskeletal	Rheumatism, unspecified and fibrositis	binary	1006	377182	378188	4013	6.9e-05	52	0.00052	6.8e-05	NA	12.0	5.3	0.021	OR 1518.28
+genitourinary	Glomerulonephritis	binary	1053	395835	396888	4201	7e-05	56	0.00048	6.9e-05	NA	13.0	5.5	0.022	OR 1222.48
+musculoskeletal	Degeneration of intervertebral disc	binary	2830	390235	393065	11238	7e-05	55	0.00029	6.9e-05	NA	6.6	2.9	0.022	OR 77.18
+genitourinary	Nephritis; nephrosis; renal sclerosis	binary	1531	395835	397366	6100	7e-05	56	0.00037	6.9e-05	NA	9.9	4.4	0.024	OR 364.65
+hematopoietic	Thrombocytopenia	binary	1551	404526	406077	6180	6.9e-05	56	0.00036	6.8e-05	NA	9.8	4.4	0.025	OR 366.14
+mental disorders	Learning disorder	binary	162	406624	406786	648	6.9e-05	56	0.0014	6.9e-05	NA	49.0	22.0	0.025	OR 82953317.03
+musculoskeletal	Peripheral enthesopathies and allied syndromes	binary	14785	377192	391977	56909	7.1e-05	56	0.00014	6.8e-05	NA	2.5	1.1	0.025	OR 6.81
+infectious diseases	Bacterial infection NOS	binary	12085	392082	404167	46895	6.9e-05	56	0.00015	6.7e-05	NA	2.8	1.2	0.026	OR 8.52
+hematopoietic	Purpura and other hemorrhagic conditions	binary	1650	404525	406175	6573	6.9e-05	56	0.00035	6.8e-05	NA	9.4	4.2	0.026	OR 306.09
+circulatory system	Atherosclerosis	binary	1378	398706	400084	5493	6.8e-05	54	0.00039	6.7e-05	NA	11.0	4.7	0.026	OR 548.55
+circulatory system	Other forms of chronic heart disease	binary	1824	374658	376482	7261	7e-05	53	0.00032	6.8e-05	NA	9.1	4.1	0.027	OR 222.99
+circulatory system	Pericarditis	binary	1336	403885	405221	5326	6.9e-05	56	0.00038	6.8e-05	NA	11.0	4.9	0.027	OR 577.44
+infectious diseases	Postoperative infection	binary	4475	400603	405078	17702	6.9e-05	56	0.00021	6.8e-05	NA	4.9	2.2	0.028	OR 32.72
+digestive	Inguinal hernia	binary	15932	360069	376001	61028	6.9e-05	52	0.00012	6.6e-05	NA	2.7	1.2	0.03	OR 6.54
+digestive	Other chronic nonalcoholic liver disease	binary	1687	398277	399964	6720	7e-05	56	0.00034	6.9e-05	NA	8.7	4.0	0.03	OR 276.06
+genitourinary	Inflammatory diseases of prostate	binary	2082	169006	171088	8227	5.8e-05	20	0.00027	5.5e-05	NA	8.8	4.1	0.03	OR 265.21
+neurological	Multiple sclerosis	binary	1339	393433	394772	5338	6.9e-05	54	0.00039	6.8e-05	NA	9.1	4.2	0.031	OR 573.51
+circulatory system	Heart failure NOS	binary	4464	400864	405328	17659	6.9e-05	56	0.0002	6.8e-05	NA	5.0	2.3	0.031	OR 32.86
+digestive	Nonspecific abnormal findings in stool contents	binary	1651	383444	385095	6576	6.8e-05	52	0.00033	6.7e-05	NA	8.4	3.9	0.032	OR 318.85
+neoplasms	Chemotherapy	binary	21690	368861	390551	81942	7.1e-05	55	0.00013	6.7e-05	NA	1.8	0.84	0.034	OR 4.94
+musculoskeletal	Spinal stenosis	binary	3713	390237	393950	14712	7e-05	55	0.00023	6.9e-05	NA	4.9	2.3	0.034	OR 44.64
+respiratory	Diseases of the larynx and vocal cords	binary	2554	388552	391106	10149	6.7e-05	52	0.00025	6.6e-05	NA	6.6	3.1	0.036	OR 107.19
+musculoskeletal	Unspecified monoarthritis	binary	15715	364266	379981	60260	7.1e-05	54	0.00014	6.9e-05	NA	2.1	0.99	0.037	OR 6.45
+mental disorders	Symptoms involving head and neck	binary	2079	404231	406310	8273	6.9e-05	56	0.00026	6.8e-05	NA	7.6	3.7	0.039	OR 164.34
+genitourinary	Other disorders of male genital organs	binary	2819	167468	170287	11089	5.9e-05	20	0.00022	5.6e-05	NA	6.5	3.1	0.039	OR 117.41
+circulatory system	Carditis	binary	2105	403881	405986	8376	6.9e-05	56	0.00026	6.8e-05	NA	6.8	3.4	0.043	OR 159.25
+infectious diseases	Candidiasis	binary	2123	404550	406673	8448	6.9e-05	56	0.00027	6.8e-05	NA	6.3	3.1	0.045	OR 155.87
+genitourinary	Redundant prepuce and phimosis/BXO	binary	2717	167467	170184	10694	5.8e-05	20	0.00021	5.6e-05	NA	6.3	3.2	0.045	OR 133.55
+injuries & poisonings	Complications of cardiac/vascular device, implant, and graft	binary	1821	393231	395052	7250	7e-05	55	0.00028	6.9e-05	NA	7.2	3.6	0.046	OR 223.84
+neurological	Sleep apnea	binary	4442	401996	406438	17574	6.9e-05	56	0.00018	6.8e-05	NA	4.3	2.2	0.047	OR 33.14
+circulatory system	Congestive heart failure; nonhypertensive	binary	5627	400865	406492	22196	6.9e-05	56	0.00017	6.8e-05	NA	3.8	1.9	0.048	OR 22.53
+digestive	Chronic liver disease and cirrhosis	binary	2954	398276	401230	11729	7e-05	56	0.00022	6.9e-05	NA	5.2	2.6	0.049	OR 70.40
+circulatory system	Peripheral vascular disease, unspecified	binary	2580	398705	401285	10254	6.8e-05	55	0.00022	6.7e-05	NA	5.9	3.0	0.05	OR 101.13
+respiratory	Hemoptysis	binary	2073	405035	407108	8250	6.9e-05	56	0.00025	6.8e-05	NA	6.5	3.3	0.05	OR 165.55
+genitourinary	Chronic renal failure [CKD]	binary	2649	395832	398481	10526	7e-05	56	0.00023	6.9e-05	NA	5.3	2.7	0.05	OR 89.20
+respiratory	Epistaxis or throat hemorrhage	binary	2445	388552	390997	9719	6.7e-05	52	0.00021	6.6e-05	NA	5.3	2.8	0.051	OR 118.75
+genitourinary	Disorders of penis	binary	3279	167468	170747	12864	5.8e-05	20	0.00018	5.6e-05	NA	4.9	2.5	0.051	OR 86.72
+respiratory	Abnormal sputum	binary	2133	405035	407168	8487	6.9e-05	56	0.00024	6.8e-05	NA	6.3	3.2	0.052	OR 154.04
+digestive	Blood in stool	binary	2624	383440	386064	10425	6.8e-05	53	0.00021	6.7e-05	NA	5.8	3.0	0.052	OR 97.36
+injuries & poisonings	Dislocation	binary	2084	389790	391874	8292	6.9e-05	54	0.00023	6.8e-05	NA	5.7	2.9	0.052	OR 163.42
+respiratory	Acute tonsillitis	binary	548	388553	389101	2189	6.6e-05	51	0.00048	6.6e-05	NA	14.0	7.4	0.053	OR 25382.45
+digestive	Ventral hernia	binary	3435	360061	363496	13610	6.8e-05	49	0.0002	6.6e-05	NA	4.7	2.4	0.053	OR 54.98
+digestive	Ulcerative colitis	binary	3183	333377	336560	12612	6.7e-05	45	0.0002	6.5e-05	NA	4.5	2.3	0.054	OR 66.26
+musculoskeletal	Other and unspecified disc disorder	binary	4411	390235	394646	17447	7e-05	55	0.00018	6.9e-05	NA	3.7	1.9	0.054	OR 32.73
+musculoskeletal	Enthesopathy	binary	9628	377190	386818	37553	7e-05	54	0.00015	6.8e-05	NA	2.5	1.3	0.054	OR 10.78
+musculoskeletal	Arthropathy associated with infections	binary	420	364270	364690	1678	6.9e-05	50	0.00055	6.9e-05	NA	16.0	8.4	0.055	OR 83160.57
+neoplasms	Other benign neoplasm of connective and other soft tissue	binary	1106	399894	401000	4412	7e-05	56	0.00033	6.9e-05	NA	8.1	4.3	0.058	OR 1029.25
+genitourinary	Urinary tract infection	binary	12461	378357	390818	48255	6.8e-05	53	0.00014	6.6e-05	NA	2.2	1.2	0.058	OR 8.40
+circulatory system	Essential hypertension	binary	77465	328796	406261	250777	6.9e-05	56	9.4e-05	6.3e-05	NA	1.1	0.57	0.062	OR 2.53
+respiratory	Chronic sinusitis	binary	2589	388553	391142	10287	6.7e-05	52	0.00021	6.6e-05	NA	4.8	2.6	0.063	OR 103.87
+musculoskeletal	Articular cartilage disorder	binary	499	400909	401408	1994	7e-05	56	0.00047	6.9e-05	NA	13.0	7.0	0.063	OR 30307.18
+circulatory system	Hypertension	binary	77714	328796	406510	251429	6.9e-05	56	9.4e-05	6.3e-05	NA	1.1	0.57	0.064	OR 2.52
+neoplasms	Thyroid cancer	binary	345	405668	406013	1379	6.9e-05	56	0.00058	6.9e-05	NA	15.0	8.3	0.065	OR 267665.96
+digestive	Gastritis and duodenitis	binary	28643	376439	405082	106471	6.9e-05	56	0.00011	6.6e-05	NA	1.5	0.81	0.068	OR 4.15
+neurological	Peripheral autonomic neuropathy	binary	72	393432	393504	288	6.8e-05	54	0.0012	6.8e-05	NA	38.0	21.0	0.072	OR 920402450167.11
+respiratory	Pleurisy; pleural effusion	binary	6428	395579	402007	25301	7e-05	56	0.00016	6.8e-05	NA	2.9	1.6	0.072	OR 18.11
+musculoskeletal	Unspecified polyarthropathy or polyarthritis	binary	3516	364266	367782	13930	7e-05	51	0.00019	6.9e-05	NA	3.8	2.1	0.072	OR 49.59
+genitourinary	Other disorders of the kidney and ureters	binary	3351	395834	399185	13291	7e-05	56	0.00019	6.9e-05	NA	3.9	2.2	0.078	OR 54.40
+genitourinary	Orchitis and epididymitis	binary	59	169003	169062	236	5.5e-05	19	0.00088	5.5e-05	NA	48.0	28.0	0.081	OR 497484773029265.00
+endocrine/metabolic	Hyperlipidemia	binary	35652	371440	407092	130119	6.9e-05	56	0.0001	6.6e-05	NA	1.3	0.76	0.082	OR 3.62
+mental disorders	Neurological disorders	binary	4623	400600	405223	18281	7e-05	57	0.00017	6.8e-05	NA	3.3	1.9	0.082	OR 30.19
+neoplasms	Cancer of urinary organs (incl. kidney and bladder)	binary	4162	403026	407188	16478	6.9e-05	56	0.00017	6.8e-05	NA	3.6	2.1	0.084	OR 37.16
+endocrine/metabolic	Disorders of lipoid metabolism	binary	35726	371440	407166	130365	6.9e-05	56	0.0001	6.6e-05	NA	1.3	0.76	0.084	OR 3.62
+injuries & poisonings	Skull and face fracture and other intercranial injury	binary	2958	403784	406742	11746	6.9e-05	56	0.00018	6.8e-05	NA	4.4	2.5	0.084	OR 72.38
+mental disorders	Other mental disorder	binary	28652	363984	392636	106245	6.9e-05	54	0.00011	6.6e-05	NA	1.4	0.82	0.087	OR 4.15
+respiratory	Chronic tonsillitis and adenoiditis	binary	1122	388555	389677	4475	6.6e-05	51	0.00025	6.6e-05	NA	6.5	4.0	0.1	OR 1203.51
+mental disorders	Tobacco use disorder	binary	19655	377718	397373	74731	7e-05	56	0.00011	6.8e-05	NA	1.6	0.99	0.11	OR 5.39
+symptoms	Fever of unknown origin	binary	3910	403292	407202	15490	6.9e-05	56	0.00017	6.8e-05	NA	3.3	2.1	0.11	OR 41.62
+infectious diseases	Septicemia	binary	4174	392084	396258	16520	6.8e-05	54	0.00016	6.7e-05	NA	3.1	2.0	0.12	OR 37.98
+neoplasms	Cervical intraepithelial neoplasia [CIN] [Cervical dysplasia]	binary	2075	193708	195783	8212	8.4e-05	33	0.00023	8.2e-05	NA	3.8	2.5	0.13	OR 103.68
+sense organs	Other retinal disorders	binary	3836	395156	398992	15196	7e-05	56	0.00018	6.9e-05	NA	3.0	2.0	0.13	OR 41.99
+dermatologic	Seborrheic keratosis	binary	3081	401726	404807	12230	6.9e-05	56	0.00018	6.9e-05	NA	3.4	2.2	0.13	OR 66.44
+digestive	Abdominal hernia	binary	46703	360073	406776	165364	6.9e-05	56	9.2e-05	6.6e-05	NA	0.99	0.67	0.14	OR 3.13
+neoplasms	Cervical cancer and dysplasia	binary	2171	193708	195879	8588	8.4e-05	33	0.00022	8.2e-05	NA	3.5	2.4	0.15	OR 93.56
+endocrine/metabolic	Electrolyte imbalance	binary	4089	399785	403874	16190	7e-05	57	0.00016	6.9e-05	NA	2.9	2.0	0.15	OR 37.37
+respiratory	Acute upper respiratory infections of multiple or unspecified sites	binary	2279	404741	407020	9065	6.9e-05	56	0.00019	6.9e-05	NA	3.9	2.7	0.15	OR 130.86
+digestive	Hemorrhage of rectum and anus	binary	13161	383446	396607	50897	6.9e-05	55	0.00012	6.7e-05	NA	1.7	1.1	0.15	OR 7.82
+injuries & poisonings	Poisoning by analgesics, antipyretics, and antirheumatics	binary	6092	380140	386232	23984	7e-05	54	0.00014	6.9e-05	NA	2.4	1.6	0.15	OR 19.59
+circulatory system	Other specified peripheral vascular diseases	binary	3688	398704	402392	14617	6.8e-05	55	0.00015	6.7e-05	NA	3.1	2.2	0.16	OR 47.78
+digestive	Inflammatory bowel disease and other gastroenteritis and colitis	binary	4460	333378	337838	17604	6.7e-05	45	0.00015	6.5e-05	NA	2.8	2.0	0.16	OR 34.79
+musculoskeletal	Other unspecified back disorders	binary	1613	390236	391849	6425	6.9e-05	54	0.0002	6.9e-05	NA	4.3	3.2	0.18	OR 326.79
+genitourinary	Acute renal failure	binary	4533	395835	400368	17927	7e-05	56	0.00014	6.9e-05	NA	2.5	2.0	0.19	OR 31.22
+circulatory system	Occlusion of cerebral arteries	binary	4233	397133	401366	16753	6.9e-05	55	0.00015	6.9e-05	NA	2.6	2.0	0.2	OR 36.06
+circulatory system	Peripheral vascular disease	binary	3923	398704	402627	15539	6.8e-05	55	0.00014	6.7e-05	NA	2.8	2.1	0.2	OR 42.52
+genitourinary	Postmenopausal bleeding	binary	9072	189126	198198	34627	8.2e-05	33	0.00014	7.9e-05	NA	1.5	1.2	0.21	OR 9.85
+musculoskeletal	Other derangement of joint	binary	1990	400905	402895	7921	7e-05	56	0.00018	6.9e-05	NA	3.7	2.9	0.21	OR 177.14
+musculoskeletal	Osteoporosis NOS	binary	5583	399565	405148	22024	6.9e-05	56	0.00015	6.8e-05	NA	2.0	1.6	0.21	OR 22.81
+musculoskeletal	Pain in joint	binary	7999	399203	407202	31367	6.9e-05	56	0.00012	6.8e-05	NA	1.8	1.4	0.21	OR 13.74
+symptoms	Abdominal pain	binary	41128	366074	407202	147896	6.9e-05	56	9.4e-05	6.6e-05	NA	0.85	0.67	0.21	OR 3.34
+neurological	Other demyelinating diseases of central nervous system	binary	252	393433	393685	1007	6.8e-05	54	0.00037	6.8e-05	NA	10.0	8.2	0.22	OR 2491595.69
+genitourinary	Bladder neck obstruction	binary	1968	393013	394981	7833	7e-05	55	0.00016	7e-05	NA	4.0	3.2	0.22	OR 182.34
+musculoskeletal	Osteoporosis, osteopenia and pathological fracture	binary	7609	399565	407174	29867	6.9e-05	56	0.00013	6.8e-05	NA	1.7	1.4	0.23	OR 14.66
+circulatory system	Atrial fibrillation and flutter	binary	14756	379217	393973	56813	7e-05	55	0.0001	6.9e-05	NA	1.3	1.1	0.24	OR 6.91
+digestive	Diseases of hard tissues of teeth	binary	3013	396444	399457	11961	6.9e-05	55	0.00015	6.9e-05	NA	2.8	2.4	0.24	OR 69.63
+musculoskeletal	Other and unspecified disorders of back	binary	2051	390237	392288	8161	6.9e-05	54	0.00017	6.9e-05	NA	3.4	2.9	0.24	OR 170.19
+endocrine/metabolic	Hypercholesterolemia	binary	33084	371439	404523	121513	6.8e-05	55	8.9e-05	6.6e-05	NA	0.92	0.8	0.25	OR 3.82
+neurological	Disorders of the autonomic nervous system	binary	265	393433	393698	1059	6.8e-05	54	0.00034	6.8e-05	NA	9.2	8.0	0.25	OR 1728673.40
+digestive	Dental caries	binary	3023	396445	399468	12000	6.9e-05	55	0.00015	6.9e-05	NA	2.7	2.4	0.25	OR 69.15
+musculoskeletal	Chondromalacia	binary	121	389419	389540	484	7.1e-05	55	0.00048	7.1e-05	NA	13.0	12.0	0.25	OR 1077439469.49
+musculoskeletal	Osteoporosis	binary	6438	399565	406003	25344	6.9e-05	56	0.00014	6.8e-05	NA	1.7	1.5	0.25	OR 18.45
+neoplasms	Benign neoplasm of colon	binary	20121	384292	404413	76480	7e-05	57	0.0001	6.8e-05	NA	1.1	0.95	0.26	OR 5.29
+circulatory system	Angina pectoris	binary	16102	374656	390758	61754	7e-05	55	0.0001	6.8e-05	NA	1.2	1.1	0.26	OR 6.39
+digestive	Reflux esophagitis	binary	10498	367713	378211	40826	6.8e-05	51	2.7e-05	6.9e-05	NA	-1.5	1.3	0.26	OR 10.11
+digestive	Anal and rectal polyp	binary	7373	385685	393058	28939	6.9e-05	54	1.8e-05	7e-05	NA	-1.8	1.6	0.26	OR 15.30
+injuries & poisonings	Adverse reaction to serum or vaccine	binary	225	403085	403310	899	7e-05	56	0.00036	7e-05	NA	9.3	8.4	0.27	OR 4695926.98
+neoplasms	Benign neoplasm of other parts of digestive system	binary	5257	393413	398670	20751	7e-05	56	1.3e-05	7.1e-05	NA	-1.8	1.7	0.28	OR 24.49
+endocrine/metabolic	Obesity	binary	10742	396293	407035	41834	6.9e-05	56	0.00011	6.8e-05	NA	1.4	1.3	0.28	OR 9.67
+neurological	Partial epilepsy	binary	276	393432	393708	1103	6.8e-05	54	0.00031	6.8e-05	NA	8.7	8.0	0.28	OR 1294888.15
+digestive	Gastrointestinal hemorrhage	binary	20872	383445	404317	79178	6.8e-05	55	9.5e-05	6.7e-05	NA	1.0	0.94	0.28	OR 5.27
+dermatologic	Rash and other nonspecific skin eruption	binary	2144	401682	403826	8530	7e-05	57	0.00016	6.9e-05	NA	3.0	2.8	0.28	OR 146.71
+dermatologic	Other hypertrophic and atrophic conditions of skin	binary	4673	402142	406815	18477	6.9e-05	56	8.4e-06	7e-05	NA	-2.0	1.9	0.28	OR 30.39
+neoplasms	Breast cancer	binary	12790	387413	400203	49525	6.9e-05	55	4e-05	7e-05	NA	-1.1	1.1	0.29	OR 8.05
+neoplasms	Benign neoplasm of skin	binary	7688	398897	406585	30171	6.9e-05	56	2.3e-05	7e-05	NA	-1.6	1.5	0.29	OR 14.46
+neoplasms	Breast cancer [female]	binary	12571	200465	213036	47317	7.8e-05	33	4.1e-05	8e-05	NA	-1.1	1.1	0.3	OR 7.44
+neoplasms	Benign neoplasm of uterus	binary	10089	203951	214040	38454	7.7e-05	33	3.4e-05	8e-05	NA	-1.2	1.2	0.3	OR 9.40
+endocrine/metabolic	Overweight, obesity and other hyperalimentation	binary	10907	396292	407199	42459	6.9e-05	56	0.00011	6.8e-05	NA	1.3	1.3	0.3	OR 9.51
+injuries & poisonings	Hemorrhage or hematoma complicating a procedure	binary	5261	393232	398493	20766	7e-05	56	0.00013	6.9e-05	NA	1.8	1.8	0.3	OR 24.46
+mental disorders	Alcohol-related disorders	binary	12791	377727	390518	49488	6.7e-05	52	3.1e-05	6.8e-05	NA	-1.3	1.3	0.31	OR 8.31
+pregnancy complications	Preeclampsia and eclampsia	binary	306	218980	219286	1222	7.9e-05	35	0.00034	7.8e-05	NA	6.7	6.6	0.31	OR 244066.37
+symptoms	Back pain	binary	11214	395988	407202	43621	6.9e-05	56	0.00011	6.8e-05	NA	1.3	1.2	0.31	OR 9.23
+symptoms	Syncope and collapse	binary	9102	398100	407202	35594	6.9e-05	56	2.8e-05	7e-05	NA	-1.4	1.4	0.31	OR 11.70
+injuries & poisonings	Internal derangement of knee	binary	15358	389780	405138	59103	6.9e-05	56	9.7e-05	6.8e-05	NA	1.1	1.1	0.31	OR 6.75
+musculoskeletal	Acquired foot deformities	binary	9676	393237	402913	37775	7e-05	56	3.5e-05	7.1e-05	NA	-1.2	1.2	0.32	OR 10.70
+congenital anomalies	Valvular heart disease/ heart chambers	binary	234	404388	404622	935	6.9e-05	56	0.00032	6.9e-05	NA	8.5	8.5	0.32	OR 3885630.65
+endocrine/metabolic	Chronic lymphocytic thyroiditis	binary	210	389743	389953	840	6.8e-05	53	0.00037	6.8e-05	NA	7.7	7.9	0.33	OR 10153926.73
+digestive	Cholelithiasis	binary	13679	389624	403303	52860	6.9e-05	56	4.1e-05	7e-05	NA	-1.1	1.1	0.33	OR 7.53
+genitourinary	Retention of urine	binary	6725	383302	390027	26436	6.9e-05	54	0.00011	6.9e-05	NA	1.6	1.6	0.33	OR 17.36
+genitourinary	Menopausal and postmenopausal disorders	binary	10427	189128	199555	39529	8.2e-05	33	0.00012	7.9e-05	NA	1.1	1.1	0.33	OR 8.51
+dermatologic	Carbuncle and furuncle	binary	2283	395970	398253	9080	7e-05	56	0.00015	7e-05	NA	2.7	2.8	0.33	OR 125.87
+injuries & poisonings	Injury, NOS	binary	8509	398693	407202	33325	6.9e-05	56	0.0001	6.8e-05	NA	1.4	1.5	0.34	OR 12.71
+endocrine/metabolic	Hypothyroidism NOS	binary	14098	389745	403843	54423	6.9e-05	56	0.00011	6.8e-05	NA	1.0	1.1	0.34	OR 7.31
+endocrine/metabolic	Chronic thyroiditis	binary	218	389743	389961	872	6.8e-05	53	0.00036	6.8e-05	NA	7.6	7.9	0.34	OR 7532529.71
+neurological	Generalized convulsive epilepsy	binary	438	393432	393870	1750	6.8e-05	54	0.00023	6.8e-05	NA	6.2	6.5	0.34	OR 71278.65
+circulatory system	Aneurysm of artery of lower extremity	binary	169	398705	398874	676	6.7e-05	53	0.00035	6.7e-05	NA	9.7	10.0	0.34	OR 73800481.98
+genitourinary	Uterine/Uterovaginal prolapse	binary	5407	207906	213313	21080	8e-05	34	0.00014	7.8e-05	NA	1.5	1.5	0.34	OR 19.46
+dermatologic	Disorder of skin and subcutaneous tissue NOS	binary	5750	401452	407202	22675	6.9e-05	56	2.1e-05	7e-05	NA	-1.6	1.7	0.34	OR 21.80
+neoplasms	Uterine leiomyoma	binary	10309	203951	214260	39252	7.8e-05	33	3.9e-05	8e-05	NA	-1.1	1.2	0.35	OR 9.05
+endocrine/metabolic	Exophthalmos	binary	138	389743	389881	552	6.8e-05	53	0.00042	6.8e-05	NA	9.4	10.0	0.35	OR 439036920.97
+genitourinary	Hematuria	binary	16235	378356	394591	62268	6.7e-05	53	9.3e-05	6.6e-05	NA	1.0	1.1	0.35	OR 6.60
+injuries & poisonings	Fracture of radius and ulna	binary	5223	386067	391290	20613	7e-05	55	2.2e-05	7.1e-05	NA	-1.6	1.7	0.35	OR 24.76
+injuries & poisonings	Superficial injury without mention of infection	binary	4265	401889	406154	16881	6.9e-05	56	1.3e-05	7e-05	NA	-1.9	2.0	0.35	OR 35.58
+mental disorders	Alcoholism	binary	8944	377722	386666	34948	6.7e-05	52	2.8e-05	6.8e-05	NA	-1.4	1.5	0.36	OR 12.42
+respiratory	Acute and chronic tonsillitis	binary	1772	388555	390327	7056	6.6e-05	52	0.00015	6.6e-05	NA	2.9	3.2	0.36	OR 283.95
+digestive	Hemorrhage from gastrointestinal ulcer	binary	636	399772	400408	2540	7e-05	56	0.00021	7e-05	NA	4.8	5.2	0.36	OR 9339.24
+digestive	Duodenitis	binary	7624	376450	384074	29891	6.5e-05	50	2.8e-05	6.6e-05	NA	-1.4	1.6	0.36	OR 15.89
+digestive	Cholelithiasis and cholecystitis	binary	15775	389625	405400	60645	6.9e-05	56	4.5e-05	7e-05	NA	-0.95	1.0	0.36	OR 6.58
+neoplasms	Malignant neoplasm of female breast	binary	11841	200465	212306	44722	7.9e-05	34	4.5e-05	8e-05	NA	-1.0	1.1	0.37	OR 7.77
+endocrine/metabolic	Hypothyroidism	binary	14783	389743	404526	56971	6.9e-05	56	0.0001	6.8e-05	NA	0.94	1.1	0.37	OR 6.99
+mental disorders	Obsessive-compulsive disorders	binary	140	363984	364124	560	6.6e-05	48	0.00033	6.6e-05	NA	11.0	12.0	0.37	OR 512518026.99
+genitourinary	Irregular menstrual cycle/bleeding	binary	14224	189126	203350	52916	7.7e-05	31	4.7e-05	7.9e-05	NA	-0.97	1.1	0.37	OR 6.75
+pregnancy complications	Hemorrhage during pregnancy; childbirth and postpartum	binary	1972	212250	214222	7815	8e-05	34	7.9e-06	8e-05	NA	-2.4	2.7	0.37	OR 130.99
+respiratory	Pneumonia	binary	10395	396439	406834	40518	6.9e-05	56	3.6e-05	7e-05	NA	-1.1	1.3	0.38	OR 10.03
+pregnancy complications	Fetal distress and abnormal forces of labor	binary	2263	212190	214453	8956	7.9e-05	34	1.7e-05	8e-05	NA	-2.1	2.5	0.38	OR 97.78
+dermatologic	Diseases of hair and hair follicles	binary	5281	400630	405911	20849	6.9e-05	56	2.1e-05	7e-05	NA	-1.6	1.8	0.38	OR 24.88
+hematopoietic	Iron deficiency anemias	binary	7627	388399	396026	29920	6.8e-05	54	0.00011	6.7e-05	NA	1.2	1.5	0.39	OR 14.92
+mental disorders	Mood disorders	binary	12456	363980	376436	48175	6.5e-05	49	3.8e-05	6.6e-05	NA	-1.1	1.2	0.39	OR 8.83
+respiratory	Other symptoms of respiratory system	binary	9061	398129	407190	35437	6.9e-05	56	0.0001	6.8e-05	NA	1.2	1.4	0.39	OR 11.77
+digestive	Other specified gastritis	binary	8112	376443	384555	31764	6.5e-05	50	3e-05	6.6e-05	NA	-1.3	1.6	0.39	OR 14.63
+digestive	Intestinal obstruction without mention of hernia	binary	3939	333382	337321	15572	6.5e-05	44	1.6e-05	6.5e-05	NA	-1.8	2.1	0.39	OR 46.13
+musculoskeletal	Derangement of joint, non-traumatic	binary	2843	400905	403748	11292	6.9e-05	56	0.00013	6.9e-05	NA	2.1	2.4	0.39	OR 78.82
+respiratory	Respiratory failure, insufficiency, arrest	binary	2600	395581	398181	10332	6.8e-05	54	6e-06	6.8e-05	NA	-2.2	2.6	0.4	OR 99.37
+pregnancy complications	Early or threatened labor; hemorrhage in early pregnancy	binary	2345	212247	214592	9277	8e-05	34	2e-05	8e-05	NA	-2.0	2.5	0.4	OR 87.75
+musculoskeletal	Intervertebral disc disorders	binary	9025	390235	399260	35284	7e-05	56	0.0001	6.9e-05	NA	1.2	1.4	0.4	OR 11.62
+musculoskeletal	Hallux valgus (Bunion)	binary	6671	393238	399909	26239	7e-05	56	3.5e-05	7.1e-05	NA	-1.2	1.4	0.4	OR 17.19
+symptoms	Swelling of limb	binary	4617	401760	406377	18258	6.9e-05	56	2.2e-05	7e-05	NA	-1.6	1.9	0.4	OR 31.01
+injuries & poisonings	Fracture of upper limb	binary	8315	386070	394385	32559	7e-05	55	3.6e-05	7.1e-05	NA	-1.2	1.4	0.4	OR 12.85
+hematopoietic	Other anemias	binary	12189	388402	400591	47272	6.8e-05	54	9.8e-05	6.7e-05	NA	0.99	1.2	0.41	OR 8.59
+circulatory system	Aneurysm of other specified artery	binary	203	398705	398908	812	6.7e-05	53	0.00029	6.7e-05	NA	7.5	9.2	0.41	OR 15110868.01
+digestive	GERD	binary	22959	367715	390674	86439	7e-05	55	9.2e-05	6.9e-05	NA	0.71	0.86	0.41	OR 4.79
+dermatologic	Degenerative skin conditions and other dermatoses	binary	5475	397054	402529	21602	7e-05	56	0.00012	6.9e-05	NA	1.4	1.7	0.41	OR 22.98
+musculoskeletal	Rheumatoid arthritis	binary	4380	363562	367942	17311	6.9e-05	51	0.00012	6.9e-05	NA	1.6	2.0	0.41	OR 34.02
+injuries & poisonings	Other tests	binary	5955	401247	407202	23472	6.9e-05	56	3e-05	7e-05	NA	-1.3	1.7	0.42	OR 20.68
+neoplasms	Cancer, suspected or other	binary	17123	368844	385967	65453	6.6e-05	51	4.4e-05	6.7e-05	NA	-0.85	1.1	0.42	OR 6.39
+neoplasms	Secondary malignant neoplasm	binary	9591	368847	378438	37392	6.6e-05	50	3.7e-05	6.7e-05	NA	-1.1	1.3	0.42	OR 11.63
+mental disorders	Depression	binary	11816	363981	375797	45778	6.5e-05	49	3.9e-05	6.6e-05	NA	-1.0	1.3	0.42	OR 9.34
+neurological	Other headache syndromes	binary	7848	397073	404921	30784	6.9e-05	56	3.5e-05	7e-05	NA	-1.2	1.4	0.42	OR 14.08
+circulatory system	Precordial pain	binary	3559	375933	379492	14102	6.8e-05	52	1.5e-05	6.8e-05	NA	-1.8	2.2	0.42	OR 51.23
+congenital anomalies	Congenital anomalies of great vessels	binary	1816	404392	406208	7232	6.9e-05	56	0.00014	6.9e-05	NA	2.5	3.1	0.42	OR 234.42
+neoplasms	Cancer of bladder	binary	2409	403027	405436	9579	6.8e-05	55	6.5e-06	6.8e-05	NA	-2.2	2.8	0.43	OR 118.67
+neoplasms	Malignant neoplasm, other	binary	16407	368844	385251	62833	6.6e-05	51	4.5e-05	6.7e-05	NA	-0.84	1.1	0.43	OR 6.64
+endocrine/metabolic	Thyroiditis	binary	287	389744	390031	1147	6.8e-05	53	0.00027	6.8e-05	NA	5.5	7.0	0.43	OR 986413.25
+circulatory system	Heart valve replaced	binary	1493	400664	402157	5950	6.9e-05	55	0.00014	6.9e-05	NA	2.7	3.4	0.43	OR 410.04
+endocrine/metabolic	Polydipsia	binary	128	399782	399910	512	6.9e-05	55	0.00034	6.9e-05	NA	8.9	11.0	0.44	OR 809728926.21
+mental disorders	Anxiety disorders	binary	6866	363982	370848	26956	6.7e-05	50	0.0001	6.6e-05	NA	1.2	1.6	0.44	OR 17.61
+digestive	Other intestinal obstruction	binary	3359	333381	336740	13302	6.5e-05	44	1.7e-05	6.5e-05	NA	-1.7	2.2	0.44	OR 63.16
+genitourinary	Renal failure	binary	6994	395835	402829	27490	7e-05	56	0.0001	6.9e-05	NA	1.2	1.6	0.44	OR 16.10
+pregnancy complications	Obstetrical/birth trauma	binary	5318	212197	217515	20752	7.9e-05	34	5e-05	8e-05	NA	-1.3	1.7	0.44	OR 20.30
+congenital anomalies	Cardiac congenital anomalies	binary	2629	404392	407021	10448	6.9e-05	56	0.00013	6.9e-05	NA	1.9	2.5	0.44	OR 93.69
+injuries & poisonings	Fracture of tibia and fibula	binary	2154	386070	388224	8568	7e-05	54	5.4e-06	7.1e-05	NA	-2.1	2.8	0.44	OR 145.11
+circulatory system	Cerebrovascular disease	binary	8792	397138	405930	34406	6.9e-05	56	9.9e-05	6.9e-05	NA	1.1	1.4	0.45	OR 12.20
+digestive	Noninfectious gastroenteritis	binary	15612	333376	348988	59654	6.7e-05	47	9.1e-05	6.5e-05	NA	0.82	1.1	0.45	OR 6.88
+genitourinary	Other abnormality of urination	binary	1913	383299	385212	7614	6.8e-05	52	2e-06	6.9e-05	NA	-2.4	3.1	0.45	OR 212.14
+infectious diseases	Bacterial enteritis	binary	2723	398253	400976	10818	6.9e-05	55	1.4e-05	6.9e-05	NA	-1.9	2.5	0.46	OR 86.64
+infectious diseases	Spirochetal infection	binary	80	406672	406752	320	6.9e-05	56	0.00039	6.9e-05	NA	11.0	14.0	0.46	OR 185166333153.04
+mental disorders	Anxiety disorder	binary	6342	363982	370324	24934	6.7e-05	50	0.0001	6.6e-05	NA	1.2	1.6	0.46	OR 19.74
+neurological	Abnormal movement	binary	2668	404470	407138	10602	6.9e-05	56	1.5e-05	7e-05	NA	-1.8	2.5	0.46	OR 90.64
+genitourinary	Other symptoms/disorders or the urinary system	binary	18639	383305	401944	71099	7e-05	56	9.3e-05	6.9e-05	NA	0.7	0.95	0.46	OR 5.63
+endocrine/metabolic	Type 1 diabetes	binary	2762	387081	389843	10970	6.9e-05	54	1.6e-05	7e-05	NA	-1.8	2.5	0.47	OR 84.00
+circulatory system	Cardiac conduction disorders	binary	6919	379218	386137	27180	6.8e-05	53	3.4e-05	6.9e-05	NA	-1.2	1.6	0.47	OR 17.04
+respiratory	Respiratory failure	binary	2066	395582	397648	8221	6.8e-05	54	7.6e-06	6.8e-05	NA	-2.1	2.9	0.47	OR 173.41
+digestive	Gastric ulcer	binary	4095	399770	403865	16214	6.9e-05	56	2.7e-05	7e-05	NA	-1.4	2.0	0.47	OR 38.26
+musculoskeletal	Synovitis and tenosynovitis	binary	2735	377184	379919	10861	6.8e-05	52	1.4e-05	6.8e-05	NA	-1.8	2.5	0.47	OR 88.72
+musculoskeletal	Other disorders of soft tissues	binary	6024	377183	383207	23717	6.9e-05	53	0.0001	6.8e-05	NA	1.2	1.7	0.47	OR 20.35
+symptoms	Nausea and vomiting	binary	11651	395550	407201	45271	6.9e-05	56	9.7e-05	6.8e-05	NA	0.86	1.2	0.47	OR 8.86
+injuries & poisonings	Effects of other external causes	binary	4234	402968	407202	16760	6.9e-05	56	2.8e-05	7e-05	NA	-1.4	2.0	0.48	OR 36.04
+circulatory system	Other chronic ischemic heart disease, unspecified	binary	15490	374663	390153	59500	6.9e-05	54	8.8e-05	6.8e-05	NA	0.82	1.1	0.48	OR 6.70
+circulatory system	Tachycardia NOS	binary	2183	379217	381400	8682	6.8e-05	52	8.9e-06	6.9e-05	NA	-2.0	2.8	0.48	OR 150.95
+digestive	Other disorders of stomach and duodenum	binary	3396	376450	379846	13463	6.6e-05	50	0.00011	6.6e-05	NA	1.6	2.3	0.48	OR 59.71
+genitourinary	stress incontinence, female	binary	5900	210670	216570	22957	7.9e-05	34	0.00012	7.8e-05	NA	1.1	1.5	0.48	OR 17.50
+infectious diseases	Arthropod-borne diseases	binary	69	406672	406741	276	6.9e-05	56	0.0004	6.9e-05	NA	10.0	15.0	0.49	OR 1356247331735.64
+neoplasms	Malignant neoplasm of bladder	binary	2142	403026	405168	8523	6.8e-05	55	1.1e-05	6.8e-05	NA	-2.1	3.0	0.49	OR 158.16
+sense organs	Visual disturbances	binary	2962	403918	406880	11762	6.9e-05	56	2e-05	7e-05	NA	-1.6	2.4	0.49	OR 72.17
+circulatory system	Unstable angina (intermediate coronary syndrome)	binary	5159	374651	379810	20356	6.8e-05	52	3e-05	6.8e-05	NA	-1.3	1.9	0.49	OR 26.48
+circulatory system	Myocardial infarction	binary	12038	374657	386695	46653	6.8e-05	53	4.2e-05	6.8e-05	NA	-0.95	1.4	0.49	OR 8.71
+respiratory	Pneumonitis due to inhalation of food or vomitus	binary	656	395581	396237	2620	6.9e-05	55	0.00017	6.8e-05	NA	3.5	5.1	0.49	OR 8663.18
+digestive	Diseases of pancreas	binary	2666	404505	407171	10594	6.9e-05	56	1.8e-05	7e-05	NA	-1.7	2.5	0.49	OR 90.80
+pregnancy complications	Placenta previa and abruptio placenta	binary	1268	212249	213517	5042	8e-05	34	1.2e-05	8e-05	NA	-2.3	3.3	0.49	OR 432.53
+dermatologic	Scar conditions and fibrosis of skin	binary	2345	402141	404486	9326	7e-05	57	1.5e-05	7e-05	NA	-1.8	2.5	0.49	OR 118.04
+musculoskeletal	Spondylosis without myelopathy	binary	5059	390235	395294	19977	6.8e-05	54	3.1e-05	6.9e-05	NA	-1.3	1.9	0.49	OR 27.31
+musculoskeletal	Acquired spondylolisthesis	binary	1511	393242	394753	6021	7e-05	55	0.0	7.1e-05	NA	-2.1	3.0	0.49	OR 379.09
+congenital anomalies	Cardiac and circulatory congenital anomalies	binary	2803	404392	407195	11135	6.9e-05	56	0.00012	6.9e-05	NA	1.7	2.5	0.49	OR 81.27
+congenital anomalies	Congenital anomalies of muscle, tendon, fascia, and connective tissue	binary	81	406081	406162	324	6.9e-05	56	0.00039	6.9e-05	NA	9.3	14.0	0.49	OR 157691599064.83
+symptoms	Malaise and fatigue	binary	3413	403789	407202	13538	6.9e-05	56	2.3e-05	7e-05	NA	-1.6	2.2	0.49	OR 53.97
+injuries & poisonings	Other symptoms	binary	1444	405758	407202	5756	6.9e-05	56	0.0	6.9e-05	NA	-2.3	3.4	0.5	OR 453.48
+neoplasms	Malignant neoplasm of other and ill-defined sites within the digestive organs and peritoneum	binary	5581	391484	397065	22010	7e-05	56	3.6e-05	7.1e-05	NA	-1.2	1.7	0.5	OR 22.32
+mental disorders	Substance addiction and disorders	binary	5315	377725	383040	20965	6.8e-05	52	3e-05	6.8e-05	NA	-1.3	2.0	0.5	OR 25.24
+sense organs	Disorders of lacrimal system	binary	2205	399528	401733	8772	7e-05	56	1.6e-05	7e-05	NA	-1.7	2.6	0.5	OR 136.92
+circulatory system	Ischemic Heart Disease	binary	31952	374656	406608	117765	6.9e-05	56	8e-05	6.8e-05	NA	0.55	0.83	0.5	OR 3.87
+circulatory system	Nonspecific chest pain	binary	29134	375932	405066	108154	6.9e-05	56	8.4e-05	6.8e-05	NA	0.54	0.8	0.5	OR 4.10
+digestive	Flatulence	binary	1684	333380	335064	6702	6.5e-05	44	4.6e-06	6.5e-05	NA	-2.2	3.2	0.5	OR 343.90
+genitourinary	Urinary calculus	binary	6391	399288	405679	25161	6.9e-05	56	3.4e-05	7e-05	NA	-1.2	1.8	0.5	OR 18.64
+genitourinary	Other disorders of testis	binary	2152	167471	169623	8499	5.5e-05	19	9.1e-06	5.6e-05	NA	-2.3	3.4	0.5	OR 280.95
+pregnancy complications	Miscarriage; stillbirth	binary	5214	212254	217468	20356	8e-05	35	5.1e-05	8e-05	NA	-1.1	1.7	0.5	OR 20.51
+musculoskeletal	Rheumatoid arthritis and other inflammatory polyarthropathies	binary	4842	363563	368405	19113	6.9e-05	51	0.00011	6.9e-05	NA	1.3	1.9	0.5	OR 28.69
+musculoskeletal	Other disorders of synovium, tendon, and bursa	binary	7349	377186	384535	28834	6.7e-05	52	3.7e-05	6.8e-05	NA	-1.0	1.5	0.5	OR 16.01
+endocrine/metabolic	Disorders of bilirubin excretion	binary	362	405785	406147	1447	6.9e-05	56	0.00019	6.9e-05	NA	4.6	7.0	0.51	OR 198942.46
+circulatory system	Cardiac dysrhythmias	binary	24571	379214	403785	92303	7e-05	57	8.4e-05	6.9e-05	NA	0.58	0.88	0.51	OR 4.56
+respiratory	Respiratory insufficiency	binary	1803	395582	397385	7179	6.8e-05	54	8.7e-06	6.8e-05	NA	-2.0	3.0	0.51	OR 248.90
+digestive	Other disorders of intestine	binary	4194	385688	389882	16596	7e-05	55	3.1e-05	7e-05	NA	-1.3	2.0	0.51	OR 35.75
+injuries & poisonings	Torus fracture	binary	1668	383454	385122	6643	7e-05	54	7e-06	7e-05	NA	-2.1	3.2	0.51	OR 285.11
+infectious diseases	Infection/inflammation of internal prosthetic device; implant; and graft	binary	2476	400609	403085	9843	6.8e-05	55	1.9e-05	6.8e-05	NA	-1.7	2.7	0.52	OR 111.24
+endocrine/metabolic	Type 2 diabetes with ketoacidosis	binary	104	387082	387186	416	7e-05	54	0.0003	7e-05	NA	8.5	13.0	0.52	OR 6483681270.26
+endocrine/metabolic	Disorders of fluid, electrolyte, and acid-base balance	binary	7297	399783	407080	28665	6.9e-05	56	9.8e-05	6.9e-05	NA	0.98	1.5	0.52	OR 15.50
+sense organs	Retinal hemorrhage/ischemia	binary	116	395154	395270	464	6.9e-05	55	0.00031	6.9e-05	NA	7.6	12.0	0.52	OR 2278525626.49
+sense organs	Chorioretinal inflammations, scars, and other disorders of choroid	binary	170	396051	396221	680	6.9e-05	55	0.00025	6.9e-05	NA	6.5	10.0	0.52	OR 53750459.18
+digestive	Periapical abscess	binary	1171	396444	397615	4670	6.9e-05	55	0.00014	6.9e-05	NA	2.5	3.8	0.52	OR 889.47
+digestive	Primary biliary cirrhosis	binary	256	398277	398533	1023	6.9e-05	55	0.00024	6.9e-05	NA	4.8	7.5	0.52	OR 1996011.35
+genitourinary	Infertility, female	binary	1363	189127	190490	5413	7.9e-05	30	1.1e-05	7.9e-05	NA	-2.4	3.7	0.52	OR 363.16
+pregnancy complications	Antepartum hemorrhage, abruptio placentae, and placenta previa	binary	864	212251	213115	3442	8e-05	34	0.0	8e-05	NA	-2.5	3.8	0.52	OR 1550.09
+neoplasms	Secondary malignancy of lymph nodes	binary	5374	368847	374221	21187	6.7e-05	50	3.6e-05	6.7e-05	NA	-1.1	1.8	0.53	OR 25.42
+neoplasms	Secondary malignancy of bone	binary	2160	368845	371005	8590	6.7e-05	50	1.6e-05	6.7e-05	NA	-1.7	2.8	0.53	OR 160.98
+digestive	Dysphagia	binary	6452	367705	374157	25363	6.8e-05	51	3.9e-05	6.9e-05	NA	-1.0	1.6	0.53	OR 18.83
+digestive	Ileostomy status	binary	1653	333378	335031	6579	6.5e-05	44	9.5e-06	6.5e-05	NA	-2.1	3.3	0.53	OR 363.06
+digestive	Constipation	binary	10377	333382	343759	40255	6.6e-05	45	9.2e-05	6.5e-05	NA	0.82	1.3	0.53	OR 10.64
+genitourinary	Noninflammatory female genital disorders	binary	8759	210807	219566	33638	7.9e-05	35	4.8e-05	8e-05	NA	-0.8	1.3	0.53	OR 10.64
+genitourinary	Dysmenorrhea	binary	1780	189133	190913	7054	7.9e-05	30	1.5e-05	7.9e-05	NA	-1.9	3.0	0.53	OR 174.86
+musculoskeletal	Other acquired musculoskeletal deformity	binary	1901	393243	395144	7567	7e-05	55	1.4e-05	7.1e-05	NA	-1.8	2.8	0.53	OR 199.61
+neoplasms	Colorectal cancer	binary	4587	380932	385519	18130	6.8e-05	52	3.5e-05	6.8e-05	NA	-1.2	2.0	0.54	OR 32.19
+neoplasms	Cancer within the respiratory system	binary	2823	404343	407166	11214	6.9e-05	56	2.6e-05	7e-05	NA	-1.5	2.5	0.54	OR 80.02
+neoplasms	Secondary malignant neoplasm of liver	binary	2664	368847	371511	10580	6.7e-05	50	2.2e-05	6.7e-05	NA	-1.6	2.5	0.54	OR 97.38
+mental disorders	Aphasia/speech disturbance	binary	1504	400601	402105	5993	6.8e-05	55	7.8e-06	6.8e-05	NA	-2.1	3.4	0.54	OR 419.14
+neurological	Abnormality of gait	binary	1593	404469	406062	6347	6.9e-05	56	9.8e-06	7e-05	NA	-2.0	3.2	0.54	OR 338.65
+sense organs	Other disorders of eye	binary	3717	399531	403248	14731	7e-05	56	3.4e-05	7e-05	NA	-1.2	2.0	0.54	OR 44.53
+circulatory system	Pulmonary heart disease	binary	4478	400265	404743	17714	6.9e-05	56	3.5e-05	7e-05	NA	-1.2	1.9	0.54	OR 32.68
+genitourinary	Hydrocele	binary	1339	167469	168808	5314	5.6e-05	19	2.9e-06	5.6e-05	NA	-2.7	4.4	0.54	OR 1172.23
+genitourinary	Postmenopausal atrophic vaginitis	binary	1109	189127	190236	4410	7.9e-05	30	0.0	7.9e-05	NA	-2.0	3.3	0.54	OR 685.93
+pregnancy complications	Hypertension complicating pregnancy, childbirth, and the puerperium	binary	1108	218980	220088	4410	7.9e-05	35	0.00017	7.8e-05	NA	2.2	3.6	0.54	OR 686.16
+musculoskeletal	Arthropathy NOS	binary	36864	364275	401139	133905	7e-05	56	8.2e-05	6.9e-05	NA	0.45	0.72	0.54	OR 3.52
+musculoskeletal	Osteoarthrosis, localized, primary	binary	9023	378896	387919	35252	6.9e-05	54	9.9e-05	6.9e-05	NA	0.82	1.3	0.54	OR 11.84
+musculoskeletal	Osteoarthrosis NOS	binary	12369	378887	391256	47912	6.9e-05	54	9.1e-05	6.9e-05	NA	0.71	1.2	0.54	OR 8.33
+neurological	Hemiplegia	binary	1493	393431	394924	5949	6.7e-05	53	7.9e-06	6.8e-05	NA	-2.1	3.5	0.55	OR 448.35
+neurological	Other peripheral nerve disorders	binary	12530	392377	404907	48569	6.9e-05	56	5.1e-05	7e-05	NA	-0.68	1.1	0.55	OR 8.21
+sense organs	Retinal detachments and defects	binary	3244	396051	399295	12871	6.8e-05	54	2.8e-05	6.9e-05	NA	-1.4	2.4	0.55	OR 61.59
+digestive	Other disorders of peritoneum	binary	3260	385683	388943	12931	7e-05	54	3e-05	7e-05	NA	-1.3	2.2	0.55	OR 57.50
+digestive	Cholelithiasis with other cholecystitis	binary	5452	389620	395072	21507	7e-05	55	4.1e-05	7e-05	NA	-1.0	1.7	0.55	OR 23.14
+genitourinary	Calculus of kidney	binary	3175	399288	402463	12600	7e-05	56	2.7e-05	7e-05	NA	-1.4	2.4	0.55	OR 60.62
+pregnancy complications	Late pregnancy and failed induction	binary	1248	218840	220088	4964	7.9e-05	35	1.9e-05	7.9e-05	NA	-2.1	3.5	0.55	OR 471.47
+musculoskeletal	Other disorders of bone and cartilage	binary	1775	389420	391195	7068	7e-05	55	1.5e-05	7.1e-05	NA	-1.7	2.9	0.55	OR 239.94
+dermatologic	Atopic/contact dermatitis due to other or unspecified	binary	2094	403085	405179	8333	6.9e-05	56	1.9e-05	7e-05	NA	-1.7	2.8	0.55	OR 161.38
+neoplasms	Neoplasm of unspecified nature of digestive system	binary	1062	391483	392545	4237	7.1e-05	56	0.0	7.1e-05	NA	-2.3	3.9	0.56	OR 1128.47
+circulatory system	Paroxysmal tachycardia, unspecified	binary	3200	379212	382412	12693	6.8e-05	52	2.8e-05	6.9e-05	NA	-1.3	2.3	0.56	OR 63.39
+respiratory	Bronchiectasis	binary	1883	373884	375767	7494	6e-05	45	1.7e-05	6.1e-05	NA	-2.0	3.5	0.56	OR 313.74
+digestive	Peritoneal adhesions (postoperative) (postinfection)	binary	3100	385682	388782	12301	7e-05	54	3e-05	7e-05	NA	-1.3	2.2	0.56	OR 63.70
+digestive	Acute pancreatitis	binary	1992	404504	406496	7929	6.9e-05	56	1.8e-05	7e-05	NA	-1.7	2.9	0.56	OR 183.38
+genitourinary	Pyelonephritis	binary	1328	378354	379682	5293	6.6e-05	50	5.9e-06	6.6e-05	NA	-2.1	3.6	0.56	OR 679.74
+genitourinary	Cystitis	binary	2909	378357	381266	11547	6.6e-05	50	0.00011	6.6e-05	NA	1.4	2.4	0.56	OR 82.73
+genitourinary	Dysuria	binary	1194	383295	384489	4761	6.8e-05	52	3.3e-06	6.9e-05	NA	-2.2	3.8	0.56	OR 875.43
+genitourinary	Benign mammary dysplasias	binary	2483	213274	215757	9818	8e-05	35	2.8e-05	8e-05	NA	-1.4	2.3	0.56	OR 77.45
+genitourinary	Polyp of corpus uteri	binary	7876	207566	215442	30352	7.5e-05	32	4.9e-05	7.6e-05	NA	-0.8	1.4	0.56	OR 12.87
+genitourinary	Irregular menstrual cycle	binary	1983	189131	191114	7850	7.9e-05	30	2e-05	7.9e-05	NA	-1.6	2.8	0.56	OR 133.64
+musculoskeletal	Contracture of palmar fascia [Dupuytren's disease]	binary	3488	377173	380661	13824	6.8e-05	52	2.9e-05	6.8e-05	NA	-1.5	2.5	0.56	OR 53.29
+musculoskeletal	Curvature of spine	binary	1125	393240	394365	4487	7e-05	55	3.5e-06	7.1e-05	NA	-2.0	3.5	0.56	OR 970.77
+symptoms	Sciatica	binary	2370	403746	406116	9425	6.8e-05	55	0.00012	6.8e-05	NA	1.6	2.6	0.56	OR 123.37
+infectious diseases	Staphylococcus infections	binary	3130	392082	395212	12421	6.7e-05	53	0.0001	6.7e-05	NA	1.4	2.5	0.57	OR 68.42
+hematopoietic	Iron deficiency anemias, unspecified or not due to blood loss	binary	7326	388398	395724	28761	6.7e-05	53	4.4e-05	6.7e-05	NA	-0.86	1.5	0.57	OR 16.07
+circulatory system	Disease of tricuspid valve	binary	1056	400661	401717	4213	6.9e-05	55	0.0	6.9e-05	NA	-2.3	4.0	0.57	OR 1273.72
+respiratory	Other upper respiratory disease	binary	4080	388550	392630	16150	6.6e-05	52	9.8e-05	6.6e-05	NA	1.2	2.1	0.57	OR 41.83
+respiratory	Cough	binary	2866	398128	400994	11382	6.8e-05	55	2.7e-05	6.8e-05	NA	-1.4	2.5	0.57	OR 79.97
+genitourinary	Abnormal findings on examination of urine	binary	3529	403673	407202	13994	6.9e-05	56	3.2e-05	7e-05	NA	-1.3	2.2	0.57	OR 50.55
+dermatologic	Disturbance of skin sensation	binary	2885	401683	404568	11458	6.9e-05	56	0.00011	6.9e-05	NA	1.4	2.4	0.57	OR 76.36
+musculoskeletal	Disorders of muscle, ligament, and fascia	binary	3688	377174	380862	14609	6.8e-05	52	3.1e-05	6.8e-05	NA	-1.4	2.4	0.57	OR 47.82
+injuries & poisonings	Allergy/adverse effect of penicillin	binary	15996	380141	396137	61400	6.8e-05	54	5.2e-05	6.9e-05	NA	-0.59	1.0	0.57	OR 6.60
+neoplasms	Cancer of bronchus; lung	binary	2230	404342	406572	8871	6.9e-05	56	2.5e-05	7e-05	NA	-1.6	2.8	0.58	OR 137.98
+digestive	Acute gastritis	binary	1181	376448	377629	4709	6.6e-05	50	6.6e-06	6.6e-05	NA	-2.2	4.0	0.58	OR 1006.68
+digestive	Cholecystitis without cholelithiasis	binary	2747	389620	392367	10911	7e-05	55	3e-05	7e-05	NA	-1.3	2.4	0.58	OR 82.34
+genitourinary	Renal failure NOS	binary	1460	395835	397295	5819	6.9e-05	55	1.3e-05	6.9e-05	NA	-1.9	3.5	0.58	OR 438.67
+genitourinary	Cystitis and urethritis	binary	2971	378356	381327	11791	6.6e-05	50	0.00011	6.6e-05	NA	1.3	2.4	0.58	OR 79.02
+genitourinary	Inflammatory disease of cervix, vagina, and vulva	binary	2596	210932	213528	10258	7.9e-05	34	3e-05	7.9e-05	NA	-1.3	2.3	0.58	OR 72.40
+genitourinary	Prolapse of vaginal walls	binary	7429	207911	215340	28691	7.7e-05	33	5.2e-05	7.8e-05	NA	-0.78	1.4	0.58	OR 13.38
+genitourinary	Excessive or frequent menstruation	binary	9788	189132	198920	37225	7.8e-05	31	5.5e-05	7.9e-05	NA	-0.72	1.3	0.58	OR 9.60
+musculoskeletal	Other arthropathies	binary	38496	364275	402771	139267	7e-05	56	8.1e-05	6.9e-05	NA	0.4	0.71	0.58	OR 3.44
+musculoskeletal	Kyphoscoliosis and scoliosis	binary	1058	393240	394298	4221	7e-05	55	3.7e-06	7.1e-05	NA	-2.0	3.6	0.58	OR 1202.22
+injuries & poisonings	Open wounds of head; neck; and trunk	binary	3504	398899	402403	13894	7e-05	56	3e-05	7e-05	NA	-1.3	2.3	0.58	OR 49.84
+neoplasms	Cancer of other female genital organs	binary	1375	201516	202891	5463	7.9e-05	32	1.4e-05	8e-05	NA	-1.6	3.0	0.59	OR 353.52
+circulatory system	Paroxysmal ventricular tachycardia	binary	935	379215	380150	3731	6.8e-05	52	0.0	6.9e-05	NA	-2.3	4.3	0.59	OR 2107.51
+circulatory system	Phlebitis and thrombophlebitis	binary	3952	367910	371862	15640	6.9e-05	51	3.6e-05	6.9e-05	NA	-1.1	2.1	0.59	OR 40.88
+digestive	Duodenal ulcer	binary	3000	399774	402774	11911	6.9e-05	56	3.1e-05	7e-05	NA	-1.3	2.5	0.59	OR 70.26
+digestive	Peptic ulcer (excl. esophageal)	binary	7136	399771	406907	28043	6.9e-05	56	4.4e-05	7e-05	NA	-0.85	1.6	0.59	OR 15.98
+digestive	Ascites (non malignant)	binary	1542	398276	399818	6144	6.8e-05	54	1.5e-05	6.9e-05	NA	-1.8	3.3	0.59	OR 389.04
+digestive	Abnormal results of function study of liver	binary	3455	398278	401733	13701	6.8e-05	55	3.4e-05	6.9e-05	NA	-1.2	2.2	0.59	OR 54.25
+genitourinary	Cervicitis and endocervicitis	binary	1316	210932	212248	5231	7.9e-05	34	1.2e-05	7.9e-05	NA	-1.8	3.3	0.59	OR 401.94
+pregnancy complications	Early onset of delivery	binary	616	212247	212863	2457	8e-05	34	0.0	8e-05	NA	-2.4	4.5	0.59	OR 5972.88
+pregnancy complications	Complications of labor and delivery NEC	binary	2547	212190	214737	10067	8e-05	34	4.9e-05	8e-05	NA	-1.2	2.3	0.59	OR 73.36
+musculoskeletal	Acquired toe deformities	binary	5080	393238	398318	20061	7e-05	56	4.5e-05	7.1e-05	NA	-0.91	1.7	0.59	OR 25.87
+symptoms	Pain in limb	binary	6228	400974	407202	24531	6.9e-05	56	9.7e-05	6.9e-05	NA	0.86	1.6	0.59	OR 19.35
+symptoms	Edema	binary	1640	405395	407035	6534	6.9e-05	56	1.7e-05	6.9e-05	NA	-1.8	3.2	0.59	OR 311.44
+injuries & poisonings	Mechanical complication of unspecified genitourinary device, implant, and graft	binary	1238	393232	394470	4936	6.9e-05	54	9.5e-06	6.9e-05	NA	-2.0	3.7	0.59	OR 738.75
+infectious diseases	Viral Enteritis	binary	861	398254	399115	3437	6.9e-05	55	0.0	6.9e-05	NA	-2.3	4.4	0.6	OR 2741.26
+injuries & poisonings	Crushing or internal injury to organs	binary	1012	406190	407202	4038	6.9e-05	56	3.9e-06	6.9e-05	NA	-2.3	4.3	0.6	OR 1484.67
+endocrine/metabolic	Diabetic retinopathy	binary	1330	395155	396485	5302	6.9e-05	55	1.2e-05	6.9e-05	NA	-2.0	3.8	0.6	OR 585.88
+endocrine/metabolic	Hyposmolality and/or hyponatremia	binary	1814	399782	401596	7223	6.8e-05	55	2.4e-05	6.9e-05	NA	-1.5	3.0	0.6	OR 244.75
+circulatory system	First degree AV block	binary	984	379218	380202	3926	6.8e-05	52	4e-06	6.9e-05	NA	-2.2	4.2	0.6	OR 1738.47
+circulatory system	Other cardiac conduction disorders	binary	60	379216	379276	240	6.9e-05	52	0.00033	6.9e-05	NA	8.7	17.0	0.6	OR 10242584264766.99
+circulatory system	Phlebitis and thrombophlebitis of lower extremities	binary	3681	367909	371590	14578	6.9e-05	51	3.5e-05	6.9e-05	NA	-1.1	2.2	0.6	OR 46.69
+respiratory	Bacterial pneumonia	binary	6660	396439	403099	26200	7e-05	56	4.5e-05	7e-05	NA	-0.85	1.6	0.6	OR 17.23
+respiratory	Postinflammatory pulmonary fibrosis	binary	917	395582	396499	3660	6.8e-05	54	4.3e-06	6.8e-05	NA	-2.2	4.2	0.6	OR 2269.80
+respiratory	Pulmonary collapse; interstitial and compensatory emphysema	binary	1996	395580	397576	7944	6.8e-05	54	2.4e-05	6.8e-05	NA	-1.5	2.9	0.6	OR 189.58
+digestive	Heartburn	binary	2087	367709	369796	8301	6.9e-05	51	2.6e-05	6.9e-05	NA	-1.5	2.8	0.6	OR 162.96
+musculoskeletal	Fasciitis	binary	3812	377171	380983	15095	6.8e-05	52	3.4e-05	6.8e-05	NA	-1.2	2.4	0.6	OR 44.91
+injuries & poisonings	Complications of surgical and medical procedures	binary	9195	398007	407202	35949	6.9e-05	56	9.2e-05	6.9e-05	NA	0.68	1.3	0.61	OR 11.56
+endocrine/metabolic	Hypoglycemia	binary	931	384670	385601	3715	7e-05	54	4.2e-06	7e-05	NA	-2.2	4.4	0.61	OR 1918.24
+endocrine/metabolic	Gout and other crystal arthropathies	binary	3735	403459	407194	14803	6.9e-05	56	3.3e-05	7e-05	NA	-1.2	2.4	0.61	OR 45.34
+neurological	Other cerebral degenerations	binary	1140	393433	394573	4547	6.7e-05	53	1e-05	6.8e-05	NA	-2.0	4.0	0.61	OR 1079.34
+sense organs	Cataract	binary	20234	386965	407199	76914	6.9e-05	56	9e-05	6.8e-05	NA	0.46	0.91	0.61	OR 5.33
+sense organs	Inflammation of the eye	binary	3045	397602	400647	12087	7e-05	56	3.2e-05	7e-05	NA	-1.2	2.3	0.61	OR 66.07
+sense organs	Other disorders of eyelids	binary	5692	397601	403293	22447	7e-05	56	4.4e-05	7e-05	NA	-0.87	1.7	0.61	OR 21.65
+circulatory system	Congestive heart failure (CHF) NOS	binary	2111	400869	402980	8400	6.8e-05	55	2.4e-05	6.8e-05	NA	-1.6	3.1	0.61	OR 164.11
+circulatory system	Subarachnoid hemorrhage	binary	834	397140	397974	3329	6.8e-05	54	0.0	6.9e-05	NA	-2.3	4.5	0.61	OR 3300.94
+circulatory system	Raynaud's syndrome	binary	1144	398704	399848	4563	6.7e-05	54	1e-05	6.7e-05	NA	-1.9	3.7	0.61	OR 1066.12
+digestive	Chronic periodontitis	binary	559	396444	397003	2233	6.9e-05	55	0.00015	6.9e-05	NA	2.9	5.6	0.61	OR 18413.24
+digestive	Other diseases of the teeth and supporting structures	binary	2667	396440	399107	10597	6.9e-05	55	0.0001	6.9e-05	NA	1.3	2.5	0.61	OR 90.75
+digestive	Diseases and other conditions of the tongue	binary	1230	401593	402823	4905	6.7e-05	54	1.3e-05	6.7e-05	NA	-1.9	3.8	0.61	OR 832.38
+digestive	Esophagitis, GERD and related diseases	binary	31930	367712	399642	117516	7e-05	56	8.1e-05	6.9e-05	NA	0.39	0.76	0.61	OR 3.83
+digestive	Peritonitis and retroperitoneal infections	binary	927	385683	386610	3699	7e-05	54	4.2e-06	7e-05	NA	-2.2	4.4	0.61	OR 1949.62
+genitourinary	Functional disorders of bladder	binary	1658	393013	394671	6604	6.9e-05	54	2.1e-05	7e-05	NA	-1.6	3.1	0.61	OR 302.00
+genitourinary	Noninflammatory disorders of cervix	binary	2865	210805	213670	11306	7.9e-05	34	3.7e-05	8e-05	NA	-1.1	2.2	0.61	OR 59.07
+pregnancy complications	Normal delivery	binary	1919	218169	220088	7609	7.9e-05	35	4.1e-05	7.9e-05	NA	-1.4	2.8	0.61	OR 144.31
+neoplasms	Neoplasm of uncertain behavior	binary	1432	368845	370277	5706	6.7e-05	50	1.6e-05	6.7e-05	NA	-1.7	3.4	0.62	OR 510.07
+neoplasms	Myeloproliferative disease	binary	992	402716	403708	3958	6.9e-05	56	7.9e-06	7e-05	NA	-2.0	4.1	0.62	OR 1597.34
+sense organs	Disorders of vitreous body	binary	1367	399528	400895	5449	7e-05	56	2e-05	7e-05	NA	-1.6	3.3	0.62	OR 513.57
+sense organs	Impacted cerumen	binary	361	405772	406133	1443	6.9e-05	56	0.00017	6.9e-05	NA	3.4	6.7	0.62	OR 202327.49
+sense organs	Otorrhea	binary	280	403146	403426	1119	6.7e-05	54	0.00017	6.7e-05	NA	4.1	8.4	0.62	OR 1298706.41
+genitourinary	Calculus of ureter	binary	2401	399289	401690	9547	7e-05	56	2.8e-05	7e-05	NA	-1.4	2.9	0.62	OR 111.67
+genitourinary	Urinary incontinence	binary	8814	383299	392113	34464	6.9e-05	54	9.9e-05	6.9e-05	NA	0.64	1.3	0.62	OR 12.18
+genitourinary	Benign neoplasm of breast	binary	1388	213273	214661	5516	8e-05	34	2.2e-05	8e-05	NA	-1.5	3.1	0.62	OR 331.25
+dermatologic	Actinic keratosis	binary	2581	401729	404310	10258	6.8e-05	55	3.5e-05	6.9e-05	NA	-1.2	2.5	0.62	OR 101.03
+musculoskeletal	Joint effusions	binary	1416	400907	402323	5644	6.9e-05	56	1.7e-05	6.9e-05	NA	-1.7	3.5	0.62	OR 481.57
+hematopoietic	Other diseases of blood and blood-forming organs	binary	861	399653	400514	3437	6.9e-05	55	4.5e-06	6.9e-05	NA	-2.1	4.3	0.63	OR 2741.18
+mental disorders	Alcoholic liver damage	binary	836	377722	378558	3337	6.8e-05	51	4.7e-06	6.8e-05	NA	-2.3	4.9	0.63	OR 3270.58
+neurological	Pain	binary	766	406436	407202	3058	6.9e-05	56	0.0	6.9e-05	NA	-2.2	4.6	0.63	OR 4409.67
+neurological	Inflammatory and toxic neuropathy	binary	1359	405102	406461	5418	6.9e-05	56	1.7e-05	7e-05	NA	-1.7	3.6	0.63	OR 547.15
+sense organs	Glaucoma	binary	4428	396053	400481	17516	6.8e-05	54	4.1e-05	6.9e-05	NA	-0.97	2.0	0.63	OR 34.19
+respiratory	Septal Deviations/Turbinate Hypertrophy	binary	4674	388550	393224	18474	6.6e-05	52	3.7e-05	6.6e-05	NA	-1.0	2.1	0.63	OR 32.82
+digestive	Other disorders of gallbladder	binary	1407	389622	391029	5608	7e-05	55	1.9e-05	7e-05	NA	-1.6	3.2	0.63	OR 469.94
+genitourinary	Symptoms involving female genital tract	binary	796	210673	211469	3172	7.8e-05	33	4.9e-06	7.8e-05	NA	-2.0	4.1	0.63	OR 2321.07
+pregnancy complications	Umbilical cord complications during labor and delivery	binary	531	212191	212722	2119	8e-05	34	0.0	8e-05	NA	-2.2	4.5	0.63	OR 11651.87
+injuries & poisonings	Fracture of ankle and foot	binary	2205	386070	388275	8770	7.1e-05	55	3e-05	7.1e-05	NA	-1.3	2.7	0.63	OR 132.31
+injuries & poisonings	Other open wound of head and face	binary	2901	398900	401801	11520	7e-05	56	3.2e-05	7e-05	NA	-1.2	2.5	0.63	OR 73.16
+injuries & poisonings	Poisoning/allergy of sulfonamides	binary	869	380140	381009	3468	6.9e-05	53	4.5e-06	6.9e-05	NA	-2.0	4.1	0.63	OR 2644.24
+infectious diseases	Intestinal infection due to protozoa	binary	55	398252	398307	220	6.9e-05	55	0.00028	6.9e-05	NA	9.0	19.0	0.64	OR 38796532578920.14
+neoplasms	Carcinoma in situ of skin	binary	665	393366	394031	2656	7e-05	55	0.0	7e-05	NA	-2.2	4.7	0.64	OR 7637.82
+neoplasms	Malignant neoplasm of testis	binary	286	180550	180836	1142	5.8e-05	21	0.00015	5.8e-05	NA	4.2	8.9	0.64	OR 3193800.19
+neoplasms	Manlignant and unknown neoplasms of brain and nervous system	binary	688	405450	406138	2747	6.9e-05	56	0.0	6.9e-05	NA	-2.3	4.9	0.64	OR 6999.82
+neoplasms	Hemangioma and lymphangioma, any site	binary	1595	405607	407202	6355	6.9e-05	56	2.4e-05	6.9e-05	NA	-1.5	3.2	0.64	OR 337.41
+endocrine/metabolic	Nontoxic multinodular goiter	binary	674	389740	390414	2691	6.8e-05	53	0.0	6.8e-05	NA	-2.1	4.6	0.64	OR 8191.02
+mental disorders	Memory loss	binary	695	400598	401293	2775	6.8e-05	55	0.0	6.8e-05	NA	-2.4	5.1	0.64	OR 7141.23
+mental disorders	Schizophrenia and other psychotic disorders	binary	840	363984	364824	3352	6.6e-05	48	4.7e-06	6.6e-05	NA	-2.4	5.0	0.64	OR 3623.60
+circulatory system	Abdominal aortic aneurysm	binary	930	398704	399634	3711	6.7e-05	54	1.3e-05	6.7e-05	NA	-2.2	4.8	0.64	OR 2276.40
+circulatory system	Noninfectious disorders of lymphatic channels	binary	705	406497	407202	2815	6.9e-05	56	0.0	6.9e-05	NA	-2.2	4.7	0.64	OR 6288.05
+circulatory system	Varicose veins of lower extremity	binary	11622	367913	379535	45064	7e-05	53	9.1e-05	6.9e-05	NA	0.56	1.2	0.64	OR 8.76
+circulatory system	Hypotension	binary	5783	386243	392026	22791	6.9e-05	54	4.6e-05	6.9e-05	NA	-0.79	1.7	0.64	OR 21.63
+digestive	Diseases of pulp and periapical tissues	binary	1772	396444	398216	7056	6.9e-05	55	0.00011	6.9e-05	NA	1.4	3.1	0.64	OR 250.73
+digestive	Diseases of the salivary glands	binary	693	401593	402286	2767	6.7e-05	54	0.0	6.7e-05	NA	-2.3	4.9	0.64	OR 7726.88
+digestive	Ulcer of esophagus	binary	5217	367710	372927	20576	6.9e-05	51	4.3e-05	6.9e-05	NA	-0.87	1.9	0.64	OR 25.41
+genitourinary	Nephrotic syndrome without mention of glomerulonephritis	binary	467	395834	396301	1866	6.9e-05	55	0.00014	6.9e-05	NA	3.0	6.4	0.64	OR 46327.61
+genitourinary	Noninflammatory disorders of vulva and perineum	binary	1349	210805	212154	5362	8e-05	34	2.3e-05	8e-05	NA	-1.5	3.1	0.64	OR 359.91
+pregnancy complications	Hemorrhage in early pregnancy	binary	1081	212248	213329	4302	8e-05	34	2.9e-05	8e-05	NA	-1.7	3.6	0.64	OR 713.96
+pregnancy complications	Known or suspected fetal abnormality affecting management of mother	binary	4310	215778	220088	16902	7.9e-05	35	6.1e-05	7.9e-05	NA	-0.88	1.9	0.64	OR 28.10
+musculoskeletal	Polymyalgia Rheumatica	binary	1145	406057	407202	4567	6.9e-05	56	2e-05	6.9e-05	NA	-1.6	3.4	0.64	OR 959.91
+musculoskeletal	Symptoms and disorders of the joints	binary	3565	400905	404470	14134	6.9e-05	56	9.9e-05	6.9e-05	NA	1.0	2.2	0.64	OR 49.57
+congenital anomalies	Digestive congenital anomalies	binary	686	405001	405687	2739	6.8e-05	55	0.0	6.8e-05	NA	-2.4	5.0	0.64	OR 7566.43
+symptoms	Symptoms involving nervous and musculoskeletal systems	binary	1871	405330	407201	7450	6.9e-05	56	2.7e-05	6.9e-05	NA	-1.4	3.0	0.64	OR 216.29
+injuries & poisonings	Fracture of lower limb	binary	7052	386069	393121	27702	7e-05	55	5e-05	7.1e-05	NA	-0.69	1.5	0.64	OR 15.93
+injuries & poisonings	Fracture of ribs	binary	773	386069	386842	3086	7.1e-05	55	5.1e-06	7.1e-05	NA	-2.2	4.7	0.64	OR 3772.41
+injuries & poisonings	Poisoning by psychotropic agents	binary	1949	380139	382088	7756	6.9e-05	53	2.8e-05	6.9e-05	NA	-1.4	3.0	0.64	OR 194.28
+injuries & poisonings	Symptoms concerning nutrition, metabolism, and development	binary	5488	401714	407202	21656	6.9e-05	56	9.4e-05	6.9e-05	NA	0.78	1.7	0.65	OR 23.42
+endocrine/metabolic	Hypovolemia	binary	2827	399780	402607	11229	6.8e-05	55	3.6e-05	6.9e-05	NA	-1.1	2.5	0.65	OR 82.39
+mental disorders	Dementias	binary	1001	400598	401599	3994	6.8e-05	55	1.6e-05	6.8e-05	NA	-1.8	4.0	0.65	OR 1630.72
+neurological	Other conditions of brain	binary	776	393434	394210	3098	6.7e-05	53	5e-06	6.8e-05	NA	-2.2	4.9	0.65	OR 4727.70
+sense organs	Suppurative and unspecified otitis media	binary	849	403146	403995	3389	6.7e-05	54	9.2e-06	6.7e-05	NA	-2.1	4.8	0.65	OR 3261.02
+circulatory system	Atrioventricular [AV] block	binary	2111	379217	381328	8397	6.8e-05	52	3e-05	6.9e-05	NA	-1.3	2.9	0.65	OR 164.23
+circulatory system	Bundle branch block	binary	3337	379218	382555	13232	6.8e-05	52	3.7e-05	6.9e-05	NA	-1.0	2.3	0.65	OR 58.20
+circulatory system	Cardiac pacemaker/device in situ	binary	2471	379217	381688	9820	6.8e-05	52	3.3e-05	6.9e-05	NA	-1.2	2.7	0.65	OR 111.86
+circulatory system	Late effects of cerebrovascular disease	binary	1276	397137	398413	5088	6.8e-05	54	1.8e-05	6.9e-05	NA	-1.8	3.9	0.65	OR 701.86
+circulatory system	Varicose veins of lower extremity, symptomtic	binary	623	367909	368532	2488	6.9e-05	51	0.0	6.9e-05	NA	-2.3	5.2	0.65	OR 10982.23
+digestive	Disorders of esophageal motility	binary	635	367706	368341	2536	6.9e-05	51	0.0	6.9e-05	NA	-2.2	5.0	0.65	OR 10055.32
+digestive	Ulceration of the lower GI tract	binary	1054	333378	334432	4203	6.5e-05	43	1.5e-05	6.5e-05	NA	-1.8	4.1	0.65	OR 1596.08
+genitourinary	Hydronephrosis	binary	1931	399286	401217	7687	7e-05	56	2.8e-05	7e-05	NA	-1.4	3.0	0.65	OR 191.54
+musculoskeletal	Hammer toe (acquired)	binary	1927	393239	395166	7670	7e-05	55	3.4e-05	7.1e-05	NA	-1.2	2.6	0.65	OR 192.62
+musculoskeletal	Other acquired deformities of limbs	binary	1629	393234	394863	6489	7e-05	55	2.6e-05	7.1e-05	NA	-1.4	3.1	0.65	OR 304.76
+neoplasms	Skin cancer	binary	13612	393357	406969	52627	6.9e-05	56	5.6e-05	7e-05	NA	-0.51	1.1	0.66	OR 7.56
+endocrine/metabolic	Crystal arthropathies	binary	612	403455	404067	2444	6.9e-05	56	0.0	7e-05	NA	-2.3	5.3	0.66	OR 11925.68
+sense organs	Epiphora	binary	896	399530	400426	3576	7e-05	56	1.3e-05	7e-05	NA	-1.8	4.0	0.66	OR 2218.77
+circulatory system	Primary/intrinsic cardiomyopathies	binary	1238	403884	405122	4937	6.8e-05	55	0.00011	6.8e-05	NA	1.7	3.9	0.66	OR 775.16
+circulatory system	Cardiomyopathy	binary	1272	403885	405157	5072	6.8e-05	55	0.00011	6.8e-05	NA	1.7	3.9	0.66	OR 708.98
+circulatory system	Paroxysmal supraventricular tachycardia	binary	2345	379214	381559	9322	6.8e-05	52	3.3e-05	6.9e-05	NA	-1.2	2.7	0.66	OR 126.67
+circulatory system	Intracerebral hemorrhage	binary	764	397139	397903	3050	6.9e-05	55	0.00013	6.9e-05	NA	2.1	4.8	0.66	OR 4459.07
+digestive	Diseases of esophagus	binary	34214	367712	401926	125206	7e-05	56	7.9e-05	6.9e-05	NA	0.33	0.74	0.66	OR 3.68
+genitourinary	Other disorders of urethra and urinary tract	binary	3919	393015	396934	15521	6.9e-05	55	4.1e-05	7e-05	NA	-0.9	2.1	0.66	OR 41.47
+dermatologic	Cellulitis and abscess of trunk	binary	596	395973	396569	2380	7e-05	56	0.0	7e-05	NA	-2.3	5.2	0.66	OR 12624.22
+dermatologic	Ingrowing nail	binary	966	400628	401594	3855	7e-05	56	1.6e-05	7e-05	NA	-1.8	4.2	0.66	OR 1670.58
+dermatologic	Diffuse diseases of connective tissue	binary	3441	397694	401135	13646	7e-05	56	4.3e-05	7e-05	NA	-0.91	2.1	0.66	OR 51.63
+symptoms	Myalgia and myositis unspecified	binary	630	406572	407202	2516	6.9e-05	56	0.0	6.9e-05	NA	-2.3	5.2	0.66	OR 10420.57
+symptoms	Chronic fatigue syndrome	binary	590	403791	404381	2357	7e-05	57	0.0	7e-05	NA	-2.2	5.0	0.66	OR 13240.82
+infectious diseases	Intestinal infection due to C. difficile	binary	652	398252	398904	2604	6.9e-05	55	6e-06	6.9e-05	NA	-2.1	5.0	0.67	OR 8906.27
+infectious diseases	Viral hepatitis	binary	589	401601	402190	2353	7e-05	56	0.0	7e-05	NA	-2.4	5.6	0.67	OR 13348.24
+injuries & poisonings	Burns	binary	578	406624	407202	2309	6.9e-05	56	0.0	6.9e-05	NA	-2.4	5.6	0.67	OR 15648.29
+neoplasms	Cancer of esophagus	binary	759	391483	392242	3030	7.1e-05	56	1e-05	7.1e-05	NA	-2.1	4.9	0.67	OR 4067.61
+neoplasms	Cancer of stomach	binary	568	391483	392051	2269	7.1e-05	56	0.0	7.1e-05	NA	-2.4	5.5	0.67	OR 14834.53
+neoplasms	Malignant neoplasm of ovary and other uterine adnexa	binary	966	201517	202483	3846	7.9e-05	32	2e-05	8e-05	NA	-1.5	3.6	0.67	OR 1089.82
+neoplasms	Cancer of brain and nervous system	binary	564	405450	406014	2253	6.9e-05	56	0.0	6.9e-05	NA	-2.3	5.5	0.67	OR 17625.53
+neoplasms	Lymphoid leukemia	binary	575	402712	403287	2297	7e-05	56	0.0	7e-05	NA	-2.4	5.5	0.67	OR 14971.44
+endocrine/metabolic	Thyrotoxicosis with or without goiter	binary	1853	389744	391597	7377	6.8e-05	53	0.00011	6.8e-05	NA	1.2	2.9	0.67	OR 231.05
+endocrine/metabolic	Abnormal glucose	binary	681	387082	387763	2719	7e-05	54	5.7e-06	7e-05	NA	-2.2	5.1	0.67	OR 6874.08
+mental disorders	Delirium dementia and amnestic and other cognitive disorders	binary	1927	400598	402525	7671	6.8e-05	55	3.2e-05	6.8e-05	NA	-1.3	3.0	0.67	OR 207.94
+sense organs	Amblyopia	binary	533	403915	404448	2129	6.9e-05	56	0.0	7e-05	NA	-2.3	5.4	0.67	OR 23319.65
+sense organs	Labyrinthitis	binary	763	401102	401865	3046	6.9e-05	55	1e-05	7e-05	NA	-1.9	4.6	0.67	OR 4483.27
+circulatory system	Other venous embolism and thrombosis	binary	563	367907	368470	2249	6.9e-05	51	0.0	6.9e-05	NA	-2.3	5.5	0.67	OR 17791.27
+genitourinary	Pelvic inflammatory disease (PID)	binary	828	210938	211766	3299	7.9e-05	33	1.4e-05	7.9e-05	NA	-1.7	4.0	0.67	OR 1902.39
+dermatologic	Prurigo and Lichen	binary	775	400950	401725	3094	7e-05	56	1e-05	7e-05	NA	-1.9	4.4	0.67	OR 3956.38
+musculoskeletal	Rupture of synovium	binary	586	377182	377768	2340	6.8e-05	51	0.0	6.8e-05	NA	-2.3	5.3	0.67	OR 15722.83
+congenital anomalies	Cardiac shunt/ heart septal defect	binary	584	404390	404974	2333	6.9e-05	56	0.0	6.9e-05	NA	-2.2	5.3	0.67	OR 14890.58
+injuries & poisonings	Fracture of hand or wrist	binary	3340	386073	389413	13245	7.1e-05	55	4.1e-05	7.1e-05	NA	-0.94	2.2	0.67	OR 53.25
+injuries & poisonings	Anaphylactic shock NOS	binary	549	403086	403635	2193	7e-05	57	0.0	7e-05	NA	-2.3	5.4	0.67	OR 18743.35
+injuries & poisonings	Adverse effects of sedatives or other central nervous system depressants and anesthetics	binary	582	380138	380720	2324	6.9e-05	53	0.0	6.9e-05	NA	-2.2	5.2	0.67	OR 15144.56
+neoplasms	Malignant neoplasm of ovary	binary	938	201517	202455	3735	7.9e-05	32	2.1e-05	8e-05	NA	-1.5	3.6	0.68	OR 1208.20
+endocrine/metabolic	Other disorders of neurohypophysis	binary	158	403660	403818	632	6.9e-05	56	0.0002	6.9e-05	NA	4.1	10.0	0.68	OR 104332029.41
+endocrine/metabolic	Chondrocalcinosis	binary	557	403455	404012	2225	6.9e-05	56	0.0	7e-05	NA	-2.3	5.5	0.68	OR 18737.77
+neurological	Degenerative disease of the spinal cord	binary	1809	393433	395242	7203	6.7e-05	53	3e-05	6.8e-05	NA	-1.3	3.2	0.68	OR 256.97
+neurological	Epilepsy	binary	864	393433	394297	3448	6.8e-05	54	0.00012	6.8e-05	NA	1.9	4.6	0.68	OR 2865.34
+sense organs	Vertiginous syndromes and other disorders of vestibular system	binary	1733	401103	402836	6902	6.9e-05	56	3.2e-05	7e-05	NA	-1.2	3.0	0.68	OR 266.61
+circulatory system	Other specified cardiac dysrhythmias	binary	3223	379215	382438	12783	6.8e-05	52	3.9e-05	6.9e-05	NA	-0.97	2.3	0.68	OR 62.46
+respiratory	Pulmonary congestion and hypostasis	binary	507	395583	396090	2025	6.8e-05	54	0.0	6.8e-05	NA	-2.3	5.6	0.68	OR 32436.62
+digestive	Appendiceal conditions	binary	3086	403887	406973	12250	6.9e-05	56	4e-05	6.9e-05	NA	-0.95	2.3	0.68	OR 66.21
+digestive	Diverticulosis	binary	27161	333384	360545	100460	6.7e-05	48	8.2e-05	6.5e-05	NA	0.33	0.82	0.68	OR 4.42
+digestive	Other symptoms involving abdomen and pelvis	binary	1544	383442	384986	6151	6.7e-05	52	2.8e-05	6.7e-05	NA	-1.4	3.3	0.68	OR 405.29
+dermatologic	Chronic ulcer of skin	binary	1950	405245	407195	7763	6.9e-05	56	3.2e-05	6.9e-05	NA	-1.2	3.0	0.68	OR 193.86
+neoplasms	Cancer of brain	binary	523	405449	405972	2089	6.9e-05	56	0.0	6.9e-05	NA	-2.3	5.7	0.69	OR 25657.56
+neoplasms	Secondary malignancy of respiratory organs	binary	2264	368850	371114	9001	6.7e-05	50	3.6e-05	6.7e-05	NA	-1.1	2.7	0.69	OR 143.15
+neoplasms	Lymphoid leukemia, chronic	binary	505	402712	403217	2017	7e-05	56	0.0	7e-05	NA	-2.4	5.9	0.69	OR 28501.24
+neoplasms	Lipoma	binary	6241	399888	406129	24580	6.9e-05	56	4.9e-05	6.9e-05	NA	-0.66	1.7	0.69	OR 19.30
+endocrine/metabolic	Type 2 diabetes with neurological manifestations	binary	502	387082	387584	2005	7e-05	54	0.0	7e-05	NA	-2.4	6.0	0.69	OR 29393.47
+hematopoietic	Diseases of spleen	binary	515	399655	400170	2057	6.9e-05	55	0.0	6.9e-05	NA	-2.2	5.6	0.69	OR 27754.08
+mental disorders	Mild cognitive impairment	binary	190	400600	400790	760	6.8e-05	55	0.00019	6.8e-05	NA	3.8	9.4	0.69	OR 23224248.74
+neurological	Abnormal involuntary movements	binary	885	404474	405359	3532	6.9e-05	56	1.8e-05	7e-05	NA	-1.7	4.3	0.69	OR 2460.70
+sense organs	Corneal dystrophy	binary	212	396051	396263	848	6.9e-05	55	0.00018	6.9e-05	NA	3.3	8.4	0.69	OR 8371045.68
+sense organs	Diplopia and disorders of binocular vision	binary	727	403915	404642	2903	6.9e-05	56	1.1e-05	7e-05	NA	-1.9	4.8	0.69	OR 5504.56
+sense organs	Subjective visual disturbances	binary	612	403916	404528	2444	6.9e-05	56	6.4e-06	7e-05	NA	-2.1	5.2	0.69	OR 11925.59
+circulatory system	Abnormal heart sounds	binary	1044	400664	401708	4165	6.9e-05	55	0.00012	6.9e-05	NA	1.5	3.8	0.69	OR 1326.85
+circulatory system	Cardiac pacemaker in situ	binary	2271	379217	381488	9030	6.8e-05	52	3.6e-05	6.9e-05	NA	-1.1	2.8	0.69	OR 136.91
+digestive	Stricture and stenosis of esophagus	binary	1865	367707	369572	7422	6.9e-05	51	3.3e-05	6.9e-05	NA	-1.2	3.0	0.69	OR 218.44
+digestive	Diverticulosis and diverticulitis	binary	27204	333384	360588	100607	6.7e-05	48	8.1e-05	6.5e-05	NA	0.33	0.82	0.69	OR 4.41
+digestive	Cholangitis	binary	493	389619	390112	1970	7e-05	55	0.0	7e-05	NA	-2.3	5.9	0.69	OR 32268.64
+genitourinary	Stricture/obstruction of ureter	binary	907	395835	396742	3620	6.9e-05	55	1.7e-05	6.9e-05	NA	-1.8	4.4	0.69	OR 2237.96
+genitourinary	Breast conditions, congenital or relating to hormones	binary	887	400114	401001	3540	7e-05	56	1.8e-05	7e-05	NA	-1.6	4.1	0.69	OR 2306.75
+injuries & poisonings	Fracture of unspecified bones	binary	1299	386070	387369	5179	7.1e-05	55	0.00011	7.1e-05	NA	1.4	3.5	0.69	OR 576.65
+injuries & poisonings	Traumatic arthropathy	binary	524	389790	390314	2093	6.8e-05	53	0.0	6.8e-05	NA	-2.3	5.8	0.69	OR 27377.64
+injuries & poisonings	Sprains and strains	binary	468	406669	407137	1870	6.9e-05	56	0.0	6.9e-05	NA	-2.4	6.0	0.69	OR 45791.51
+injuries & poisonings	Complication due to other implant and internal device	binary	3260	393233	396493	12933	6.9e-05	55	9.7e-05	6.9e-05	NA	0.89	2.2	0.69	OR 59.19
+neoplasms	Pancreatic cancer	binary	658	391484	392142	2628	7.1e-05	56	1.2e-05	7.1e-05	NA	-1.9	5.0	0.7	OR 7515.61
+neoplasms	Melanomas of skin	binary	2712	393365	396077	10774	7e-05	55	4.2e-05	7e-05	NA	-0.93	2.4	0.7	OR 84.68
+neoplasms	Myeloid leukemia	binary	461	402714	403175	1842	7e-05	56	0.0	7e-05	NA	-2.3	5.9	0.7	OR 45958.05
+neoplasms	Leukemia	binary	1656	402713	404369	6597	6.9e-05	56	3.3e-05	7e-05	NA	-1.2	3.2	0.7	OR 302.96
+endocrine/metabolic	Type 1 diabetes with ophthalmic manifestations	binary	473	387081	387554	1890	7e-05	54	0.0	7e-05	NA	-2.3	6.0	0.7	OR 40088.26
+mental disorders	Psychogenic and somatoform disorders	binary	466	363985	364451	1862	6.6e-05	48	0.0	6.6e-05	NA	-2.4	6.1	0.7	OR 59710.66
+sense organs	Senile cataract	binary	8321	386965	395286	32583	6.9e-05	55	9.8e-05	6.8e-05	NA	0.5	1.3	0.7	OR 13.08
+sense organs	Visual field defects	binary	331	403916	404247	1323	7e-05	57	0.00015	7e-05	NA	2.7	7.0	0.7	OR 317236.18
+sense organs	Disorders of conjunctiva	binary	759	397603	398362	3030	7e-05	56	1.5e-05	7e-05	NA	-1.8	4.5	0.7	OR 4314.92
+sense organs	Other disorders of middle ear and mastoid	binary	782	403145	403927	3122	6.7e-05	54	1.5e-05	6.7e-05	NA	-1.9	4.9	0.7	OR 4575.79
+sense organs	Sensorineural hearing loss	binary	455	402829	403284	1818	6.9e-05	56	0.0	6.9e-05	NA	-2.3	5.8	0.7	OR 53314.87
+respiratory	Pneumococcal pneumonia	binary	5901	396443	402344	23258	7e-05	56	5e-05	7e-05	NA	-0.65	1.7	0.7	OR 20.51
+respiratory	Dependence on respirator [Ventilator] or supplemental oxygen	binary	387	395581	395968	1546	6.8e-05	54	0.0	6.8e-05	NA	-2.5	6.5	0.7	OR 145374.05
+digestive	Peritoneal or intestinal adhesions	binary	830	333379	334209	3312	6.5e-05	43	1.9e-05	6.5e-05	NA	-1.6	4.3	0.7	OR 4057.69
+pregnancy complications	Ectopic pregnancy	binary	330	212249	212579	1318	8e-05	34	0.0	8e-05	NA	-2.4	6.3	0.7	OR 143146.98
+pregnancy complications	Multiple gestation	binary	345	219743	220088	1378	7.9e-05	35	0.0	7.9e-05	NA	-2.4	6.3	0.7	OR 118660.02
+dermatologic	Erythematous conditions	binary	2377	400950	403327	9452	6.9e-05	56	3.9e-05	7e-05	NA	-0.99	2.6	0.7	OR 118.31
+musculoskeletal	Osteochondropathies	binary	466	389419	389885	1862	7.1e-05	55	0.0	7.1e-05	NA	-2.2	5.8	0.7	OR 40237.45
+congenital anomalies	Congenital anomalies of female genital organs	binary	454	218959	219413	1812	7.8e-05	34	0.0	7.8e-05	NA	-2.1	5.5	0.7	OR 28366.19
+symptoms	Nonspecific abnormal findings on radiological and other examination of other intrathoracic organs (echocardiogram, etc)	binary	564	406508	407072	2253	6.9e-05	56	6.9e-06	6.9e-05	NA	-2.1	5.4	0.7	OR 17625.22
+injuries & poisonings	Fracture of neck of femur	binary	1814	386069	387883	7222	7.1e-05	55	3.9e-05	7.1e-05	NA	-1.1	2.8	0.7	OR 217.72
+injuries & poisonings	Complication of internal orthopedic device	binary	3154	393231	396385	12516	6.9e-05	55	9.9e-05	6.9e-05	NA	0.86	2.2	0.7	OR 63.32
+infectious diseases	Viral warts & HPV	binary	1001	401602	402603	3994	7e-05	56	2.3e-05	7e-05	NA	-1.5	4.1	0.71	OR 1466.05
+injuries & poisonings	Effects of heat, cold and air pressure	binary	66	407136	407202	264	6.9e-05	56	0.00024	6.9e-05	NA	6.0	16.0	0.71	OR 2540755512372.37
+neoplasms	Cancer of bone and connective tissue	binary	436	406758	407194	1742	6.9e-05	56	0.0	6.9e-05	NA	-2.3	6.2	0.71	OR 67391.39
+neoplasms	Melanomas of skin, dx or hx	binary	2680	393365	396045	10647	7e-05	55	4.2e-05	7e-05	NA	-0.91	2.4	0.71	OR 86.93
+neoplasms	Non-Hodgkins lymphoma	binary	1802	402713	404515	7176	6.9e-05	56	3.7e-05	7e-05	NA	-1.1	3.0	0.71	OR 239.42
+neoplasms	Cancer of other lymphoid, histiocytic tissue	binary	2265	402714	404979	9009	6.9e-05	56	4e-05	7e-05	NA	-1.0	2.7	0.71	OR 132.84
+neoplasms	Benign neoplasm of unspecified sites	binary	2394	404806	407200	9520	6.9e-05	56	4.1e-05	6.9e-05	NA	-0.95	2.5	0.71	OR 116.31
+endocrine/metabolic	Type 2 diabetes with ophthalmic manifestations	binary	986	387082	388068	3934	7e-05	54	2.4e-05	7e-05	NA	-1.6	4.2	0.71	OR 1549.64
+endocrine/metabolic	Other abnormal glucose	binary	417	387083	387500	1666	7e-05	54	0.0	7e-05	NA	-2.4	6.6	0.71	OR 79800.40
+endocrine/metabolic	Vitamin D deficiency	binary	446	404730	405176	1782	6.9e-05	56	0.0	6.9e-05	NA	-2.2	5.8	0.71	OR 59461.64
+endocrine/metabolic	Gout	binary	3179	403457	406636	12617	6.9e-05	56	3.9e-05	7e-05	NA	-0.95	2.6	0.71	OR 62.27
+endocrine/metabolic	Acid-base balance disorder	binary	1159	399781	400940	4623	6.8e-05	55	2.7e-05	6.9e-05	NA	-1.4	3.9	0.71	OR 968.27
+hematopoietic	Pernicious anemia	binary	750	388396	389146	2994	6.7e-05	52	1.6e-05	6.7e-05	NA	-1.8	4.7	0.71	OR 5466.68
+hematopoietic	Anemia in neoplastic disease	binary	415	388395	388810	1658	6.7e-05	52	0.0	6.7e-05	NA	-2.2	6.2	0.71	OR 105336.59
+mental disorders	Hallucinations	binary	306	400600	400906	1223	6.8e-05	55	0.00014	6.8e-05	NA	2.9	7.9	0.71	OR 638361.29
+mental disorders	Schizophrenia	binary	574	363984	364558	2292	6.6e-05	48	6.8e-06	6.6e-05	NA	-2.3	6.2	0.71	OR 20136.38
+neurological	Meningitis	binary	443	406124	406567	1770	6.9e-05	56	0.0	6.9e-05	NA	-2.3	6.1	0.71	OR 61709.00
+neurological	Cerebral degeneration, unspecified	binary	428	393433	393861	1710	6.7e-05	53	0.0	6.8e-05	NA	-2.4	6.6	0.71	OR 88259.49
+neurological	Parkinson's disease	binary	1127	393434	394561	4495	6.7e-05	53	2.8e-05	6.8e-05	NA	-1.4	3.8	0.71	OR 1123.44
+sense organs	Ptosis of eyelid	binary	1829	397604	399433	7283	7e-05	56	3.8e-05	7e-05	NA	-1.1	2.9	0.71	OR 221.19
+circulatory system	Rheumatic disease of the heart valves	binary	4904	400663	405567	19379	6.9e-05	56	4.9e-05	6.9e-05	NA	-0.69	1.9	0.71	OR 28.04
+circulatory system	Second degree AV block	binary	451	379216	379667	1802	6.9e-05	52	0.0	6.9e-05	NA	-2.4	6.3	0.71	OR 55963.58
+circulatory system	Ill-defined descriptions and complications of heart disease	binary	715	400868	401583	2855	6.8e-05	55	0.00012	6.8e-05	NA	1.9	4.9	0.71	OR 6303.53
+circulatory system	Atherosclerosis of the extremities	binary	804	398706	399510	3210	6.7e-05	54	1.9e-05	6.7e-05	NA	-1.8	4.9	0.71	OR 4075.45
+respiratory	Lung disease due to external agents	binary	411	395582	395993	1642	6.8e-05	54	0.0	6.8e-05	NA	-2.5	6.5	0.71	OR 102244.99
+digestive	Appendicitis	binary	2893	403887	406780	11490	6.9e-05	56	4.2e-05	6.9e-05	NA	-0.91	2.4	0.71	OR 75.90
+digestive	Regional enteritis	binary	1737	333378	335115	6912	6.5e-05	44	3.4e-05	6.5e-05	NA	-1.2	3.2	0.71	OR 314.51
+digestive	Paralytic ileus	binary	521	333379	333900	2081	6.5e-05	43	7.5e-06	6.5e-05	NA	-2.1	5.9	0.71	OR 35659.92
+digestive	Hematemesis	binary	1958	383447	385405	7792	6.7e-05	52	3.2e-05	6.7e-05	NA	-1.2	3.3	0.71	OR 207.47
+genitourinary	Atrophy of female genital tract	binary	439	210672	211111	1752	7.8e-05	33	0.0	7.8e-05	NA	-2.0	5.4	0.71	OR 33748.80
+dermatologic	Symptoms affecting skin	binary	547	401682	402229	2185	6.9e-05	56	7.2e-06	6.9e-05	NA	-2.0	5.3	0.71	OR 20490.69
+dermatologic	Hyperhidrosis	binary	590	397537	398127	2357	6.9e-05	55	6.6e-06	6.9e-05	NA	-2.1	5.5	0.71	OR 14181.50
+dermatologic	Unspecified diffuse connective tissue disease	binary	2714	397693	400407	10782	7e-05	56	4.3e-05	7e-05	NA	-0.89	2.4	0.71	OR 84.53
+musculoskeletal	Contracture of tendon (sheath)	binary	143	377179	377322	572	6.8e-05	51	0.00019	6.8e-05	NA	4.1	11.0	0.71	OR 309150764.20
+musculoskeletal	Aseptic necrosis of bone	binary	539	389420	389959	2153	7.1e-05	55	7.2e-06	7.1e-05	NA	-2.0	5.3	0.71	OR 19137.06
+congenital anomalies	Congenital anomalies of male genital organs	binary	222	186044	186266	887	5.6e-05	21	0.00014	5.5e-05	NA	3.9	10.0	0.71	OR 32491696.17
+injuries & poisonings	Fracture of pelvis	binary	717	386070	386787	2863	7.1e-05	55	1.6e-05	7.1e-05	NA	-1.7	4.6	0.71	OR 5168.89
+injuries & poisonings	Traumatic amputation	binary	474	398897	399371	1894	7e-05	56	0.0	7e-05	NA	-2.4	6.5	0.71	OR 39635.26
+neoplasms	Benign neoplasm of ovary	binary	1447	192419	193866	5745	8.2e-05	32	0.00013	8.2e-05	NA	1.1	2.9	0.72	OR 274.91
+endocrine/metabolic	Secondary hypothyroidism	binary	1112	389741	390853	4435	6.8e-05	53	3.2e-05	6.8e-05	NA	-1.3	3.6	0.72	OR 1117.83
+endocrine/metabolic	Other disorders of thyroid	binary	396	389744	390140	1582	6.8e-05	53	0.0	6.8e-05	NA	-2.1	6.0	0.72	OR 126934.98
+hematopoietic	Other vitamin B12 deficiency anemia	binary	177	388394	388571	708	6.7e-05	52	0.00018	6.7e-05	NA	3.4	9.5	0.72	OR 48788387.14
+mental disorders	Swelling, mass, or lump in head and neck [Space-occupying lesion, intracranial NOS]	binary	901	404228	405129	3596	6.8e-05	55	2.2e-05	6.8e-05	NA	-1.6	4.4	0.72	OR 2429.42
+neurological	Extrapyramidal disease and abnormal movement disorders	binary	893	393434	394327	3564	6.7e-05	53	2.2e-05	6.8e-05	NA	-1.6	4.3	0.72	OR 2666.77
+sense organs	Disorders of iris and ciliary body	binary	399	399529	399928	1594	7e-05	56	0.0	7e-05	NA	-2.2	6.2	0.72	OR 102603.03
+sense organs	Hearing loss	binary	4192	402829	407021	16595	6.9e-05	56	4.8e-05	6.9e-05	NA	-0.73	2.0	0.72	OR 36.68
+circulatory system	Right bundle branch block	binary	1492	379216	380708	5945	6.8e-05	52	3.1e-05	6.9e-05	NA	-1.2	3.4	0.72	OR 429.65
+circulatory system	Varicose veins	binary	11281	367913	379194	43782	7e-05	53	8.6e-05	6.9e-05	NA	0.43	1.2	0.72	OR 9.04
+digestive	Splenomegaly	binary	420	383443	383863	1678	6.7e-05	51	0.0	6.7e-05	NA	-2.5	7.1	0.72	OR 98324.18
+genitourinary	Renal colic	binary	2046	399285	401331	8142	7e-05	56	3.6e-05	7e-05	NA	-1.1	3.0	0.72	OR 165.01
+genitourinary	Other disorders of prostate	binary	1341	169003	170344	5322	5.5e-05	19	9e-05	5.5e-05	NA	1.5	4.2	0.72	OR 1242.75
+dermatologic	Lupus (localized and systemic)	binary	409	399660	400069	1634	6.8e-05	54	0.0	6.9e-05	NA	-2.2	6.3	0.72	OR 105156.58
+dermatologic	Psoriatic arthropathy	binary	705	396507	397212	2815	6.9e-05	55	1.7e-05	6.9e-05	NA	-1.7	4.9	0.72	OR 6289.25
+congenital anomalies	Congenital anomalies of limbs	binary	424	406082	406506	1694	6.9e-05	56	0.0	6.9e-05	NA	-2.2	6.0	0.72	OR 78775.12
+injuries & poisonings	Open wounds of extremities	binary	4061	398899	402960	16080	7e-05	56	4.4e-05	7e-05	NA	-0.77	2.1	0.72	OR 37.84
+injuries & poisonings	Dermatitis due to solar radiation	binary	387	403085	403472	1547	7e-05	56	0.0	7e-05	NA	-2.3	6.5	0.72	OR 122507.14
+injuries & poisonings	Adverse drug events and drug allergies	binary	698	380137	380835	2787	6.9e-05	53	1.7e-05	6.9e-05	NA	-1.8	5.0	0.72	OR 6572.18
+neoplasms	Malignant neoplasm of rectum, rectosigmoid junction, and anus	binary	2164	380934	383098	8607	6.8e-05	52	4e-05	6.8e-05	NA	-0.99	2.9	0.73	OR 154.27
+neoplasms	Nodular lymphoma	binary	362	402714	403076	1447	7e-05	56	0.0	7e-05	NA	-2.2	6.5	0.73	OR 182290.39
+neoplasms	Benign neoplasm of parathyroid gland	binary	370	405668	406038	1479	6.9e-05	56	0.0	6.9e-05	NA	-2.1	6.0	0.73	OR 174254.18
+endocrine/metabolic	Diabetes mellitus	binary	20102	387087	407189	76438	6.9e-05	56	5.8e-05	7e-05	NA	-0.34	1.0	0.73	OR 5.36
+endocrine/metabolic	Polycystic ovaries	binary	208	218077	218285	831	7.9e-05	34	0.00019	7.9e-05	NA	2.8	8.1	0.73	OR 3412886.33
+endocrine/metabolic	Disorders of magnesium metabolism	binary	374	405081	405455	1495	6.9e-05	56	0.0	6.9e-05	NA	-2.3	6.8	0.73	OR 163346.30
+hematopoietic	Other and unspecified coagulation defects	binary	385	404524	404909	1539	6.8e-05	55	0.0	6.8e-05	NA	-2.3	6.6	0.73	OR 149902.84
+hematopoietic	Coagulation defects	binary	932	404524	405456	3719	6.8e-05	55	2.5e-05	6.8e-05	NA	-1.4	4.2	0.73	OR 2132.30
+neurological	Acute pain	binary	393	406436	406829	1570	6.9e-05	56	0.0	6.9e-05	NA	-2.2	6.5	0.73	OR 121798.67
+neurological	Chronic pain	binary	379	406436	406815	1515	6.9e-05	56	0.0	6.9e-05	NA	-2.2	6.6	0.73	OR 150880.02
+neurological	Coma	binary	357	393433	393790	1427	6.7e-05	53	0.0	6.8e-05	NA	-2.5	7.2	0.73	OR 259891.53
+sense organs	Uveitis, noninfectious or NOS	binary	481	397602	398083	1922	7e-05	56	8.1e-06	7e-05	NA	-2.0	5.7	0.73	OR 36690.20
+sense organs	Inflammation of eyelids	binary	2351	397601	399952	9349	7e-05	56	4e-05	7e-05	NA	-0.93	2.7	0.73	OR 117.35
+circulatory system	Hypertensive heart disease	binary	369	328789	329158	1474	6.3e-05	41	0.00011	6.3e-05	NA	3.0	8.8	0.73	OR 311225.94
+circulatory system	Stricture of artery	binary	866	398706	399572	3456	6.7e-05	54	2.3e-05	6.7e-05	NA	-1.7	4.8	0.73	OR 3011.71
+respiratory	Throat pain	binary	377	388554	388931	1507	6.6e-05	51	0.0	6.6e-05	NA	-2.4	6.8	0.73	OR 203769.31
+digestive	Sialoadenitis	binary	364	401593	401957	1455	6.7e-05	54	0.0	6.7e-05	NA	-2.3	6.8	0.73	OR 230394.11
+digestive	Stomatitis and mucositis (ulcerative)	binary	388	401593	401981	1551	6.7e-05	54	0.0	6.7e-05	NA	-2.4	6.7	0.73	OR 156361.42
+genitourinary	Other specified benign mammary dysplasias	binary	694	213273	213967	2767	8e-05	34	2.2e-05	8e-05	NA	-1.5	4.4	0.73	OR 3616.41
+genitourinary	Irregular menstrual bleeding	binary	3802	189128	192930	14908	7.9e-05	30	5.4e-05	7.9e-05	NA	-0.68	1.9	0.73	OR 34.88
+pregnancy complications	Infections of genitourinary tract during pregnancy	binary	274	219710	219984	1095	7.9e-05	35	0.0	7.9e-05	NA	-2.6	7.5	0.73	OR 493167.55
+dermatologic	Cellulitis and abscess of fingers/toes	binary	562	395971	396533	2245	7e-05	56	1.4e-05	7e-05	NA	-1.8	5.4	0.73	OR 16720.91
+dermatologic	Pyogenic granuloma	binary	361	395973	396334	1443	7e-05	55	0.0	7e-05	NA	-2.3	6.7	0.73	OR 185386.77
+musculoskeletal	Contracture of joint	binary	487	393242	393729	1946	7e-05	55	8e-06	7.1e-05	NA	-2.0	5.7	0.73	OR 34388.21
+injuries & poisonings	Complication of colostomy or enterostomy	binary	500	393229	393729	1997	6.9e-05	54	7.8e-06	6.9e-05	NA	-2.1	5.9	0.73	OR 32318.10
+injuries & poisonings	Injuries to the nervous system	binary	1312	405742	407054	5231	6.9e-05	56	3e-05	6.9e-05	NA	-1.3	3.7	0.73	OR 611.71
+injuries & poisonings	Urticaria	binary	370	403085	403455	1479	7e-05	56	0.0	7e-05	NA	-2.3	6.6	0.73	OR 159819.33
+infectious diseases	Viral infection	binary	2769	401603	404372	11000	7e-05	57	4.5e-05	7e-05	NA	-0.81	2.4	0.74	OR 80.88
+neoplasms	Cancer of connective tissue	binary	330	406759	407089	1319	6.9e-05	56	0.0	6.9e-05	NA	-2.3	7.0	0.74	OR 354379.17
+neoplasms	Other non-epithelial cancer of skin	binary	11090	393357	404447	43144	6.9e-05	56	5.9e-05	7e-05	NA	-0.42	1.3	0.74	OR 9.34
+endocrine/metabolic	Polyneuropathy in diabetes	binary	348	387083	387431	1391	7e-05	54	0.0	7e-05	NA	-2.4	7.2	0.74	OR 232028.16
+endocrine/metabolic	Disorders of mineral metabolism	binary	2119	405080	407199	8432	6.9e-05	56	4.1e-05	6.9e-05	NA	-0.95	2.9	0.74	OR 156.61
+endocrine/metabolic	Acidosis	binary	1054	399781	400835	4205	6.9e-05	55	3e-05	6.9e-05	NA	-1.3	4.1	0.74	OR 1282.39
+mental disorders	Major depressive disorder	binary	361	363983	364344	1443	6.6e-05	48	0.0	6.6e-05	NA	-2.3	6.9	0.74	OR 266425.42
+mental disorders	Psychogenic disorder	binary	349	363985	364334	1395	6.6e-05	48	0.0	6.6e-05	NA	-2.4	7.1	0.74	OR 329589.10
+mental disorders	Develomental delays and disorders	binary	350	406625	406975	1399	6.9e-05	56	0.0	6.9e-05	NA	-2.3	7.1	0.74	OR 244744.46
+neurological	Encephalitis	binary	341	406121	406462	1363	6.9e-05	56	0.0	6.9e-05	NA	-2.3	6.9	0.74	OR 287941.51
+neurological	Myopathy	binary	359	405101	405460	1435	6.9e-05	56	0.0	7e-05	NA	-2.3	6.8	0.74	OR 209317.37
+sense organs	Disorders of the globe	binary	336	396052	396388	1343	6.9e-05	55	0.0	6.9e-05	NA	-2.2	6.6	0.74	OR 316080.76
+sense organs	Conductive hearing loss	binary	449	402828	403277	1794	6.9e-05	56	8.7e-06	6.9e-05	NA	-2.0	6.0	0.74	OR 57317.95
+respiratory	Influenza	binary	327	396439	396766	1307	7e-05	56	0.0	7e-05	NA	-2.3	7.1	0.74	OR 342722.70
+respiratory	Other alveolar and parietoalveolar pneumonopathy	binary	327	395583	395910	1307	6.8e-05	54	0.0	6.8e-05	NA	-2.3	6.9	0.74	OR 412808.50
+digestive	Acute periodontitis	binary	665	396444	397109	2656	6.9e-05	55	1.8e-05	6.9e-05	NA	-1.6	5.0	0.74	OR 8146.63
+digestive	Diseases of the jaws	binary	927	396443	397370	3699	6.8e-05	54	2.5e-05	6.9e-05	NA	-1.4	4.2	0.74	OR 2177.06
+digestive	Gastroesophageal laceration-hemorrhage syndrome	binary	341	367706	368047	1363	6.9e-05	51	0.0	6.9e-05	NA	-2.4	7.1	0.74	OR 288100.17
+genitourinary	Fibroadenosis of breast	binary	305	213272	213577	1218	8e-05	34	0.0	8e-05	NA	-2.1	6.6	0.74	OR 230456.96
+genitourinary	Abnormal findings on mammogram or breast exam	binary	1572	400114	401686	6263	7e-05	56	4.2e-05	7e-05	NA	-0.96	2.9	0.74	OR 337.54
+genitourinary	Inflammatory diseases of female pelvic organs	binary	5716	210929	216645	22261	7.9e-05	34	5.9e-05	7.9e-05	NA	-0.51	1.6	0.74	OR 18.30
+genitourinary	Disorders of menstruation and other abnormal bleeding from female genital tract	binary	16312	189127	205439	60067	7.8e-05	32	6.7e-05	7.9e-05	NA	-0.34	1.0	0.74	OR 5.94
+pregnancy complications	Other complications of the puerperium NEC	binary	261	219609	219870	1043	7.9e-05	35	0.0	7.9e-05	NA	-2.5	7.3	0.74	OR 680582.02
+dermatologic	Abnormal granulation tissue	binary	454	402139	402593	1814	7e-05	56	8.6e-06	7e-05	NA	-2.0	5.8	0.74	OR 49903.43
+dermatologic	Diseases of nail, NOS	binary	353	400628	400981	1411	7e-05	56	0.0	7e-05	NA	-2.3	6.8	0.74	OR 212499.50
+dermatologic	Sebaceous cyst	binary	8833	397542	406375	34564	6.9e-05	56	8.2e-05	6.9e-05	NA	0.46	1.4	0.74	OR 12.14
+musculoskeletal	Osteoarthrosis, localized, secondary	binary	347	378889	379236	1387	6.8e-05	52	0.0	6.9e-05	NA	-2.2	6.8	0.74	OR 282978.06
+congenital anomalies	Upper gastrointestinal congenital anomalies	binary	326	405003	405329	1303	6.8e-05	55	0.0	6.8e-05	NA	-2.4	7.4	0.74	OR 421011.72
+congenital anomalies	Lower gastrointestinal congenital anomalies	binary	356	405001	405357	1423	6.8e-05	55	0.0	6.8e-05	NA	-2.3	6.9	0.74	OR 241157.08
+neoplasms	Colon cancer	binary	3108	380932	384040	12331	6.8e-05	52	4.8e-05	6.8e-05	NA	-0.76	2.4	0.75	OR 67.33
+neoplasms	Myeloid leukemia, acute	binary	328	402714	403042	1311	7e-05	56	0.0	7e-05	NA	-2.2	7.0	0.75	OR 336101.45
+endocrine/metabolic	Simple and unspecified goiter	binary	599	389743	390342	2392	6.8e-05	53	2e-05	6.8e-05	NA	-1.6	5.0	0.75	OR 14148.42
+endocrine/metabolic	Disorders of protein plasma/amino-acid transport and metabolism	binary	302	406469	406771	1207	6.8e-05	55	0.0	6.8e-05	NA	-2.3	7.4	0.75	OR 697145.29
+hematopoietic	Primary thrombocytopenia	binary	418	404524	404942	1670	6.8e-05	55	9.3e-06	6.8e-05	NA	-2.0	6.2	0.75	OR 92790.63
+mental disorders	Suicide or self-inflicted injury	binary	310	363984	364294	1239	6.6e-05	48	0.0	6.6e-05	NA	-3.2	10.0	0.75	OR 715283.19
+sense organs	Nonsenile Cataract	binary	69	386958	387027	276	6.8e-05	53	0.00023	6.8e-05	NA	4.7	15.0	0.75	OR 1664440937114.89
+sense organs	Otalgia	binary	307	403146	403453	1227	6.7e-05	54	0.0	6.7e-05	NA	-2.4	7.6	0.75	OR 689739.60
+circulatory system	Ventricular fibrillation and flutter	binary	343	379217	379560	1371	6.9e-05	52	0.0	6.9e-05	NA	-2.3	7.3	0.75	OR 277677.70
+circulatory system	Cerebral artery occlusion, with cerebral infarction	binary	1680	397135	398815	6692	6.8e-05	54	3.7e-05	6.9e-05	NA	-1.1	3.4	0.75	OR 303.24
+respiratory	Empyema and pneumothorax	binary	1132	395580	396712	4515	6.8e-05	54	3.1e-05	6.8e-05	NA	-1.3	4.0	0.75	OR 1050.36
+respiratory	Respiratory abnormalities	binary	610	406590	407200	2436	6.9e-05	56	1.9e-05	6.9e-05	NA	-1.7	5.3	0.75	OR 12109.51
+digestive	Dentofacial anomalies, including malocclusion	binary	330	396444	396774	1319	6.9e-05	55	0.0	6.9e-05	NA	-2.2	6.9	0.75	OR 354426.93
+digestive	Cysts of the jaws	binary	328	396444	396772	1311	6.9e-05	55	0.0	6.9e-05	NA	-2.3	7.2	0.75	OR 368473.50
+digestive	Dyspepsia and other specified disorders of function of stomach	binary	257	376447	376704	1027	6.6e-05	50	0.0	6.6e-05	NA	-3.0	9.3	0.75	OR 2687393.09
+digestive	Acute appendicitis	binary	2599	403886	406485	10330	6.9e-05	56	4.5e-05	6.9e-05	NA	-0.83	2.5	0.75	OR 96.16
+digestive	Ulcerative colitis (chronic)	binary	537	333378	333915	2145	6.5e-05	43	1.5e-05	6.5e-05	NA	-1.9	5.9	0.75	OR 30476.04
+digestive	Other biliary tract disease	binary	3867	389625	393492	15316	7e-05	55	5.2e-05	7e-05	NA	-0.63	2.0	0.75	OR 41.38
+genitourinary	Other signs and symptoms in breast	binary	702	405230	405932	2803	6.9e-05	56	2.8e-05	6.9e-05	NA	-1.5	4.6	0.75	OR 6406.49
+genitourinary	Polyp of female genital organs	binary	10525	207563	218088	40068	7.7e-05	34	9e-05	7.6e-05	NA	0.37	1.2	0.75	OR 8.98
+dermatologic	Superficial cellulitis and abscess	binary	7213	395974	403187	28336	6.9e-05	56	5.4e-05	7e-05	NA	-0.49	1.6	0.75	OR 15.75
+dermatologic	Systemic lupus erythematosus	binary	338	399660	399998	1351	6.8e-05	54	0.0	6.9e-05	NA	-2.2	6.9	0.75	OR 333937.32
+musculoskeletal	Other allied disorders of spine	binary	351	390235	390586	1403	6.9e-05	54	0.00013	6.9e-05	NA	2.2	7.0	0.75	OR 240511.16
+musculoskeletal	Malunion and nonunion of fracture	binary	1230	389420	390650	4905	7.1e-05	55	0.00011	7.1e-05	NA	1.2	3.6	0.75	OR 687.08
+musculoskeletal	Hallux rigidus	binary	1553	393243	394796	6188	7e-05	55	4.3e-05	7.1e-05	NA	-0.96	3.0	0.75	OR 349.76
+musculoskeletal	Loose body in joint	binary	332	400907	401239	1327	6.9e-05	55	0.0	6.9e-05	NA	-2.3	7.3	0.75	OR 341015.56
+musculoskeletal	Pathologic fracture	binary	515	399563	400078	2057	6.8e-05	54	0.00013	6.8e-05	NA	1.8	5.5	0.75	OR 29914.21
+congenital anomalies	Other specified congenital anomalies of kidney	binary	332	405003	405335	1327	6.8e-05	55	0.0	6.8e-05	NA	-2.3	7.2	0.75	OR 374353.40
+congenital anomalies	Congenital osteodystrophies	binary	435	406081	406516	1738	6.9e-05	56	9e-06	6.9e-05	NA	-1.9	6.2	0.75	OR 68257.40
+infectious diseases	Chronic hepatitis	binary	275	401601	401876	1099	7e-05	56	0.0	7e-05	NA	-2.2	7.3	0.76	OR 1084377.96
+injuries & poisonings	Asphyxia and hypoxemia	binary	315	406887	407202	1259	6.9e-05	56	0.0	6.9e-05	NA	-2.4	7.8	0.76	OR 478582.09
+neoplasms	Cancer of other female genital organs (excluding uterus and ovary)	binary	303	201515	201818	1210	7.9e-05	32	0.0	8e-05	NA	-2.0	6.7	0.76	OR 259657.11
+neoplasms	Cancer of other male genital organs	binary	448	180550	180998	1788	5.8e-05	21	8.7e-06	5.8e-05	NA	-2.1	7.1	0.76	OR 158210.76
+neoplasms	Large cell lymphoma	binary	580	402713	403293	2317	7e-05	56	2e-05	7e-05	NA	-1.6	5.3	0.76	OR 14363.27
+hematopoietic	Personal history of diseases of blood and blood-forming organs	binary	289	399653	399942	1155	6.9e-05	55	0.0	6.9e-05	NA	-2.2	7.3	0.76	OR 850752.57
+mental disorders	Delirium due to conditions classified elsewhere	binary	648	400597	401245	2588	6.8e-05	55	2.4e-05	6.8e-05	NA	-1.6	5.2	0.76	OR 9791.55
+neurological	Nerve root and plexus disorders	binary	1131	392385	393516	4511	7e-05	55	3.5e-05	7e-05	NA	-1.1	3.6	0.76	OR 953.27
+sense organs	Nystagmus and other irregular eye movements	binary	214	399529	399743	856	7e-05	56	0.00015	7e-05	NA	2.7	9.0	0.76	OR 6933700.56
+sense organs	Cholesteatoma	binary	606	403145	403751	2420	6.7e-05	54	1.9e-05	6.7e-05	NA	-1.7	5.6	0.76	OR 14364.00
+circulatory system	Cardiac arrest and ventricular fibrillation	binary	1191	379215	380406	4749	6.9e-05	52	3.3e-05	6.9e-05	NA	-1.2	3.8	0.76	OR 840.50
+circulatory system	Premature beats	binary	534	379217	379751	2133	6.9e-05	52	0.00012	6.9e-05	NA	1.8	5.7	0.76	OR 23111.25
+circulatory system	Other aneurysm	binary	1890	398706	400596	7524	6.7e-05	54	9.1e-05	6.7e-05	NA	0.99	3.2	0.76	OR 227.95
+respiratory	Chronic pharyngitis and nasopharyngitis	binary	961	388553	389514	3835	6.6e-05	51	2.8e-05	6.6e-05	NA	-1.3	4.5	0.76	OR 2127.22
+respiratory	Allergic rhinitis	binary	1053	388552	389605	4201	6.6e-05	51	3e-05	6.6e-05	NA	-1.3	4.2	0.76	OR 1511.79
+digestive	Anomalies of tooth position/malocclusion	binary	304	396444	396748	1215	6.9e-05	55	0.0	6.9e-05	NA	-2.2	7.2	0.76	OR 605040.47
+digestive	Glossitis	binary	298	401594	401892	1191	6.7e-05	54	0.0	6.7e-05	NA	-2.4	7.7	0.76	OR 843606.17
+digestive	Ulceration of intestine	binary	671	333377	334048	2679	6.5e-05	43	2.3e-05	6.5e-05	NA	-1.5	5.0	0.76	OR 10283.15
+digestive	Intestinal malabsorption (non-celiac)	binary	298	333378	333676	1191	6.5e-05	43	0.0	6.5e-05	NA	-2.3	7.4	0.76	OR 1040089.71
+digestive	Hepatomegaly	binary	296	398277	398573	1183	6.9e-05	55	0.0	6.9e-05	NA	-2.4	8.1	0.76	OR 723313.56
+digestive	Cholesterolosis of gallbladder	binary	456	389621	390077	1822	7.1e-05	55	0.00014	7e-05	NA	1.7	5.5	0.76	OR 45163.22
+genitourinary	Lump or mass in breast	binary	1521	400114	401635	6061	7e-05	56	4.4e-05	7e-05	NA	-0.92	3.0	0.76	OR 371.71
+genitourinary	Other nonmalignant breast conditions	binary	1646	405229	406875	6557	6.9e-05	56	4.5e-05	6.9e-05	NA	-0.89	2.9	0.76	OR 308.21
+genitourinary	Vaginal enterocele, congenital or acquired	binary	679	207908	208587	2707	7.8e-05	33	2.9e-05	7.8e-05	NA	-1.3	4.5	0.76	OR 4397.57
+genitourinary	Noninflammatory disorders of ovary, fallopian tube, and broad ligament	binary	726	210805	211531	2894	8e-05	34	0.00013	8e-05	NA	1.3	4.2	0.76	OR 3015.12
+genitourinary	Ovarian cyst	binary	4758	189127	193885	18565	8e-05	31	9.6e-05	7.9e-05	NA	0.53	1.7	0.76	OR 23.64
+pregnancy complications	Excessive vomiting in pregnancy	binary	213	219860	220073	851	7.9e-05	35	0.0	7.9e-05	NA	-2.6	8.4	0.76	OR 2857821.02
+pregnancy complications	Other perinatal conditions of fetus or newborn	binary	109	407093	407202	436	6.9e-05	56	0.00022	6.9e-05	NA	3.3	11.0	0.76	OR 4501210666.64
+dermatologic	Corns and callosities	binary	290	402139	402429	1159	7e-05	56	0.0	7e-05	NA	-2.1	6.9	0.76	OR 753586.33
+musculoskeletal	Osteitis deformans and osteopathies associated with other disorders classified elsewhere	binary	278	389420	389698	1111	7.1e-05	55	0.0	7.1e-05	NA	-2.1	6.9	0.76	OR 912424.44
+symptoms	Other abnormal blood chemistry	binary	6374	400623	406997	25097	6.8e-05	55	7.7e-05	6.8e-05	NA	0.55	1.8	0.76	OR 19.12
+injuries & poisonings	Open wound of finger(s)	binary	91	398898	398989	364	7e-05	56	0.00017	7e-05	NA	4.7	16.0	0.76	OR 30836562510.57
+infectious diseases	Gram positive septicemia	binary	493	392085	392578	1970	6.7e-05	53	1.6e-05	6.7e-05	NA	-1.9	6.2	0.77	OR 40606.26
+infectious diseases	Dermatophytosis	binary	272	404552	404824	1087	6.8e-05	55	0.0	6.8e-05	NA	-2.4	8.3	0.77	OR 1435229.58
+infectious diseases	Dermatophytosis / Dermatomycosis	binary	278	404552	404830	1111	6.8e-05	55	0.0	6.8e-05	NA	-2.4	8.2	0.77	OR 1230729.16
+neoplasms	Cancer of larynx	binary	264	405058	405322	1055	6.9e-05	56	0.0	6.9e-05	NA	-2.6	8.8	0.77	OR 1599556.30
+neoplasms	Malignant neoplasm of uterus	binary	1282	193769	195051	5094	8.2e-05	32	5.2e-05	8.2e-05	NA	-0.83	2.9	0.77	OR 389.26
+neoplasms	Lipoma of skin and subcutaneous tissue	binary	4589	399888	404477	18148	6.9e-05	56	5.2e-05	6.9e-05	NA	-0.55	1.9	0.77	OR 31.34
+neoplasms	Nevus, non-neoplastic	binary	594	398901	399495	2372	7e-05	56	0.00012	7e-05	NA	1.5	5.2	0.77	OR 12825.38
+neoplasms	Other benign neoplasm of uterus	binary	355	203949	204304	1418	7.9e-05	32	1.1e-05	8e-05	NA	-1.8	6.0	0.77	OR 100635.43
+neoplasms	Benign neoplasm of thyroid glands	binary	265	405669	405934	1059	6.9e-05	56	0.0	6.9e-05	NA	-2.2	7.4	0.77	OR 1556995.64
+neoplasms	Benign neoplasm of other endocrine glands and related structures	binary	860	405668	406528	3433	6.9e-05	56	3.2e-05	6.9e-05	NA	-1.2	4.2	0.77	OR 2753.45
+endocrine/metabolic	Nontoxic nodular goiter	binary	1105	389741	390846	4408	6.8e-05	53	3.9e-05	6.8e-05	NA	-1.1	3.6	0.77	OR 1142.85
+endocrine/metabolic	Vitamin deficiency	binary	1197	404729	405926	4774	6.9e-05	56	3.6e-05	6.9e-05	NA	-1.1	3.7	0.77	OR 825.91
+endocrine/metabolic	Disorders of plasma protein metabolism	binary	260	406470	406730	1039	6.8e-05	55	0.0	6.8e-05	NA	-2.3	7.9	0.77	OR 1982890.16
+endocrine/metabolic	Other disorders of metabolism	binary	898	405781	406679	3584	6.9e-05	56	3.1e-05	6.9e-05	NA	-1.3	4.3	0.77	OR 2325.22
+mental disorders	Adjustment reaction	binary	292	363984	364276	1167	6.6e-05	48	0.0	6.6e-05	NA	-2.4	8.2	0.77	OR 1076655.91
+neurological	Convulsions	binary	2233	393437	395670	8882	6.8e-05	54	8.7e-05	6.8e-05	NA	0.85	2.9	0.77	OR 142.63
+neurological	Muscular dystrophies and other myopathies	binary	469	405101	405570	1874	6.9e-05	56	1.7e-05	7e-05	NA	-1.8	6.0	0.77	OR 45271.98
+sense organs	Progressive myopia	binary	250	396052	396302	999	6.9e-05	55	0.0	6.9e-05	NA	-2.2	7.6	0.77	OR 2372902.84
+sense organs	Hypermetropia	binary	251	404788	405039	1003	6.9e-05	56	0.0	6.9e-05	NA	-2.2	7.6	0.77	OR 2304263.09
+sense organs	Infection of the eye	binary	552	397602	398154	2205	7e-05	56	2.1e-05	7e-05	NA	-1.6	5.3	0.77	OR 18250.57
+sense organs	Disorders of optic nerve and visual pathways	binary	360	399529	399889	1439	7e-05	56	1.1e-05	7e-05	NA	-1.9	6.4	0.77	OR 188522.19
+circulatory system	Subdural hemorrhage	binary	266	397137	397403	1063	6.8e-05	54	0.0	6.9e-05	NA	-2.5	8.7	0.77	OR 1682539.13
+circulatory system	Aortic aneurysm	binary	1457	398705	400162	5807	6.7e-05	54	3.8e-05	6.7e-05	NA	-1.1	3.7	0.77	OR 483.05
+circulatory system	Orthostatic hypotension	binary	1334	386242	387576	5318	7e-05	54	0.0001	6.9e-05	NA	1.1	3.5	0.77	OR 554.58
+respiratory	Paralysis/spasm of vocal cords or larynx	binary	263	388552	388815	1051	6.6e-05	51	0.0	6.6e-05	NA	-2.4	8.2	0.77	OR 2267520.35
+respiratory	Pneumoconiosis	binary	243	395582	395825	971	6.8e-05	54	0.0	6.8e-05	NA	-2.7	9.2	0.77	OR 3264138.25
+digestive	Disturbances in tooth eruption	binary	2353	396446	398799	9356	6.8e-05	54	4.8e-05	6.9e-05	NA	-0.76	2.7	0.77	OR 125.55
+digestive	Impaction of intestine	binary	267	333379	333646	1067	6.5e-05	43	0.0	6.5e-05	NA	-2.3	8.0	0.77	OR 2272433.39
+genitourinary	Cyst of kidney, acquired	binary	1255	395834	397089	5004	6.9e-05	55	3.7e-05	6.9e-05	NA	-1.1	3.7	0.77	OR 706.37
+genitourinary	Urethral stricture (not specified as infectious)	binary	3316	393016	396332	13153	6.9e-05	55	4.7e-05	7e-05	NA	-0.68	2.3	0.77	OR 57.19
+genitourinary	Balanoposthitis	binary	286	169005	169291	1142	5.5e-05	19	0.0	5.5e-05	NA	-2.5	8.8	0.77	OR 4782925.13
+genitourinary	Pelvic inflammatory disease, NOS	binary	350	210937	211287	1398	7.9e-05	33	1.1e-05	7.9e-05	NA	-1.9	6.4	0.77	OR 109182.61
+genitourinary	Inflammatory diseases of uterus, except cervix	binary	276	210936	211212	1103	7.9e-05	33	0.0	7.9e-05	NA	-2.0	7.0	0.77	OR 470439.73
+pregnancy complications	Other complications of pregnancy NEC	binary	2226	217862	220088	8814	7.9e-05	35	0.00011	7.8e-05	NA	0.75	2.6	0.77	OR 101.46
+dermatologic	Unspecified erythematous condition	binary	466	400951	401417	1862	7e-05	56	0.00013	7e-05	NA	1.7	5.8	0.77	OR 43383.24
+musculoskeletal	Osteitis deformans [Paget's disease of bone]	binary	263	389420	389683	1051	7.1e-05	55	0.0	7.1e-05	NA	-2.0	7.0	0.77	OR 1341806.27
+injuries & poisonings	Concussion	binary	243	403782	404025	971	6.8e-05	55	0.0	6.8e-05	NA	-2.5	8.7	0.77	OR 3263833.08
+injuries & poisonings	Anticoagulants causing adverse effects	binary	275	380140	380415	1099	6.9e-05	52	0.0	6.9e-05	NA	-2.3	7.8	0.77	OR 1199142.89
+injuries & poisonings	Poisoning by agents primarily affecting blood constituents	binary	281	380140	380421	1123	6.9e-05	52	0.0	6.9e-05	NA	-2.3	7.8	0.77	OR 1031975.05
+infectious diseases	Viral hepatitis C	binary	254	401602	401856	1015	7e-05	56	0.0	7e-05	NA	-2.5	8.8	0.78	OR 1903480.70
+injuries & poisonings	Crushing injury	binary	255	406947	407202	1019	6.9e-05	56	0.0	6.9e-05	NA	-2.5	9.0	0.78	OR 2053303.91
+endocrine/metabolic	Graves' disease	binary	456	389744	390200	1822	6.8e-05	53	0.00013	6.8e-05	NA	1.6	5.7	0.78	OR 57062.10
+endocrine/metabolic	Type 1 diabetes with ketoacidosis	binary	239	387081	387320	955	7e-05	54	0.0	7e-05	NA	-2.4	8.4	0.78	OR 2975488.78
+endocrine/metabolic	Adrenal hypofunction	binary	361	403661	404022	1443	6.9e-05	56	0.00013	6.9e-05	NA	1.9	6.6	0.78	OR 202333.24
+endocrine/metabolic	Glucocorticoid deficiency	binary	360	403661	404021	1439	6.9e-05	56	0.00013	6.9e-05	NA	1.9	6.6	0.78	OR 205790.39
+endocrine/metabolic	Ovarian dysfunction	binary	238	218078	218316	951	7.9e-05	34	0.00016	7.9e-05	NA	2.0	7.4	0.78	OR 1282112.90
+endocrine/metabolic	Hyperosmolality and/or hypernatremia	binary	239	399782	400021	955	6.9e-05	55	0.0	6.9e-05	NA	-2.4	8.8	0.78	OR 3313082.46
+endocrine/metabolic	Fluid overload	binary	451	399784	400235	1802	6.9e-05	55	1.7e-05	6.9e-05	NA	-1.8	6.2	0.78	OR 55944.89
+endocrine/metabolic	Disorders involving the immune mechanism	binary	249	406707	406956	995	6.9e-05	56	0.0	6.9e-05	NA	-2.2	8.0	0.78	OR 2443477.02
+mental disorders	Bipolar	binary	1057	363983	365040	4216	6.6e-05	48	3.3e-05	6.6e-05	NA	-1.2	4.2	0.78	OR 1492.03
+neurological	Anterior horn cell disease	binary	244	393433	393677	975	6.8e-05	54	0.0	6.8e-05	NA	-2.4	8.6	0.78	OR 3165381.86
+neurological	Encephalopathy, not elsewhere classified	binary	248	393433	393681	991	6.8e-05	54	0.0	6.8e-05	NA	-2.5	9.0	0.78	OR 2804290.30
+sense organs	Degeneration of macula and posterior pole of retina	binary	2183	395156	397339	8684	6.9e-05	55	5.2e-05	6.9e-05	NA	-0.73	2.6	0.78	OR 145.45
+sense organs	Macular degeneration (senile) of retina NOS	binary	2180	395156	397336	8672	6.9e-05	55	5.2e-05	6.9e-05	NA	-0.73	2.6	0.78	OR 145.95
+sense organs	Disorders of refraction and accommodation; blindness and low vision	binary	2402	404788	407190	9551	6.9e-05	56	4.9e-05	6.9e-05	NA	-0.72	2.5	0.78	OR 115.40
+sense organs	Tympanosclerosis and middle ear disease related to otitis media	binary	241	403146	403387	963	6.7e-05	54	0.0	6.7e-05	NA	-2.4	8.7	0.78	OR 3884310.33
+circulatory system	Coronary atherosclerosis	binary	20454	374655	395109	77581	6.8e-05	54	5.8e-05	6.8e-05	NA	-0.31	1.1	0.78	OR 5.36
+circulatory system	Primary pulmonary hypertension	binary	447	400269	400716	1786	7e-05	56	0.00013	7e-05	NA	1.6	5.7	0.78	OR 54293.13
+circulatory system	Arrhythmia (cardiac) NOS	binary	950	379216	380166	3791	6.9e-05	52	0.0001	6.9e-05	NA	1.2	4.2	0.78	OR 1877.20
+circulatory system	Abnormal function study of cardiovascular system	binary	521	400869	401390	2081	6.8e-05	55	0.00011	6.8e-05	NA	1.6	5.8	0.78	OR 28187.34
+circulatory system	Arteritis NOS	binary	239	398705	398944	955	6.7e-05	53	0.0	6.7e-05	NA	-2.3	8.5	0.78	OR 4138398.07
+circulatory system	Iatrogenic hypotension	binary	235	386239	386474	939	6.9e-05	53	0.0	6.9e-05	NA	-2.3	8.3	0.78	OR 3762913.95
+digestive	Gingival and periodontal diseases	binary	1679	396444	398123	6688	6.9e-05	55	9.3e-05	6.9e-05	NA	0.88	3.1	0.78	OR 291.39
+digestive	Celiac disease	binary	1846	333378	335224	7343	6.5e-05	44	4.4e-05	6.5e-05	NA	-0.85	3.0	0.78	OR 264.95
+digestive	Obstruction of bile duct	binary	773	389622	390395	3086	7e-05	55	3e-05	7e-05	NA	-1.3	4.5	0.78	OR 3999.82
+genitourinary	Chronic interstitial cystitis	binary	248	378354	378602	991	6.6e-05	50	0.0	6.6e-05	NA	-2.2	7.7	0.78	OR 3506418.64
+genitourinary	Hypertrophy of breast (Gynecomastia)	binary	849	400114	400963	3389	7e-05	56	3.2e-05	7e-05	NA	-1.2	4.3	0.78	OR 2737.01
+genitourinary	Chronic inflammatory pelvic disease	binary	421	210937	211358	1681	7.9e-05	33	1.9e-05	7.9e-05	NA	-1.6	5.7	0.78	OR 39308.83
+genitourinary	Vaginitis and vulvovaginitis	binary	427	210937	211364	1705	7.9e-05	33	1.8e-05	7.9e-05	NA	-1.6	5.5	0.78	OR 36488.91
+genitourinary	Genital prolapse	binary	11787	207910	219697	44618	7.9e-05	35	9.3e-05	7.8e-05	NA	0.3	1.1	0.78	OR 7.79
+genitourinary	Dystrophy of female genital tract	binary	237	210673	210910	947	7.8e-05	33	0.0	7.8e-05	NA	-2.0	7.4	0.78	OR 1445472.70
+pregnancy complications	Diabetes or abnormal glucose tolerance complicating pregnancy	binary	193	219789	219982	771	7.9e-05	35	0.0	7.9e-05	NA	-2.4	8.5	0.78	OR 6053314.33
+musculoskeletal	Osteoarthrosis, generalized	binary	597	378890	379487	2384	6.8e-05	52	2.6e-05	6.9e-05	NA	-1.4	5.1	0.78	OR 14379.22
+musculoskeletal	Osteoarthrosis	binary	28212	378902	407114	105028	6.9e-05	56	7.8e-05	6.9e-05	NA	0.23	0.8	0.78	OR 4.19
+injuries & poisonings	Fracture of vertebral column without mention of spinal cord injury	binary	1355	386071	387426	5401	7.1e-05	55	4e-05	7.1e-05	NA	-0.96	3.5	0.78	OR 505.19
+injuries & poisonings	Chronic dermatitis due to solar radiation	binary	250	403086	403336	999	7e-05	56	0.0	7e-05	NA	-2.3	7.9	0.78	OR 2135732.03
+neoplasms	Benign neoplasm of bone and articular cartilage	binary	317	369610	369927	1267	7.2e-05	53	1.2e-05	7.2e-05	NA	-1.8	6.9	0.79	OR 349169.42
+neoplasms	Benign neoplasm of other female genital organs	binary	220	192375	192595	879	8.2e-05	32	0.0	8.2e-05	NA	-2.0	7.5	0.79	OR 1720925.03
+endocrine/metabolic	Other disorders of lipoid metabolism	binary	230	405784	406014	919	6.9e-05	56	0.0	6.9e-05	NA	-2.3	8.8	0.79	OR 4430725.49
+mental disorders	Vascular dementia	binary	201	400598	400799	804	6.8e-05	55	0.0	6.8e-05	NA	-2.5	9.7	0.79	OR 14509371.46
+mental disorders	Personality disorders	binary	333	363985	364318	1331	6.6e-05	48	1.2e-05	6.6e-05	NA	-2.0	7.7	0.79	OR 445510.04
+neurological	Hydrocephalus	binary	502	393432	393934	2005	6.7e-05	53	2.3e-05	6.8e-05	NA	-1.5	5.8	0.79	OR 36909.35
+neurological	Essential tremor	binary	216	393432	393648	864	6.8e-05	54	0.0	6.8e-05	NA	-2.2	8.4	0.79	OR 8103441.97
+sense organs	Aphakia and other disorders of lens	binary	1816	399532	401348	7231	7e-05	56	5.4e-05	7e-05	NA	-0.72	2.8	0.79	OR 225.46
+sense organs	Dizziness and giddiness (Light-headedness and vertigo)	binary	4591	401095	405686	18156	6.9e-05	56	5.4e-05	7e-05	NA	-0.51	1.9	0.79	OR 31.31
+circulatory system	Acute pericarditis	binary	223	403885	404108	892	6.8e-05	55	0.0	6.8e-05	NA	-2.4	9.2	0.79	OR 6300623.90
+circulatory system	Symptoms involving cardiovascular system	binary	196	400868	401064	784	6.8e-05	55	0.00014	6.8e-05	NA	2.5	9.3	0.79	OR 17880286.23
+circulatory system	Hemorrhoids	binary	23787	367911	391698	89370	6.9e-05	54	6.3e-05	6.9e-05	NA	-0.23	0.87	0.79	OR 4.72
+circulatory system	Hypotension NOS	binary	3499	386241	389740	13870	6.9e-05	54	5.2e-05	6.9e-05	NA	-0.58	2.2	0.79	OR 51.44
+respiratory	Other diseases of lung	binary	752	406415	407167	3002	6.9e-05	56	3.1e-05	6.9e-05	NA	-1.3	4.7	0.79	OR 4765.52
+respiratory	Wheezing	binary	220	398129	398349	880	6.8e-05	54	0.0	6.8e-05	NA	-2.3	8.8	0.79	OR 7007894.33
+digestive	Jaw disease NOS	binary	233	396443	396676	931	6.9e-05	55	0.0	6.9e-05	NA	-2.2	8.6	0.79	OR 4014364.42
+digestive	Diaphragmatic hernia	binary	26993	360063	387056	100442	6.6e-05	51	6e-05	6.6e-05	NA	-0.24	0.89	0.79	OR 4.47
+digestive	Umbilical hernia	binary	3708	360063	363771	14681	6.6e-05	48	7.6e-05	6.6e-05	NA	0.64	2.4	0.79	OR 50.20
+digestive	Symptoms involving digestive system	binary	15904	333383	349287	60719	6.6e-05	46	7.7e-05	6.5e-05	NA	0.28	1.1	0.79	OR 6.86
+genitourinary	Acute prostatitis	binary	234	169004	169238	935	5.5e-05	19	0.0	5.5e-05	NA	-2.5	9.7	0.79	OR 24184933.68
+genitourinary	Pelvic peritoneal adhesions, female (postoperative) (postinfection)	binary	2536	210933	213469	10023	8e-05	34	0.0001	7.9e-05	NA	0.61	2.3	0.79	OR 74.05
+genitourinary	Disorders secondary to childbirth, surgery, trauma	binary	302	207908	208210	1206	7.8e-05	32	1.3e-05	7.8e-05	NA	-1.8	6.7	0.79	OR 286991.89
+genitourinary	Premenopausal menorrhagia	binary	309	189131	189440	1234	7.9e-05	30	1.3e-05	7.9e-05	NA	-1.8	6.7	0.79	OR 230103.90
+pregnancy complications	Venous/cerebrovascular complications embolism in pregnancy and the puerperium	binary	164	219608	219772	656	7.9e-05	35	0.0	7.9e-05	NA	-2.4	9.1	0.79	OR 22737517.48
+dermatologic	Other specified erythematous conditions	binary	236	400950	401186	943	7e-05	56	0.0	7e-05	NA	-2.2	8.1	0.79	OR 3269489.89
+dermatologic	Keloid scar	binary	216	402139	402355	864	7e-05	56	0.0	7e-05	NA	-2.2	8.3	0.79	OR 6445036.59
+dermatologic	Disorders of sweat glands	binary	228	397535	397763	911	6.9e-05	55	0.0	6.9e-05	NA	-2.3	8.6	0.79	OR 4737888.67
+musculoskeletal	Ankylosing spondylitis	binary	617	363561	364178	2464	6.9e-05	50	2.5e-05	6.9e-05	NA	-1.4	5.4	0.79	OR 11489.41
+musculoskeletal	Displacement of intervertebral disc	binary	512	390232	390744	2045	6.9e-05	54	2.3e-05	6.9e-05	NA	-1.6	5.8	0.79	OR 28600.76
+congenital anomalies	Congenital anomalies of intestine	binary	225	405001	405226	900	6.8e-05	55	0.0	6.8e-05	NA	-2.3	8.8	0.79	OR 5876357.07
+congenital anomalies	Other and unspecified congenital anomalies	binary	216	406232	406448	864	6.9e-05	56	0.0	6.9e-05	NA	-2.3	8.7	0.79	OR 7217189.86
+injuries & poisonings	Open wound of nose and sinus	binary	220	398898	399118	880	7e-05	56	0.0	7e-05	NA	-2.4	9.0	0.79	OR 5585832.42
+injuries & poisonings	Broken tooth	binary	229	398898	399127	915	7e-05	56	0.0	7e-05	NA	-2.3	9.0	0.79	OR 4104392.02
+injuries & poisonings	Poisoning by primarily systemic agents	binary	223	380139	380362	891	6.9e-05	52	0.0	6.9e-05	NA	-2.3	8.4	0.79	OR 5624093.74
+injuries & poisonings	Personal history of allergy to medicinal agents	binary	234	380137	380371	935	6.9e-05	52	0.0	6.9e-05	NA	-2.2	8.0	0.79	OR 3886718.35
+injuries & poisonings	Sepsis	binary	3026	404176	407202	12014	6.9e-05	56	5.2e-05	6.9e-05	NA	-0.62	2.3	0.79	OR 68.98
+injuries & poisonings	Sepsis and SIRS	binary	3026	404176	407202	12014	6.9e-05	56	5.2e-05	6.9e-05	NA	-0.62	2.3	0.79	OR 68.98
+infectious diseases	Streptococcus infection	binary	1637	392087	393724	6521	6.7e-05	53	4.3e-05	6.7e-05	NA	-0.83	3.4	0.8	OR 341.03
+infectious diseases	Herpes simplex	binary	211	401600	401811	844	7e-05	56	0.0	7e-05	NA	-2.3	8.9	0.8	OR 7751587.62
+neoplasms	Malignant neoplasm of small intestine, including duodenum	binary	190	391483	391673	760	7.1e-05	56	0.0	7.1e-05	NA	-2.3	9.1	0.8	OR 16169413.32
+neoplasms	Malignant neoplasm of retroperitoneum and peritoneum	binary	193	391483	391676	772	7.1e-05	56	0.0	7.1e-05	NA	-2.0	7.9	0.8	OR 14206140.52
+neoplasms	Cervical cancer	binary	271	193708	193979	1082	8.2e-05	32	1.4e-05	8.2e-05	NA	-1.7	6.8	0.8	OR 416066.55
+neoplasms	Vascular hamartomas and non-neoplastic nevi	binary	631	398900	399531	2520	7e-05	56	0.00011	7e-05	NA	1.3	5.1	0.8	OR 9682.62
+endocrine/metabolic	Paraproteinemia	binary	191	406469	406660	764	6.8e-05	55	0.0	6.8e-05	NA	-2.3	9.2	0.8	OR 22213535.60
+endocrine/metabolic	Unspecified disorder of lipoid metabolism	binary	211	371432	371643	844	6.6e-05	49	0.0	6.6e-05	NA	-2.3	9.0	0.8	OR 12451635.09
+endocrine/metabolic	Immunity deficiency	binary	209	406706	406915	836	6.9e-05	56	0.0	6.9e-05	NA	-2.3	8.8	0.8	OR 9380222.57
+neurological	Trigeminal nerve disorders [CN5]	binary	463	392385	392848	1850	7e-05	55	2.5e-05	7e-05	NA	-1.4	5.7	0.8	OR 44912.03
+neurological	Myoneural disorders	binary	211	405102	405313	844	6.9e-05	56	0.0	7e-05	NA	-2.3	8.9	0.8	OR 8691905.17
+sense organs	Astigmatism	binary	190	404786	404976	760	6.9e-05	56	0.0	6.9e-05	NA	-2.2	8.9	0.8	OR 20528452.43
+sense organs	Disorders of external ear	binary	642	405771	406413	2564	6.9e-05	56	3.1e-05	6.9e-05	NA	-1.3	5.1	0.8	OR 9554.95
+sense organs	Eustachian tube disorders	binary	193	403146	403339	772	6.7e-05	54	0.0	6.7e-05	NA	-2.4	9.7	0.8	OR 23057950.24
+sense organs	Meniere's disease	binary	574	401102	401676	2293	6.9e-05	55	2.7e-05	7e-05	NA	-1.4	5.2	0.8	OR 16183.65
+sense organs	Other disorders of ear	binary	201	402827	403028	804	6.9e-05	56	0.0	6.9e-05	NA	-2.3	9.2	0.8	OR 12869357.98
+circulatory system	Cerebral aneurysm	binary	393	397139	397532	1570	6.8e-05	54	2e-05	6.9e-05	NA	-1.6	6.4	0.8	OR 132725.95
+circulatory system	Arterial embolism and thrombosis of lower extremity artery	binary	553	398706	399259	2209	6.7e-05	54	9.9e-05	6.7e-05	NA	1.6	6.2	0.8	OR 22474.19
+respiratory	Acute sinusitis	binary	196	404740	404936	784	6.9e-05	56	0.0	6.9e-05	NA	-2.2	8.8	0.8	OR 15834924.44
+respiratory	Painful respiration	binary	207	398129	398336	828	6.8e-05	54	0.0	6.8e-05	NA	-2.3	9.1	0.8	OR 11406633.74
+genitourinary	Anatomical abnormatilies of kidney and ureters	binary	208	395834	396042	832	6.9e-05	55	0.0	6.9e-05	NA	-2.3	9.1	0.8	OR 9749753.78
+genitourinary	Male infertility and abnormal spermatozoa	binary	214	167468	167682	855	5.6e-05	19	0.0	5.6e-05	NA	-2.5	9.7	0.8	OR 44793428.01
+genitourinary	Prolapse of vaginal vault after hysterectomy	binary	511	207909	208420	2039	7.8e-05	33	3.1e-05	7.8e-05	NA	-1.3	5.1	0.8	OR 15773.16
+pregnancy complications	Hyperemesis gravidarum	binary	152	219860	220012	608	7.9e-05	35	0.0	7.9e-05	NA	-2.5	9.8	0.8	OR 43793864.58
+dermatologic	Localized superficial swelling, mass, or lump	binary	282	401684	401966	1127	6.9e-05	55	1.4e-05	6.9e-05	NA	-1.8	7.4	0.8	OR 1006666.81
+musculoskeletal	Juvenile osteochondrosis	binary	207	389418	389625	828	7.1e-05	55	0.0	7.1e-05	NA	-2.2	8.7	0.8	OR 8063136.23
+musculoskeletal	Other specified osteoporosis	binary	530	399564	400094	2117	6.8e-05	54	0.00012	6.8e-05	NA	1.4	5.5	0.8	OR 25832.58
+congenital anomalies	Congenital anomalies of mouth/tongue	binary	191	405002	405193	764	6.8e-05	55	0.0	6.8e-05	NA	-2.4	9.7	0.8	OR 22213855.25
+congenital anomalies	Congenital deformities of feet	binary	208	406081	406289	832	6.9e-05	56	0.0	6.9e-05	NA	-2.2	8.5	0.8	OR 9748714.15
+infectious diseases	Other infectious and parasitic diseases	binary	205	406672	406877	820	6.9e-05	56	0.0	6.9e-05	NA	-2.4	9.7	0.81	OR 10961542.38
+neoplasms	Neoplasm of uncertain behavior of skin	binary	181	393366	393547	724	7e-05	55	0.0	7e-05	NA	-2.2	9.1	0.81	OR 27429165.10
+neoplasms	Cancer of eye	binary	176	405449	405625	704	6.9e-05	56	0.0	6.9e-05	NA	-2.3	9.8	0.81	OR 39581307.01
+neoplasms	Secondary malignant neoplasm of skin	binary	188	368847	369035	752	6.7e-05	49	0.0	6.7e-05	NA	-2.3	9.3	0.81	OR 28853832.00
+neoplasms	Polycythemia vera	binary	388	399421	399809	1550	7e-05	56	2e-05	7e-05	NA	-1.7	6.9	0.81	OR 120678.25
+neoplasms	Benign neoplasm of adrenal gland	binary	186	405668	405854	744	6.9e-05	56	0.0	6.9e-05	NA	-2.3	9.4	0.81	OR 24576796.01
+endocrine/metabolic	Type 2 diabetes with renal manifestations	binary	200	387081	387281	800	7e-05	54	0.0	7e-05	NA	-2.3	9.5	0.81	OR 11920166.36
+endocrine/metabolic	Acromegaly and gigantism	binary	95	403660	403755	380	6.9e-05	56	0.00016	6.9e-05	NA	3.1	13.0	0.81	OR 21878810472.27
+endocrine/metabolic	Adrenal hyperfunction	binary	180	403659	403839	720	6.9e-05	56	0.0	6.9e-05	NA	-2.2	9.3	0.81	OR 32556952.23
+hematopoietic	Disorders of iron metabolism	binary	665	405082	405747	2656	6.9e-05	56	2.9e-05	6.9e-05	NA	-1.3	5.3	0.81	OR 8145.32
+mental disorders	Alzheimer's disease	binary	430	400600	401030	1718	6.8e-05	55	2.7e-05	6.8e-05	NA	-1.4	6.0	0.81	OR 79031.04
+mental disorders	Specific nonpsychotic mental disorders due to brain damage	binary	285	400601	400886	1139	6.8e-05	55	0.00012	6.8e-05	NA	1.9	7.8	0.81	OR 1035091.95
+neurological	Other CNS infection and poliomyelitis	binary	291	406125	406416	1163	6.9e-05	56	1.3e-05	6.9e-05	NA	-1.8	7.4	0.81	OR 811654.72
+neurological	Myasthenia gravis	binary	192	405102	405294	768	6.9e-05	56	0.0	7e-05	NA	-2.3	9.2	0.81	OR 18801302.58
+sense organs	Keratitis	binary	285	397601	397886	1139	7e-05	56	1.4e-05	7e-05	NA	-1.8	7.2	0.81	OR 848105.32
+sense organs	Perforation of tympanic membrane	binary	1040	403146	404186	4149	6.7e-05	54	3.8e-05	6.7e-05	NA	-1.0	4.3	0.81	OR 1496.69
+sense organs	Other disorders of tympanic membrane	binary	1296	403146	404442	5167	6.7e-05	54	3.9e-05	6.7e-05	NA	-0.94	3.8	0.81	OR 700.17
+circulatory system	Chronic venous insufficiency [CVI]	binary	184	367907	368091	736	6.9e-05	51	0.0	6.9e-05	NA	-2.4	9.9	0.81	OR 26961073.24
+respiratory	Abnormal findings examination of lungs	binary	2464	404713	407177	9796	6.9e-05	56	5.1e-05	6.9e-05	NA	-0.63	2.6	0.81	OR 108.70
+digestive	Stomatitis and mucositis	binary	467	401592	402059	1866	6.7e-05	54	2.5e-05	6.7e-05	NA	-1.5	6.1	0.81	OR 54315.34
+digestive	Cellulitis and abscess of oral soft tissues	binary	179	401591	401770	716	6.7e-05	54	0.0	6.7e-05	NA	-2.4	10.0	0.81	OR 44178007.96
+digestive	Gastritis and duodenitis, NOS	binary	120	376446	376566	480	6.6e-05	50	0.0	6.6e-05	NA	-3.5	15.0	0.81	OR 2554179439.61
+digestive	Cholelithiasis with acute cholecystitis	binary	1505	389623	391128	5997	7e-05	55	4.9e-05	7e-05	NA	-0.75	3.1	0.81	OR 383.63
+genitourinary	Small kidney	binary	179	395834	396013	716	6.9e-05	55	0.0	6.9e-05	NA	-2.4	9.9	0.81	OR 34168289.00
+genitourinary	Pain and other symptoms associated with female genital organs	binary	2876	210672	213548	11349	7.8e-05	33	5.7e-05	7.8e-05	NA	-0.54	2.3	0.81	OR 60.17
+dermatologic	Hidradenitis	binary	186	397535	397721	744	6.9e-05	55	0.0	6.9e-05	NA	-2.2	9.4	0.81	OR 24578756.75
+dermatologic	Systemic sclerosis	binary	176	397694	397870	704	7e-05	56	0.0	7e-05	NA	-2.1	8.5	0.81	OR 34919081.87
+musculoskeletal	Chronic osteomyelitis	binary	193	364268	364461	772	6.9e-05	50	0.0	6.9e-05	NA	-2.3	9.5	0.81	OR 18010302.81
+musculoskeletal	Spondylosis with myelopathy	binary	189	390234	390423	756	6.9e-05	54	0.0	6.9e-05	NA	-2.3	9.4	0.81	OR 21464970.34
+musculoskeletal	Flat foot	binary	189	393241	393430	756	7.1e-05	56	0.0	7.1e-05	NA	-2.1	8.7	0.81	OR 16893619.19
+symptoms	Hypothermia/Chills	binary	171	407031	407202	684	6.9e-05	56	0.0	6.9e-05	NA	-2.3	10.0	0.81	OR 51016473.90
+injuries & poisonings	Fracture of unspecified part of femur	binary	170	386068	386238	680	7.1e-05	55	0.0	7.1e-05	NA	-2.3	9.7	0.81	OR 41761463.30
+injuries & poisonings	Open wound of ear	binary	196	398896	399092	784	7e-05	56	0.0	7e-05	NA	-2.4	9.8	0.81	OR 14061579.21
+injuries & poisonings	Open wound of foot except toe(s) alone	binary	178	398898	399076	712	7e-05	56	0.0	7e-05	NA	-2.3	9.8	0.81	OR 31665047.02
+injuries & poisonings	Allergic reaction to food	binary	180	403085	403265	720	7e-05	56	0.0	7e-05	NA	-2.2	9.2	0.81	OR 28760409.65
+injuries & poisonings	Poisoning by drugs primarily affecting the autonomic nervous system	binary	190	380139	380329	760	6.9e-05	52	0.0	6.9e-05	NA	-2.4	9.7	0.81	OR 20533710.15
+infectious diseases	Tuberculosis	binary	166	392087	392253	664	6.7e-05	53	0.0	6.7e-05	NA	-2.5	11.0	0.82	OR 86863194.37
+infectious diseases	Human immunodeficiency virus [HIV] disease	binary	147	401601	401748	588	7e-05	56	0.0	7e-05	NA	-2.6	12.0	0.82	OR 179193341.60
+injuries & poisonings	Other signs and symptoms involving emotional state	binary	299	406903	407202	1195	6.9e-05	56	1.3e-05	6.9e-05	NA	-1.8	7.9	0.82	OR 675823.78
+neoplasms	Benign neoplasm of kidney and other urinary organs	binary	173	369609	369782	692	7.2e-05	53	0.0	7.2e-05	NA	-2.3	9.7	0.82	OR 31759505.42
+endocrine/metabolic	Type 1 diabetes with neurological manifestations	binary	160	387082	387242	640	7e-05	54	0.0	7e-05	NA	-2.4	11.0	0.82	OR 81492109.79
+endocrine/metabolic	Impaired fasting glucose	binary	264	387082	387346	1055	7e-05	54	1.5e-05	7e-05	NA	-1.9	8.1	0.82	OR 1444182.50
+endocrine/metabolic	Disorders of carbohydrate transport and metabolism	binary	160	407041	407201	640	6.9e-05	56	0.0	6.9e-05	NA	-2.2	9.8	0.82	OR 92929065.22
+endocrine/metabolic	Mixed hyperlipidemia	binary	164	371432	371596	656	6.6e-05	49	0.0	6.6e-05	NA	-2.3	10.0	0.82	OR 111544068.61
+endocrine/metabolic	Disorders of phosphorus metabolism	binary	171	405081	405252	684	6.9e-05	56	0.0	6.9e-05	NA	-2.4	10.0	0.82	OR 51017389.07
+hematopoietic	Diseases of white blood cells	binary	3764	399654	403418	14916	6.9e-05	56	5.7e-05	6.9e-05	NA	-0.46	2.0	0.82	OR 44.69
+mental disorders	Psychosis	binary	169	363983	364152	676	6.6e-05	48	0.0	6.6e-05	NA	-2.5	11.0	0.82	OR 84644327.59
+neurological	Cerebral edema and compression of brain	binary	267	393433	393700	1067	6.8e-05	54	1.5e-05	6.8e-05	NA	-1.8	7.9	0.82	OR 1638032.81
+neurological	Lack of coordination	binary	362	404472	404834	1447	7e-05	57	2.2e-05	7e-05	NA	-1.6	6.8	0.82	OR 182286.08
+neurological	Hereditary and idiopathic peripheral neuropathy	binary	152	405102	405254	608	6.9e-05	56	0.0	7e-05	NA	-2.3	10.0	0.82	OR 149650444.99
+sense organs	Other nondiabetic retinopathy	binary	161	395155	395316	644	6.9e-05	55	0.0	6.9e-05	NA	-2.3	10.0	0.82	OR 87785785.45
+sense organs	Pain, swelling or discharge of eye	binary	169	399529	399698	676	7e-05	56	0.0	7e-05	NA	-2.2	9.6	0.82	OR 49844804.04
+sense organs	Mastoiditis & related conditions	binary	172	403144	403316	688	6.7e-05	54	0.0	6.7e-05	NA	-2.5	11.0	0.82	OR 62972564.14
+circulatory system	Cardiac arrest	binary	988	379215	380203	3942	6.9e-05	52	4e-05	6.9e-05	NA	-0.96	4.2	0.82	OR 1622.19
+respiratory	Acute laryngitis and tracheitis	binary	165	404739	404904	660	6.9e-05	56	0.0	6.9e-05	NA	-2.3	10.0	0.82	OR 70234496.00
+digestive	Diverticulum of esophagus, acquired	binary	153	367706	367859	612	6.9e-05	51	0.0	6.9e-05	NA	-2.4	11.0	0.82	OR 140761782.77
+digestive	Peptic ulcer, site unspecified	binary	425	399772	400197	1698	7e-05	56	2.8e-05	7e-05	NA	-1.5	6.6	0.82	OR 71715.82
+digestive	Liver abscess and sequelae of chronic liver disease	binary	974	398274	399248	3886	6.9e-05	55	3.6e-05	6.9e-05	NA	-1.1	4.5	0.82	OR 1709.35
+genitourinary	Acute cystitis	binary	138	378353	378491	552	6.6e-05	50	0.0	6.6e-05	NA	-2.7	12.0	0.82	OR 592254982.43
+genitourinary	Urethritis and urethral syndrome	binary	165	378352	378517	660	6.6e-05	50	0.0	6.6e-05	NA	-2.4	11.0	0.82	OR 105439038.20
+genitourinary	Abnormal spermatozoa	binary	169	167468	167637	675	5.6e-05	19	0.0	5.6e-05	NA	-2.6	11.0	0.82	OR 406126412.22
+genitourinary	Cystic mastopathy	binary	925	213273	214198	3684	8e-05	34	4.6e-05	8e-05	NA	-0.89	3.9	0.82	OR 1212.77
+dermatologic	Dyschromia and Vitiligo	binary	984	400950	401934	3926	7e-05	56	4.4e-05	7e-05	NA	-0.89	3.9	0.82	OR 1560.71
+congenital anomalies	Congenital anomalies of peripheral vascular system	binary	167	404388	404555	668	6.9e-05	56	0.0	6.9e-05	NA	-2.3	10.0	0.82	OR 63015048.26
+congenital anomalies	Other congenital anomalies of lower limb, including pelvic girdle	binary	160	406081	406241	640	6.9e-05	56	0.0	6.9e-05	NA	-2.1	9.6	0.82	OR 92929857.11
+symptoms	Symptoms of the muscles	binary	658	406516	407174	2628	6.9e-05	56	3.6e-05	6.9e-05	NA	-1.1	5.0	0.82	OR 8543.00
+symptoms	Pallor and flushing	binary	175	405393	405568	700	6.9e-05	56	0.0	6.9e-05	NA	-2.4	10.0	0.82	OR 41606114.40
+injuries & poisonings	Complication of amputation stump	binary	169	398897	399066	676	7e-05	56	0.0	7e-05	NA	-2.4	11.0	0.82	OR 49845099.96
+injuries & poisonings	Poisoning by agents primarily affecting the cardiovascular system	binary	270	380139	380409	1079	6.9e-05	52	1.4e-05	6.9e-05	NA	-1.9	8.3	0.82	OR 1364137.88
+infectious diseases	Intestinal infection	binary	8895	398249	407144	34803	6.9e-05	56	7.9e-05	6.9e-05	NA	0.29	1.4	0.83	OR 12.03
+infectious diseases	Althete's foot	binary	141	404551	404692	564	6.8e-05	55	0.0	6.8e-05	NA	-2.5	12.0	0.83	OR 354847315.15
+neoplasms	Malignant neoplasm of other urinary organs	binary	144	403025	403169	576	6.8e-05	55	0.0	6.8e-05	NA	-2.5	11.0	0.83	OR 288766549.97
+neoplasms	Myeloid leukemia, chronic	binary	144	402713	402857	576	7e-05	56	0.0	7e-05	NA	-2.2	11.0	0.83	OR 218180304.13
+neoplasms	Multiple myeloma	binary	554	402714	403268	2213	7e-05	56	3.5e-05	7e-05	NA	-1.1	5.4	0.83	OR 17928.78
+neoplasms	Benign neoplasm of respiratory and intrathoracic organs	binary	346	406856	407202	1383	6.9e-05	56	2.3e-05	6.9e-05	NA	-1.5	7.0	0.83	OR 262871.83
+endocrine/metabolic	Type 2 diabetes	binary	18105	387087	405192	69184	6.9e-05	56	6.1e-05	7e-05	NA	-0.22	1.1	0.83	OR 5.84
+endocrine/metabolic	Hypoparathyroidism	binary	142	403660	403802	568	6.9e-05	56	0.0	6.9e-05	NA	-2.2	10.0	0.83	OR 287036352.67
+endocrine/metabolic	Deficiency of humoral immunity	binary	138	406706	406844	552	6.9e-05	56	0.0	6.9e-05	NA	-2.2	11.0	0.83	OR 379827685.13
+hematopoietic	Hereditary hemolytic anemias	binary	151	388395	388546	604	6.7e-05	52	0.0	6.7e-05	NA	-2.2	10.0	0.83	OR 210702896.78
+mental disorders	Generalized anxiety disorder	binary	149	363984	364133	596	6.6e-05	48	0.0	6.6e-05	NA	-2.4	11.0	0.83	OR 277122460.43
+neurological	Torsion dystonia	binary	252	393433	393685	1007	6.8e-05	54	1.5e-05	6.8e-05	NA	-1.7	8.2	0.83	OR 2491595.69
+neurological	Nonspecific abnormal findings on radiological and other examination of skull and head	binary	144	393432	393576	576	6.8e-05	54	0.0	6.8e-05	NA	-2.3	11.0	0.83	OR 288791046.73
+sense organs	Retinal detachment with retinal defect	binary	1387	396050	397437	5529	6.9e-05	55	4.5e-05	6.9e-05	NA	-0.76	3.6	0.83	OR 513.48
+sense organs	Anisometropia	binary	154	403915	404069	616	6.9e-05	56	0.0	7e-05	NA	-2.2	10.0	0.83	OR 132386647.58
+circulatory system	Other hypertensive complications	binary	144	328788	328932	576	6.3e-05	41	0.0	6.3e-05	NA	-2.8	13.0	0.83	OR 616887270.43
+circulatory system	Atrioventricular block, complete	binary	586	379215	379801	2340	6.9e-05	52	3.3e-05	6.9e-05	NA	-1.2	5.4	0.83	OR 14655.30
+circulatory system	Occlusion and stenosis of precerebral arteries	binary	1185	397137	398322	4726	6.9e-05	55	8.6e-05	6.9e-05	NA	0.92	4.2	0.83	OR 854.48
+circulatory system	Hemorrhage NOS	binary	142	386240	386382	568	6.9e-05	53	0.0	6.9e-05	NA	-2.4	11.0	0.83	OR 287080685.92
+respiratory	Asthma with exacerbation	binary	249	373884	374133	995	6.1e-05	46	1.6e-05	6.1e-05	NA	-2.0	9.3	0.83	OR 6225128.44
+respiratory	Chronic bronchitis	binary	2954	373884	376838	11723	6.1e-05	46	4.6e-05	6.1e-05	NA	-0.63	3.0	0.83	OR 95.43
+respiratory	Respiratory arrest	binary	143	395582	395725	572	6.8e-05	54	0.0	6.8e-05	NA	-2.2	11.0	0.83	OR 309097490.49
+respiratory	Disorders of diaphragm	binary	153	406589	406742	612	6.9e-05	56	0.0	6.9e-05	NA	-2.5	11.0	0.83	OR 140709267.60
+digestive	Disorders of tooth development	binary	2035	396444	398479	8098	6.9e-05	55	5.2e-05	6.9e-05	NA	-0.59	2.8	0.83	OR 173.60
+digestive	Chronic pancreatitis	binary	515	404504	405019	2057	7e-05	57	3e-05	7e-05	NA	-1.3	6.1	0.83	OR 25789.49
+genitourinary	Inflammatory disease of breast	binary	717	405227	405944	2863	6.9e-05	56	4.4e-05	6.9e-05	NA	-0.95	4.5	0.83	OR 5843.34
+genitourinary	Hypertrophy of female genital organs	binary	1268	207570	208838	5041	7.6e-05	32	4.6e-05	7.6e-05	NA	-0.77	3.5	0.83	OR 506.61
+musculoskeletal	Arthropathy associated with other disorders classified elsewhere	binary	148	364268	364416	592	6.9e-05	50	0.0	6.9e-05	NA	-2.3	11.0	0.83	OR 192727732.04
+congenital anomalies	Chromosomal anomalies and genetic disorders	binary	149	406232	406381	596	6.9e-05	56	0.0	6.9e-05	NA	-2.2	10.0	0.83	OR 180689339.66
+injuries & poisonings	Poisoning by other anti-infectives	binary	419	380139	380558	1674	6.9e-05	53	2.8e-05	6.9e-05	NA	-1.3	6.0	0.83	OR 84267.50
+infectious diseases	Viral hepatitis B	binary	132	401601	401733	528	7e-05	56	0.0	7e-05	NA	-2.5	12.0	0.84	OR 512251231.60
+infectious diseases	HIV infection, symptomatic	binary	117	401601	401718	468	7e-05	56	0.0	7e-05	NA	-2.6	13.0	0.84	OR 1781471752.72
+injuries & poisonings	Other ill-defined and unknown causes of morbidity and mortality	binary	16197	391005	407202	62211	6.9e-05	56	6.4e-05	6.9e-05	NA	-0.21	1.0	0.84	OR 6.43
+infectious diseases	Helminthiases	binary	127	406672	406799	508	6.9e-05	56	0.0	6.9e-05	NA	-2.3	12.0	0.84	OR 877622697.85
+neoplasms	Cancer of major salivary glands	binary	105	405057	405162	420	6.9e-05	56	0.00015	6.9e-05	NA	2.5	12.0	0.84	OR 6846076638.40
+neoplasms	Bone cancer	binary	131	406757	406888	524	6.9e-05	56	0.0	6.9e-05	NA	-2.4	12.0	0.84	OR 639371518.36
+neoplasms	Secondary malignant neoplasm of digestive systems	binary	1549	368850	370399	6170	6.7e-05	50	5e-05	6.7e-05	NA	-0.64	3.2	0.84	OR 401.58
+neoplasms	Benign neoplasm of eye	binary	129	405449	405578	516	6.9e-05	56	0.0	6.9e-05	NA	-2.1	11.0	0.84	OR 747713324.46
+neoplasms	Benign neoplasm of brain and other parts of nervous system	binary	814	405448	406262	3249	6.9e-05	56	4.3e-05	6.9e-05	NA	-0.89	4.3	0.84	OR 3431.93
+endocrine/metabolic	Intestinal disaccharidase deficiencies and disaccharide malabsorption	binary	139	407041	407180	556	6.9e-05	56	0.0	6.9e-05	NA	-2.1	10.0	0.84	OR 353735291.80
+hematopoietic	Acquired hemolytic anemias	binary	135	388395	388530	540	6.7e-05	52	0.0	6.7e-05	NA	-2.3	11.0	0.84	OR 635236812.82
+hematopoietic	Spontaneous ecchymoses	binary	129	404523	404652	516	6.8e-05	55	0.0	6.8e-05	NA	-2.3	12.0	0.84	OR 868448005.28
+mental disorders	Transient mental disorders due to conditions classified elsewhere	binary	132	400599	400731	528	6.8e-05	54	0.0	6.8e-05	NA	-2.2	11.0	0.84	OR 686483761.23
+mental disorders	Acute reaction to stress	binary	124	363984	364108	496	6.6e-05	48	0.0	6.6e-05	NA	-2.5	12.0	0.84	OR 1796300910.28
+mental disorders	Somatoform disorder	binary	123	363984	364107	492	6.6e-05	48	0.0	6.6e-05	NA	-2.4	12.0	0.84	OR 1958436994.66
+mental disorders	Tension headache	binary	314	363985	364299	1255	6.6e-05	48	2.5e-05	6.6e-05	NA	-1.5	7.4	0.84	OR 656297.52
+neurological	Migraine	binary	2857	397071	399928	11346	7e-05	56	6e-05	7e-05	NA	-0.44	2.3	0.84	OR 75.60
+neurological	Cerebral cysts	binary	133	393432	393565	532	6.8e-05	54	0.0	6.8e-05	NA	-2.3	12.0	0.84	OR 635894062.83
+sense organs	Primary angle-closure glaucoma	binary	699	396050	396749	2791	6.9e-05	55	4.5e-05	6.9e-05	NA	-0.91	4.5	0.84	OR 6528.93
+sense organs	Eye infection, viral	binary	125	397601	397726	500	7e-05	56	0.0	7e-05	NA	-2.2	11.0	0.84	OR 891174654.69
+sense organs	Peripheral or central vertigo	binary	377	401102	401479	1507	7e-05	56	0.00011	7e-05	NA	1.3	6.4	0.84	OR 142938.77
+circulatory system	Mitral valve disease	binary	2991	400662	403653	11875	6.9e-05	56	5.5e-05	6.9e-05	NA	-0.48	2.4	0.84	OR 70.70
+circulatory system	Cardiomegaly	binary	2684	400268	402952	10664	7e-05	56	5.2e-05	7e-05	NA	-0.52	2.6	0.84	OR 86.62
+circulatory system	Myocarditis	binary	127	403885	404012	508	6.8e-05	55	0.0	6.8e-05	NA	-2.5	12.0	0.84	OR 1020546178.02
+circulatory system	Hypertrophic obstructive cardiomyopathy	binary	134	403885	404019	536	6.8e-05	55	0.0	6.8e-05	NA	-2.4	12.0	0.84	OR 589450452.14
+circulatory system	Other heart block	binary	131	379216	379347	524	6.9e-05	52	0.0	6.9e-05	NA	-2.3	11.0	0.84	OR 639523099.05
+circulatory system	Encounter for long-term (current) use of anticoagulants, antithrombotics, aspirin	binary	97	367908	368005	388	6.9e-05	51	0.0	6.9e-05	NA	-3.0	15.0	0.84	OR 17100747792.15
+respiratory	Emphysema	binary	1744	373884	375628	6944	6.1e-05	46	7.4e-05	6.1e-05	NA	0.77	3.8	0.84	OR 373.54
+digestive	Other specified diseases of the salivary glands	binary	120	401593	401713	480	6.7e-05	54	0.0	6.7e-05	NA	-2.3	12.0	0.84	OR 2171178964.55
+genitourinary	Non-proliferative glomerulonephritis	binary	135	395834	395969	540	6.9e-05	55	0.0	6.9e-05	NA	-2.3	11.0	0.84	OR 472497052.42
+dermatologic	Congenital anomalies of skin	binary	120	400949	401069	480	7e-05	56	0.0	7e-05	NA	-2.2	11.0	0.84	OR 1362851809.19
+dermatologic	Bullous dermatoses	binary	137	400948	401085	548	7e-05	56	0.0	7e-05	NA	-2.3	11.0	0.84	OR 354102686.97
+dermatologic	Cutaneous lupus erythematosus	binary	130	399659	399789	520	6.9e-05	55	0.0	6.9e-05	NA	-2.3	11.0	0.84	OR 691147756.96
+dermatologic	Pruritus and related conditions	binary	779	406423	407202	3110	6.9e-05	56	4e-05	6.9e-05	NA	-0.94	4.7	0.84	OR 4110.80
+dermatologic	Alopecia	binary	125	400627	400752	500	7e-05	56	0.0	7e-05	NA	-2.2	11.0	0.84	OR 891152856.55
+musculoskeletal	Laxity of ligament or hypermobility syndrome	binary	411	377181	377592	1642	6.8e-05	51	2.9e-05	6.8e-05	NA	-1.3	6.5	0.84	OR 102274.85
+musculoskeletal	Costochondritis	binary	128	389419	389547	512	7.1e-05	55	0.0	7.1e-05	NA	-2.1	11.0	0.84	OR 605368762.91
+congenital anomalies	Congenital anomalies of the eye	binary	127	406643	406770	508	6.9e-05	56	0.0	6.9e-05	NA	-2.2	11.0	0.84	OR 877622899.04
+symptoms	Nonspecific abnormal findings on radiological and other examination of musculoskeletal system	binary	134	406506	406640	536	6.9e-05	56	0.0	6.9e-05	NA	-2.3	11.0	0.84	OR 508928100.89
+symptoms	Abnormal results of other function studies (bladder, pancreas, placenta, spleen, etc)	binary	120	407082	407202	480	6.9e-05	56	0.0	6.9e-05	NA	-2.1	10.0	0.84	OR 1586269056.43
+injuries & poisonings	Allergies, other	binary	396	403085	403481	1582	7e-05	56	3e-05	7e-05	NA	-1.3	6.3	0.84	OR 107168.02
+injuries & poisonings	Injury to blood vessels	binary	255	406947	407202	1019	6.9e-05	56	0.00011	6.9e-05	NA	1.6	8.5	0.85	OR 2053303.91
+neoplasms	Neoplasm of uncertain behavior of breast	binary	115	387422	387537	460	7e-05	54	0.0	7e-05	NA	-2.0	11.0	0.85	OR 2142394336.76
+neoplasms	Benign neoplasm of brain, cranial nerves, meninges	binary	773	405448	406221	3086	6.9e-05	56	4.6e-05	6.9e-05	NA	-0.82	4.4	0.85	OR 4245.28
+endocrine/metabolic	Glycosuria or Acetonuria	binary	131	387081	387212	524	7e-05	54	0.0	7e-05	NA	-2.3	12.0	0.85	OR 552973988.98
+endocrine/metabolic	Vitamin B-complex deficiencies	binary	753	404730	405483	3006	6.9e-05	56	4.2e-05	6.9e-05	NA	-0.89	4.7	0.85	OR 4738.99
+endocrine/metabolic	Amyloidosis	binary	113	406469	406582	452	6.8e-05	55	0.0	6.8e-05	NA	-2.2	12.0	0.85	OR 3551706589.50
+endocrine/metabolic	Gouty arthropathy	binary	112	403454	403566	448	7e-05	56	0.0	7e-05	NA	-2.6	14.0	0.85	OR 2850690799.21
+endocrine/metabolic	Alkalosis	binary	113	399783	399896	452	6.9e-05	55	0.0	6.9e-05	NA	-2.3	12.0	0.85	OR 3026949739.82
+hematopoietic	Autoimmune hemolytic anemias	binary	103	388395	388498	412	6.7e-05	52	0.0	6.7e-05	NA	-2.3	12.0	0.85	OR 11956897632.65
+hematopoietic	Decreased white blood cell count	binary	3166	399653	402819	12564	6.9e-05	56	5.9e-05	6.9e-05	NA	-0.41	2.2	0.85	OR 62.81
+hematopoietic	Neutropenia	binary	3174	399653	402827	12596	6.9e-05	56	5.9e-05	6.9e-05	NA	-0.41	2.2	0.85	OR 62.48
+mental disorders	Posttraumatic stress disorder	binary	113	363984	364097	452	6.6e-05	48	0.0	6.6e-05	NA	-2.6	14.0	0.85	OR 4945478042.81
+neurological	Spinocerebellar disease	binary	117	393432	393549	468	6.8e-05	54	0.0	6.8e-05	NA	-2.4	12.0	0.85	OR 2431380589.15
+neurological	Migrain with aura	binary	212	397070	397282	848	7e-05	56	1.9e-05	7e-05	NA	-1.6	8.4	0.85	OR 7467102.79
+neurological	Nerve plexus lesions	binary	114	392385	392499	456	7e-05	55	0.0	7e-05	NA	-2.2	12.0	0.85	OR 2353452984.03
+sense organs	Tinnitus	binary	512	402827	403339	2045	7e-05	56	9.9e-05	6.9e-05	NA	1.1	5.8	0.85	OR 26567.05
+circulatory system	Supraventricular premature beats	binary	117	379216	379333	468	6.9e-05	52	0.0	6.9e-05	NA	-2.3	12.0	0.85	OR 2078011140.66
+circulatory system	Aneurysm of iliac artery	binary	102	398705	398807	408	6.7e-05	53	0.0	6.7e-05	NA	-2.7	14.0	0.85	OR 13392162267.26
+respiratory	Nasal polyps	binary	3300	388555	391855	13089	6.6e-05	52	7.5e-05	6.6e-05	NA	0.46	2.5	0.85	OR 63.27
+respiratory	Chronic laryngitis	binary	104	388553	388657	416	6.6e-05	51	0.0	6.6e-05	NA	-2.4	13.0	0.85	OR 12727726140.61
+digestive	Gingivitis	binary	113	396443	396556	452	6.9e-05	55	0.0	6.9e-05	NA	-2.2	12.0	0.85	OR 3027028398.70
+digestive	Calculus of bile duct	binary	2622	389617	392239	10418	7e-05	55	6e-05	7e-05	NA	-0.44	2.4	0.85	OR 91.29
+digestive	Hemorrhage of gastrointestinal tract	binary	5294	383442	388736	20888	6.7e-05	52	7.5e-05	6.7e-05	NA	0.35	1.9	0.85	OR 26.01
+genitourinary	Abnormal results of function study of kidney	binary	116	395834	395950	464	6.9e-05	55	0.0	6.9e-05	NA	-2.3	12.0	0.85	OR 2278513250.91
+pregnancy complications	Missed abortion/Hydatidiform mole	binary	1132	212251	213383	4504	8e-05	34	0.00012	8e-05	NA	0.62	3.3	0.85	OR 615.15
+pregnancy complications	Other high-risk pregnancy	binary	70	212211	212281	280	8e-05	34	0.0	8e-05	NA	-2.7	14.0	0.85	OR 154026699608.07
+pregnancy complications	Other conditions or status of the mother complicating pregnancy, childbirth, or the puerperium	binary	113	219790	219903	452	7.9e-05	35	0.00017	7.9e-05	NA	2.0	10.0	0.85	OR 727303110.40
+dermatologic	Cellulitis and abscess of face/neck	binary	519	395970	396489	2073	7e-05	56	3.8e-05	7e-05	NA	-1.1	5.5	0.85	OR 24802.33
+dermatologic	Toxic erythema	binary	109	400950	401059	436	7e-05	56	0.0	7e-05	NA	-2.2	12.0	0.85	OR 3838428003.87
+musculoskeletal	Osteoarthritis; localized	binary	17598	378904	396502	67268	6.8e-05	54	6.6e-05	6.9e-05	NA	-0.19	1.0	0.85	OR 6.06
+musculoskeletal	Hemarthrosis	binary	110	400908	401018	440	6.9e-05	55	0.0	6.9e-05	NA	-2.2	12.0	0.85	OR 4068011875.35
+musculoskeletal	Pathological, developmental or recurrent dislocation	binary	95	400908	401003	380	6.9e-05	55	0.0	6.9e-05	NA	-2.5	14.0	0.85	OR 21879231144.97
+congenital anomalies	Congenital anomaly of gallbladder, bile ducts, liver, pancreas	binary	118	405001	405119	472	6.8e-05	55	0.0	6.8e-05	NA	-2.2	12.0	0.85	OR 2218041223.04
+injuries & poisonings	Toxic effect of noxious substances eaten as food	binary	112	406579	406691	448	6.9e-05	56	0.0	6.9e-05	NA	-2.2	12.0	0.85	OR 3335822007.35
+infectious diseases	Herpes zoster with nervous system complications	binary	95	401601	401696	380	7e-05	56	0.0	7e-05	NA	-2.3	14.0	0.86	OR 18446417851.19
+infectious diseases	Herpes zoster	binary	410	401602	402012	1638	7e-05	56	3.8e-05	7e-05	NA	-1.1	6.2	0.86	OR 87808.22
+injuries & poisonings	Late effect	binary	105	407097	407202	420	6.9e-05	56	0.0	6.9e-05	NA	-2.2	12.0	0.86	OR 6845975965.84
+infectious diseases	Intestinal helminthiases	binary	106	406672	406778	424	6.9e-05	56	0.0	6.9e-05	NA	-2.3	13.0	0.86	OR 6150992823.81
+neoplasms	Neoplasm of uncertain behavior of male genital organs	binary	110	180551	180661	440	5.8e-05	21	0.0	5.8e-05	NA	-2.5	14.0	0.86	OR 30393179501.41
+neoplasms	Cancer of other endocrine glands	binary	95	405668	405763	380	6.9e-05	56	0.0	6.9e-05	NA	-2.3	14.0	0.86	OR 21878507134.35
+neoplasms	Benign neoplasm of lip, oral cavity, and pharynx	binary	979	405058	406037	3907	6.9e-05	56	9.2e-05	6.9e-05	NA	0.72	4.1	0.86	OR 1676.95
+endocrine/metabolic	Toxic multinodular goiter	binary	91	389743	389834	364	6.8e-05	53	0.0	6.8e-05	NA	-2.2	12.0	0.86	OR 43874984359.20
+endocrine/metabolic	Acquired hypothyroidism	binary	101	389742	389843	404	6.8e-05	53	0.0	6.8e-05	NA	-2.1	12.0	0.86	OR 12640811183.54
+endocrine/metabolic	Cushing's syndrome	binary	103	403659	403762	412	6.9e-05	56	0.0	6.9e-05	NA	-2.1	12.0	0.86	OR 8520248239.03
+endocrine/metabolic	Iatrogenic endocrine disorders	binary	102	403659	403761	408	6.9e-05	56	0.0	6.9e-05	NA	-2.4	14.0	0.86	OR 9527958325.94
+endocrine/metabolic	Protein-calorie malnutrition	binary	202	404730	404932	808	6.9e-05	56	1.9e-05	6.9e-05	NA	-1.8	9.7	0.86	OR 12357697.97
+hematopoietic	Von willebrand's disease	binary	98	404523	404621	392	6.8e-05	55	0.0	6.8e-05	NA	-2.2	12.0	0.86	OR 17994585776.82
+hematopoietic	Polycythemia, secondary	binary	291	399034	399325	1163	7e-05	56	2.7e-05	7e-05	NA	-1.4	8.0	0.86	OR 736291.78
+neurological	Myoclonus	binary	96	393432	393528	384	6.8e-05	54	0.0	6.8e-05	NA	-2.4	14.0	0.86	OR 22983948267.76
+sense organs	Separation of retinal layers	binary	99	395155	395254	396	6.9e-05	55	0.0	6.9e-05	NA	-2.3	13.0	0.86	OR 13460385931.49
+sense organs	Cornea replaced by transplant	binary	100	396050	396150	400	6.9e-05	55	0.0	6.9e-05	NA	-2.3	13.0	0.86	OR 11975532734.97
+sense organs	Primary open angle glaucoma	binary	1029	396050	397079	4105	6.9e-05	55	9.1e-05	6.9e-05	NA	0.7	4.1	0.86	OR 1397.94
+sense organs	Traumatic cataract	binary	102	386959	387061	408	6.8e-05	53	0.0	6.8e-05	NA	-2.5	14.0	0.86	OR 11276045572.45
+sense organs	Otitis externa	binary	508	405774	406282	2029	6.9e-05	56	3.8e-05	6.9e-05	NA	-0.99	5.8	0.86	OR 29768.27
+circulatory system	Nonrheumatic tricuspid valve disorders	binary	105	400662	400767	420	6.9e-05	55	0.0	6.9e-05	NA	-2.2	12.0	0.86	OR 6846297016.95
+circulatory system	Nonrheumatic pulmonary valve disorders	binary	97	400662	400759	388	6.9e-05	55	0.0	6.9e-05	NA	-2.3	13.0	0.86	OR 17096407131.54
+circulatory system	Intracranial hemorrhage	binary	1881	397139	399020	7489	6.8e-05	54	5.2e-05	6.9e-05	NA	-0.55	3.1	0.86	OR 221.84
+circulatory system	Cerebral ischemia	binary	2896	397142	400038	11500	6.8e-05	54	5.4e-05	6.9e-05	NA	-0.46	2.5	0.86	OR 78.19
+circulatory system	Circulatory disease NEC	binary	16261	386242	402503	62416	7e-05	56	7.3e-05	6.9e-05	NA	0.19	1.1	0.86	OR 6.32
+respiratory	Pseudomonal pneumonia	binary	93	396437	396530	372	7e-05	56	0.0	7e-05	NA	-2.3	13.0	0.86	OR 23752035391.71
+respiratory	Pneumonia due to fungus (mycoses)	binary	99	396438	396537	396	7e-05	56	0.0	7e-05	NA	-2.3	14.0	0.86	OR 11388008882.55
+respiratory	Shortness of breath	binary	5847	398129	403976	23049	6.8e-05	55	5.9e-05	6.8e-05	NA	-0.3	1.8	0.86	OR 21.74
+digestive	Inflammatory conditions of jaw	binary	110	396444	396554	440	6.9e-05	55	0.0	6.9e-05	NA	-2.3	13.0	0.86	OR 4068150883.93
+digestive	Oral aphthae	binary	84	401592	401676	336	6.7e-05	54	0.00014	6.7e-05	NA	2.6	14.0	0.86	OR 144206780512.63
+digestive	Liver replaced by transplant	binary	96	398276	398372	384	6.9e-05	55	0.0	6.9e-05	NA	-2.5	14.0	0.86	OR 19322250310.93
+digestive	Abnormal serum enzyme levels	binary	209	398276	398485	836	6.9e-05	55	1.9e-05	6.9e-05	NA	-1.7	9.4	0.86	OR 9381041.17
+genitourinary	Disorders resulting from impaired renal function	binary	99	395833	395932	396	6.9e-05	55	0.0	6.9e-05	NA	-2.3	13.0	0.86	OR 13460318589.21
+genitourinary	Prostatitis	binary	1565	169005	170570	6203	5.5e-05	19	4.2e-05	5.5e-05	NA	-0.66	3.9	0.86	OR 734.97
+dermatologic	Pilonidal cyst	binary	583	395973	396556	2329	7e-05	56	4e-05	7e-05	NA	-0.99	5.7	0.86	OR 14015.54
+dermatologic	Changes in skin texture	binary	106	401683	401789	424	6.9e-05	55	0.0	6.9e-05	NA	-2.2	12.0	0.86	OR 6151217187.64
+dermatologic	Keratoderma, acquired	binary	87	402139	402226	348	7e-05	56	0.0	7e-05	NA	-2.3	13.0	0.86	OR 53385223823.71
+dermatologic	Acquired acanthosis nigricans	binary	102	402139	402241	408	7e-05	56	0.0	7e-05	NA	-2.2	12.0	0.86	OR 8081175932.92
+dermatologic	Diseases of sebaceous glands	binary	8356	397541	405897	32736	6.9e-05	56	7.5e-05	6.9e-05	NA	0.25	1.4	0.86	OR 13.00
+musculoskeletal	Unspecified osteomyelitis	binary	397	364269	364666	1586	6.9e-05	50	9.8e-05	6.9e-05	NA	1.2	6.8	0.86	OR 114886.22
+musculoskeletal	Sacroiliitis NEC	binary	113	363561	363674	452	6.9e-05	50	0.0	6.9e-05	NA	-2.2	12.0	0.86	OR 3027880066.51
+musculoskeletal	Torticollis	binary	107	390234	390341	428	6.9e-05	54	0.0	6.9e-05	NA	-2.3	13.0	0.86	OR 5535553615.13
+musculoskeletal	Bursitis disorders	binary	103	377181	377284	412	6.8e-05	51	0.0	6.8e-05	NA	-2.4	13.0	0.86	OR 10076004505.83
+musculoskeletal	Panniculitis	binary	101	377181	377282	404	6.8e-05	51	0.0	6.8e-05	NA	-2.3	13.0	0.86	OR 12642079668.20
+congenital anomalies	Congenital hip dysplasia and deformity	binary	106	406081	406187	424	6.9e-05	56	0.0	6.9e-05	NA	-2.0	11.0	0.86	OR 6151019113.83
+congenital anomalies	Anomalies of endocrine glands, congenital	binary	96	406232	406328	384	6.9e-05	56	0.0	6.9e-05	NA	-2.2	13.0	0.86	OR 19321170410.29
+symptoms	Cardiogenic shock	binary	102	407046	407148	408	6.9e-05	56	0.0	6.9e-05	NA	-2.5	14.0	0.86	OR 9527728226.77
+injuries & poisonings	Fracture of humerus	binary	1687	386070	387757	6719	7.1e-05	55	5.6e-05	7.1e-05	NA	-0.53	3.0	0.86	OR 265.41
+injuries & poisonings	Infusion and transfusion reaction	binary	104	403085	403189	416	7e-05	56	0.0	7e-05	NA	-2.2	12.0	0.86	OR 6482900271.30
+injuries & poisonings	Poisoning by agents primarily affecting the gastrointestinal system	binary	108	380139	380247	432	6.9e-05	52	0.0	6.9e-05	NA	-2.4	13.0	0.86	OR 4988810226.19
+injuries & poisonings	Poisoning by water, mineral, and uric acid metabolism drugs	binary	101	380139	380240	404	6.9e-05	52	0.0	6.9e-05	NA	-2.4	14.0	0.86	OR 10674421461.42
+injuries & poisonings	Toxic effect of (non-ethyl) alcohol and petroleum and other solvents	binary	200	406578	406778	800	6.9e-05	56	2e-05	6.9e-05	NA	-1.7	9.4	0.86	OR 13405513.50
+injuries & poisonings	Toxic effect of other gases, fumes, or vapors	binary	105	406579	406684	420	6.9e-05	56	0.0	6.9e-05	NA	-2.5	14.0	0.86	OR 6846001432.95
+infectious diseases	Varicella infection	binary	64	401601	401665	256	7e-05	56	0.0	7e-05	NA	-2.6	16.0	0.87	OR 3213542531526.56
+neoplasms	Acquired absence of breast	binary	2404	199511	201915	9502	8.1e-05	33	6.5e-05	8.1e-05	NA	-0.38	2.4	0.87	OR 80.97
+neoplasms	Neurofibromatosis	binary	96	368848	368944	384	6.7e-05	49	0.0	6.7e-05	NA	-2.1	12.0	0.87	OR 27449974884.15
+endocrine/metabolic	Diabetes insipidus	binary	92	403660	403752	368	6.9e-05	56	0.0	6.9e-05	NA	-2.3	13.0	0.87	OR 32152860883.73
+endocrine/metabolic	Rickets or osteomalacia	binary	77	404729	404806	308	6.9e-05	56	0.0	6.9e-05	NA	-2.2	14.0	0.87	OR 305439744085.33
+endocrine/metabolic	Localized adiposity	binary	84	396287	396371	336	6.8e-05	54	0.0	6.8e-05	NA	-2.2	14.0	0.87	OR 119303026439.69
+hematopoietic	Other deficiency anemia	binary	1111	388395	389506	4431	6.7e-05	52	4.9e-05	6.7e-05	NA	-0.66	3.9	0.87	OR 1181.49
+hematopoietic	Other hereditary hemolytic anemias	binary	85	388395	388480	340	6.7e-05	52	0.0	6.7e-05	NA	-2.2	14.0	0.87	OR 123937882685.89
+hematopoietic	Hemorrhagic disorder due to intrinsic circulating anticoagulants	binary	86	404523	404609	344	6.8e-05	55	0.0	6.8e-05	NA	-2.4	14.0	0.87	OR 88531732724.20
+hematopoietic	Abnormality of red blood cells	binary	90	399654	399744	360	6.9e-05	55	0.0	6.9e-05	NA	-2.3	14.0	0.87	OR 42005927363.28
+mental disorders	Alteration of consciousness	binary	437	400600	401037	1746	6.8e-05	55	3.6e-05	6.8e-05	NA	-1.1	6.4	0.87	OR 72186.25
+mental disorders	Speech and language disorder	binary	88	406624	406712	352	6.9e-05	56	0.0	6.9e-05	NA	-2.3	14.0	0.87	OR 55373841008.42
+neurological	Other and unspecified disorders of the nervous system	binary	341	393433	393774	1363	6.8e-05	54	3.4e-05	6.8e-05	NA	-1.2	7.0	0.87	OR 315770.35
+sense organs	Peripheral retinal degenerations	binary	182	395155	395337	728	6.9e-05	55	2.1e-05	6.9e-05	NA	-1.6	9.7	0.87	OR 29600986.32
+sense organs	Hereditary retinal dystrophies	binary	82	395155	395237	328	6.9e-05	55	0.0	6.9e-05	NA	-2.3	14.0	0.87	OR 134699056179.65
+sense organs	Corneal opacity	binary	90	396051	396141	360	6.9e-05	55	0.0	6.9e-05	NA	-2.5	14.0	0.87	OR 42006979652.37
+sense organs	Corneal edema	binary	79	396051	396130	316	6.9e-05	55	0.0	6.9e-05	NA	-2.3	14.0	0.87	OR 218105713000.68
+sense organs	Ectropion or entropion	binary	1060	397601	398661	4229	7e-05	56	5.2e-05	7e-05	NA	-0.65	3.8	0.87	OR 1194.10
+circulatory system	Heart valve disorders	binary	4224	400664	404888	16720	6.9e-05	56	7.9e-05	6.9e-05	NA	0.33	2.0	0.87	OR 36.19
+circulatory system	Aneurysm and dissection of heart	binary	699	374655	375354	2791	6.8e-05	51	4.5e-05	6.8e-05	NA	-0.78	4.9	0.87	OR 6965.97
+circulatory system	Pulmonary embolism and infarction, acute	binary	75	400268	400343	300	7e-05	56	0.0	7e-05	NA	-2.5	15.0	0.87	OR 357782230671.29
+circulatory system	Vascular insufficiency of intestine	binary	614	398705	399319	2452	6.7e-05	54	4.5e-05	6.7e-05	NA	-0.87	5.1	0.87	OR 13495.20
+circulatory system	Wegener's granulomatosis	binary	188	398705	398893	752	6.7e-05	53	2.1e-05	6.7e-05	NA	-1.6	9.7	0.87	OR 28844378.95
+respiratory	Extrinsic allergic alveolitis	binary	79	395582	395661	316	6.8e-05	54	0.0	6.8e-05	NA	-2.3	14.0	0.87	OR 264077225750.33
+respiratory	Hypoventilation	binary	83	406590	406673	332	6.9e-05	56	0.0	6.9e-05	NA	-2.2	14.0	0.87	OR 115371449395.47
+digestive	Hypertrophy of salivary gland	binary	84	401593	401677	336	6.7e-05	54	0.0	6.7e-05	NA	-2.3	14.0	0.87	OR 144206779547.89
+digestive	Gastrointestinal complications	binary	485	385685	386170	1938	7e-05	54	4e-05	7e-05	NA	-0.97	5.9	0.87	OR 35139.59
+genitourinary	Calculus of lower urinary tract	binary	774	399286	400060	3090	7e-05	56	8.6e-05	7e-05	NA	0.83	5.0	0.87	OR 3977.69
+genitourinary	Fibrosclerosis of breast	binary	300	213273	213573	1198	8e-05	34	3.9e-05	8e-05	NA	-1.1	6.5	0.87	OR 255287.82
+genitourinary	Congenital anomalies of breast	binary	72	400113	400185	288	7e-05	56	0.0	7e-05	NA	-2.2	14.0	0.87	OR 619182973251.01
+genitourinary	Mastodynia	binary	77	405229	405306	308	6.9e-05	56	0.0	6.9e-05	NA	-2.1	14.0	0.87	OR 305438796208.19
+pregnancy complications	Infectious and parasitic complications affecting pregnancy	binary	68	219709	219777	272	7.9e-05	35	0.0	7.9e-05	NA	-2.3	14.0	0.87	OR 264496942513.26
+pregnancy complications	Other and unspecified complications of birth; puerperium affecting management of mother	binary	74	217127	217201	296	7.9e-05	34	0.0	7.9e-05	NA	-2.4	14.0	0.87	OR 89070393048.96
+dermatologic	Other dyschromia	binary	780	400950	401730	3114	7e-05	56	5e-05	7e-05	NA	-0.7	4.4	0.87	OR 3852.76
+dermatologic	Acne	binary	78	397537	397615	312	6.9e-05	55	0.0	6.9e-05	NA	-2.3	14.0	0.87	OR 257691873247.15
+musculoskeletal	Infective connective tissue disorders	binary	81	364269	364350	324	6.9e-05	50	0.0	6.9e-05	NA	-2.3	14.0	0.87	OR 157738141954.64
+musculoskeletal	Disorders of coccyx	binary	405	390235	390640	1618	6.9e-05	54	0.00011	6.9e-05	NA	1.0	6.1	0.87	OR 102308.23
+congenital anomalies	Congenital anomalies of genital organs	binary	693	405003	405696	2767	6.8e-05	55	4.5e-05	6.8e-05	NA	-0.8	4.9	0.87	OR 7232.43
+symptoms	Elevated sedimentation rate	binary	84	400617	400701	336	6.8e-05	54	0.0	6.8e-05	NA	-2.1	13.0	0.87	OR 119299541658.72
+injuries & poisonings	Spinal cord injury without evidence of spinal bone injury	binary	422	406511	406933	1686	6.9e-05	56	3.7e-05	6.9e-05	NA	-1.1	6.4	0.87	OR 80902.77
+injuries & poisonings	Toxic effect of other substances, chiefly nonmedicinal as to source	binary	89	406579	406668	356	6.9e-05	56	0.0	6.9e-05	NA	-2.4	14.0	0.87	OR 48171677507.28
+infectious diseases	Viral hepatitis A	binary	69	401601	401670	276	7e-05	56	0.0	7e-05	NA	-2.3	15.0	0.88	OR 1110162435737.96
+infectious diseases	Sexually transmitted infections (not HIV or hepatitis)	binary	71	407129	407200	284	6.9e-05	56	0.0	6.9e-05	NA	-2.4	15.0	0.88	OR 912574854582.98
+infectious diseases	Dermatophytosis of nail	binary	74	404551	404625	296	6.8e-05	55	0.0	6.8e-05	NA	-2.4	16.0	0.88	OR 632695091834.81
+neoplasms	Malignant neoplasm of unspecified male genital organ	binary	70	180551	180621	280	5.8e-05	21	0.0	5.8e-05	NA	-2.5	17.0	0.88	OR 13784800662216.16
+neoplasms	Malignant neoplasm of renal pelvis	binary	66	403024	403090	264	6.8e-05	55	0.0	6.8e-05	NA	-2.3	16.0	0.88	OR 3132182250576.53
+neoplasms	Benign neoplasm of eye, uveal	binary	67	405449	405516	268	6.9e-05	56	0.0	6.9e-05	NA	-2.1	14.0	0.88	OR 2051444774809.75
+endocrine/metabolic	Type 1 diabetes with renal manifestations	binary	76	387082	387158	304	7e-05	54	0.0	7e-05	NA	-2.4	16.0	0.88	OR 300198051716.44
+endocrine/metabolic	Hyperaldosteronism	binary	76	403660	403736	304	6.9e-05	56	0.0	6.9e-05	NA	-2.3	15.0	0.88	OR 363266990862.62
+endocrine/metabolic	Macroglobulinemia	binary	69	406469	406538	276	6.8e-05	55	0.0	6.8e-05	NA	-2.3	15.0	0.88	OR 1664240533720.51
+endocrine/metabolic	Other immunological findings	binary	248	406707	406955	991	6.9e-05	56	3.2e-05	6.9e-05	NA	-1.3	8.6	0.88	OR 2516903.05
+hematopoietic	Megaloblastic anemia	binary	1066	388395	389461	4252	6.7e-05	52	5.1e-05	6.7e-05	NA	-0.59	4.0	0.88	OR 1369.08
+hematopoietic	Secondary thrombocytopenia	binary	75	404523	404598	300	6.8e-05	55	0.0	6.8e-05	NA	-2.3	16.0	0.88	OR 527558207976.56
+hematopoietic	Eosinophilia	binary	71	399653	399724	284	6.9e-05	55	0.0	6.9e-05	NA	-2.4	16.0	0.88	OR 912615841128.25
+mental disorders	Other persistent mental disorders due to conditions classified elsewhere	binary	70	400600	400670	280	6.8e-05	54	0.0	6.8e-05	NA	-2.6	18.0	0.88	OR 1360310057979.81
+mental disorders	Paranoid disorders	binary	178	363984	364162	712	6.6e-05	48	2.2e-05	6.6e-05	NA	-1.6	11.0	0.88	OR 53048976.31
+mental disorders	Pervasive developmental disorders	binary	76	406624	406700	304	6.9e-05	56	0.0	6.9e-05	NA	-2.4	16.0	0.88	OR 363260356863.00
+neurological	Acute (transverse) myelitis	binary	74	406123	406197	296	6.9e-05	56	0.0	6.9e-05	NA	-2.2	14.0	0.88	OR 519240033071.38
+neurological	Disorders of other cranial nerves	binary	1370	392386	393756	5461	7e-05	55	5.4e-05	7e-05	NA	-0.51	3.4	0.88	OR 510.18
+sense organs	Retinoschisis and retinal cysts	binary	68	396051	396119	272	6.9e-05	55	0.0	6.9e-05	NA	-2.3	16.0	0.88	OR 1664309382389.98
+sense organs	Open-angle glaucoma	binary	1035	396050	397085	4129	6.9e-05	55	9.1e-05	6.9e-05	NA	0.61	4.0	0.88	OR 1368.93
+sense organs	Anomalies of pupillary function	binary	71	399529	399600	284	7e-05	56	0.0	7e-05	NA	-2.1	14.0	0.88	OR 749128519309.24
+sense organs	Otosclerosis	binary	309	403146	403455	1235	6.7e-05	54	3.8e-05	6.7e-05	NA	-1.1	7.4	0.88	OR 660348.94
+circulatory system	ASCVD	binary	72	374656	374728	288	6.8e-05	51	0.0	6.8e-05	NA	-2.3	15.0	0.88	OR 920518707195.28
+circulatory system	Left bundle branch block	binary	1750	379217	380967	6968	6.9e-05	53	5.6e-05	6.9e-05	NA	-0.45	3.1	0.88	OR 259.67
+circulatory system	Other disorders of circulatory system	binary	16428	386242	402670	63031	7e-05	56	7.3e-05	6.9e-05	NA	0.16	1.1	0.88	OR 6.27
+respiratory	Acute pharyngitis	binary	832	404741	405573	3321	6.9e-05	56	4.7e-05	6.9e-05	NA	-0.71	4.5	0.88	OR 3141.72
+digestive	Diarrhea	binary	464	333378	333842	1853	6.5e-05	43	4.2e-05	6.5e-05	NA	-0.91	6.1	0.88	OR 66569.86
+digestive	Irritable Bowel Syndrome	binary	5523	333379	338902	21732	6.6e-05	45	7.6e-05	6.5e-05	NA	0.27	1.8	0.88	OR 25.00
+genitourinary	Proliferative glomerulonephritis	binary	74	395834	395908	296	6.9e-05	55	0.0	6.9e-05	NA	-2.4	16.0	0.88	OR 519273197936.75
+genitourinary	Urinary complications NEC	binary	78	393014	393092	312	7e-05	55	0.0	7e-05	NA	-2.2	15.0	0.88	OR 213460791956.62
+genitourinary	Urinary obstruction	binary	166	383297	383463	664	6.9e-05	53	2.4e-05	6.9e-05	NA	-1.5	10.0	0.88	OR 66524243.81
+genitourinary	Chronic prostatitis	binary	910	169004	169914	3621	5.5e-05	19	7.3e-05	5.5e-05	NA	0.74	5.0	0.88	OR 5644.31
+genitourinary	Infertility, male	binary	63	167468	167531	252	5.6e-05	19	0.0	5.6e-05	NA	-3.0	20.0	0.88	OR 124509747340073.23
+genitourinary	Acute inflammatory pelvic disease	binary	61	210936	210997	244	7.9e-05	33	0.0	7.9e-05	NA	-2.3	16.0	0.88	OR 1147857907406.73
+genitourinary	Abscess or ulceration of vulva	binary	273	210937	211210	1091	7.9e-05	33	0.00011	7.9e-05	NA	1.1	7.2	0.88	OR 505296.06
+genitourinary	Dysplasia of female genital organs	binary	72	207572	207644	288	7.6e-05	32	0.0	7.6e-05	NA	-2.2	15.0	0.88	OR 207855863048.41
+pregnancy complications	Other disorders of the breast associated with childbirth and disorders of lactation	binary	63	219608	219671	252	7.9e-05	35	0.0	7.9e-05	NA	-2.5	16.0	0.88	OR 736043959448.15
+dermatologic	Complications of in utero procedures	binary	52	220036	220088	208	7.9e-05	35	0.0	7.9e-05	NA	-2.7	18.0	0.88	OR 11522851858606.38
+dermatologic	Pemphigus and pemphigoid	binary	73	400949	401022	292	7e-05	56	0.0	7e-05	NA	-2.2	15.0	0.88	OR 513791623972.14
+dermatologic	Erythema nodosum	binary	76	400950	401026	304	7e-05	56	0.0	7e-05	NA	-2.2	14.0	0.88	OR 300171119778.64
+dermatologic	Other specified diseases of hair and hair follicles	binary	76	400627	400703	304	7e-05	56	0.0	7e-05	NA	-2.3	15.0	0.88	OR 300171725817.86
+musculoskeletal	Pyogenic arthritis	binary	327	364270	364597	1307	6.9e-05	50	3.6e-05	6.9e-05	NA	-1.1	7.2	0.88	OR 375929.99
+musculoskeletal	Synoviopathy	binary	332	377181	377513	1327	6.8e-05	51	3.5e-05	6.8e-05	NA	-1.1	7.0	0.88	OR 374498.55
+congenital anomalies	Other specified congenital anomalies of nervous system	binary	78	406643	406721	312	6.9e-05	56	0.0	6.9e-05	NA	-2.3	15.0	0.88	OR 257677001976.15
+congenital anomalies	Congenital cataract and lens anomalies	binary	76	406643	406719	304	6.9e-05	56	0.0	6.9e-05	NA	-2.0	13.0	0.88	OR 363260314649.69
+injuries & poisonings	Complications of transplants and reattached limbs	binary	157	393231	393388	628	6.9e-05	54	2.5e-05	6.9e-05	NA	-1.5	10.0	0.88	OR 110648363.33
+neoplasms	Bone marrow or stem cell transplant	binary	68	407134	407202	272	6.9e-05	56	0.0	6.9e-05	NA	-2.4	16.0	0.88	OR 1664199955452.23
+injuries & poisonings	Open wound of neck	binary	68	398898	398966	272	7e-05	56	0.0	7e-05	NA	-2.4	16.0	0.88	OR 1360266972512.88
+injuries & poisonings	Traumatic and surgical subcutaneous emphysema	binary	74	406709	406783	296	6.9e-05	56	0.0	6.9e-05	NA	-2.5	16.0	0.88	OR 519238194764.95
+neoplasms	Cancer of of nasal cavities	binary	57	405057	405114	228	6.9e-05	56	0.0	6.9e-05	NA	-2.2	16.0	0.89	OR 22298813918227.03
+neoplasms	Malignant neoplasm of liver, primary	binary	158	391483	391641	632	7.1e-05	56	2.5e-05	7.1e-05	NA	-1.5	11.0	0.89	OR 80302946.01
+neoplasms	Lymphoid leukemia, acute	binary	56	402714	402770	224	7e-05	56	0.0	7e-05	NA	-2.2	17.0	0.89	OR 23463491269287.86
+neoplasms	Benign neoplasm of spinal cord, meninges	binary	59	405449	405508	236	6.9e-05	56	0.0	6.9e-05	NA	-2.2	15.0	0.89	OR 13186230237265.21
+endocrine/metabolic	Hyperglyceridemia	binary	58	371432	371490	232	6.6e-05	49	0.0	6.6e-05	NA	-2.6	19.0	0.89	OR 33899675117473.98
+endocrine/metabolic	Abnormal weight gain	binary	66	396288	396354	264	6.8e-05	54	0.0	6.8e-05	NA	-2.2	15.0	0.89	OR 3132307662802.85
+hematopoietic	Deficiency anemias	binary	53	388395	388448	212	6.7e-05	52	0.0	6.7e-05	NA	-2.5	19.0	0.89	OR 111654255451214.97
+hematopoietic	Other hemoglobinopathies	binary	57	388395	388452	228	6.7e-05	52	0.0	6.7e-05	NA	-2.3	17.0	0.89	OR 35161888536308.24
+hematopoietic	Congenital factor VIII disorder	binary	63	404523	404586	252	6.8e-05	55	0.0	6.8e-05	NA	-2.1	16.0	0.89	OR 6163904316093.96
+hematopoietic	Lymphadenitis	binary	2599	399656	402255	10329	7e-05	56	8e-05	6.9e-05	NA	0.34	2.5	0.89	OR 93.08
+neurological	Organic or persistent insomnia	binary	136	401998	402134	544	6.8e-05	55	0.00011	6.8e-05	NA	1.6	11.0	0.89	OR 507865016.17
+sense organs	Blindness and low vision	binary	717	404787	405504	2863	6.9e-05	56	4.9e-05	6.9e-05	NA	-0.66	4.8	0.89	OR 5843.39
+sense organs	Optic atrophy	binary	56	399529	399585	224	7e-05	56	0.0	7e-05	NA	-2.3	17.0	0.89	OR 23463891599265.83
+circulatory system	Elevated blood pressure reading without diagnosis of hypertension	binary	1481	328788	330269	5897	6.3e-05	42	7.1e-05	6.3e-05	NA	0.54	3.8	0.89	OR 557.86
+circulatory system	Chronic pulmonary heart disease	binary	600	400269	400869	2396	7e-05	56	9.7e-05	7e-05	NA	0.72	5.0	0.89	OR 12232.03
+circulatory system	Heart transplant/surgery	binary	64	400869	400933	256	6.8e-05	55	0.0	6.8e-05	NA	-2.6	18.0	0.89	OR 4892902650130.10
+circulatory system	Arterial dissection	binary	54	398705	398759	216	6.7e-05	53	0.0	6.7e-05	NA	-2.4	18.0	0.89	OR 82639452156829.75
+respiratory	Other pulmonary inflamation or edema	binary	61	395582	395643	244	6.8e-05	54	0.0	6.8e-05	NA	-2.2	16.0	0.89	OR 9950036693853.21
+digestive	Atrophy of edentulous alveolar ridge	binary	73	396444	396517	292	6.9e-05	55	0.0	6.9e-05	NA	-2.2	15.0	0.89	OR 624236039487.48
+digestive	Anomalies of jaw size/symmetry	binary	61	396444	396505	244	6.9e-05	55	0.0	6.9e-05	NA	-2.1	16.0	0.89	OR 8003834188215.85
+digestive	Cyst of the salivary gland	binary	94	401593	401687	376	6.7e-05	54	0.00012	6.7e-05	NA	1.9	14.0	0.89	OR 35388945471.80
+genitourinary	Other symptoms involving urinary system	binary	62	383297	383359	248	6.9e-05	53	0.0	6.9e-05	NA	-2.5	17.0	0.89	OR 6293129642125.18
+genitourinary	Abnormal mammogram	binary	56	400113	400169	224	7e-05	56	0.0	7e-05	NA	-2.0	15.0	0.89	OR 23463817717288.25
+dermatologic	Erythematosquamous dermatosis	binary	71	400950	401021	284	7e-05	56	0.0	7e-05	NA	-2.4	17.0	0.89	OR 749122070280.03
+dermatologic	Vitiligo	binary	60	400950	401010	240	7e-05	56	0.0	7e-05	NA	-2.1	16.0	0.89	OR 8262183451073.37
+dermatologic	Dermatitis herpetiformis	binary	57	400949	401006	228	7e-05	56	0.0	7e-05	NA	-2.3	17.0	0.89	OR 17889990137761.52
+dermatologic	Psoriasis and related disorders	binary	2250	396509	398759	8949	6.9e-05	55	5.6e-05	6.9e-05	NA	-0.39	2.8	0.89	OR 135.03
+dermatologic	Circumscribed scleroderma	binary	61	402139	402200	244	7e-05	56	0.0	7e-05	NA	-1.8	13.0	0.89	OR 6468336132369.42
+dermatologic	Other specified diffuse diseases of connective tissue	binary	65	397694	397759	260	7e-05	56	0.0	7e-05	NA	-2.1	15.0	0.89	OR 2572935464321.63
+musculoskeletal	Postlaminectomy syndrome	binary	67	390234	390301	268	6.9e-05	54	0.0	6.9e-05	NA	-2.3	17.0	0.89	OR 2051632105541.22
+musculoskeletal	Other symptoms referable to back	binary	63	390234	390297	252	6.9e-05	54	0.0	6.9e-05	NA	-2.2	16.0	0.89	OR 4975996497248.84
+musculoskeletal	Osteochondritis dissecans	binary	57	389419	389476	228	7.1e-05	55	0.0	7.1e-05	NA	-2.3	17.0	0.89	OR 14420661273821.35
+congenital anomalies	Chromosomal anomalies	binary	60	406232	406292	240	6.9e-05	56	0.0	6.9e-05	NA	-2.2	16.0	0.89	OR 10240970292996.76
+symptoms	Musculoskeletal symptoms referable to limbs	binary	869	401762	402631	3468	7e-05	56	5.4e-05	7e-05	NA	-0.59	4.2	0.89	OR 2497.82
+injuries & poisonings	Open wound of hand except finger(s)	binary	53	398898	398951	212	7e-05	56	0.0	7e-05	NA	-2.7	19.0	0.89	OR 55405006707974.84
+injuries & poisonings	Late effects of musculoskeletal and connective tissue injuries	binary	157	405742	405899	628	6.9e-05	56	2.5e-05	6.9e-05	NA	-1.4	10.0	0.89	OR 110635753.85
+injuries & poisonings	Hormones and synthetic substitutes causing adverse effects in therapeutic use	binary	363	380139	380502	1451	6.9e-05	53	4.3e-05	6.9e-05	NA	-0.85	6.4	0.89	OR 195699.61
+injuries & poisonings	Poisoning by hormones and synthetic substitutes	binary	370	380139	380509	1479	6.9e-05	53	4.2e-05	6.9e-05	NA	-0.87	6.3	0.89	OR 174318.54
+injuries & poisonings	Poisoning by agents primarily acting on the smooth and skeletal muscles and respiratory system	binary	64	380139	380203	256	6.9e-05	52	0.0	6.9e-05	NA	-2.4	17.0	0.89	OR 3956751006380.97
+injuries & poisonings	Poisoning by agents primarily affecting skin & mucous membrane, ophthalmological, otorhinolaryngological, & dental drugs	binary	58	380139	380197	232	6.9e-05	52	0.0	6.9e-05	NA	-2.4	17.0	0.89	OR 17091826417227.36
+injuries & poisonings	Toxic effect of carbon monoxide	binary	62	406579	406641	248	6.9e-05	56	0.0	6.9e-05	NA	-2.4	17.0	0.89	OR 6292270912141.20
+neoplasms	Cancer of the mouth floor	binary	54	405056	405110	216	6.9e-05	56	0.0	6.9e-05	NA	-2.4	19.0	0.9	OR 51761286261086.30
+neoplasms	Cancer of intrathoracic organs	binary	60	404341	404401	240	7e-05	57	0.0	7e-05	NA	-2.2	17.0	0.9	OR 8262029274810.14
+endocrine/metabolic	Other endocrine disorders	binary	149	403660	403809	596	6.9e-05	56	0.00013	6.9e-05	NA	0.9	7.1	0.9	OR 180693352.48
+endocrine/metabolic	Disorders of calcium/phosphorus metabolism	binary	1203	405079	406282	4798	6.9e-05	56	5.5e-05	6.9e-05	NA	-0.48	3.7	0.9	OR 812.21
+endocrine/metabolic	Lipoprotein disorders	binary	52	405784	405836	208	6.9e-05	56	0.0	6.9e-05	NA	-2.3	18.0	0.9	OR 94452089803912.75
+hematopoietic	Allergic purpura	binary	51	404523	404574	204	6.8e-05	55	0.0	6.8e-05	NA	-2.5	20.0	0.9	OR 164028477020632.84
+mental disorders	Autism	binary	53	406624	406677	212	6.9e-05	56	0.0	6.9e-05	NA	-2.4	19.0	0.9	OR 69623733576396.23
+neurological	Infantile cerebral palsy	binary	145	393432	393577	580	6.8e-05	54	2.7e-05	6.8e-05	NA	-1.4	11.0	0.9	OR 270003587.42
+neurological	Disturbances of sensation of smell and taste	binary	54	404472	404526	216	7e-05	57	0.0	7e-05	NA	-2.1	17.0	0.9	OR 41276572841618.30
+neurological	Nerve root lesions	binary	57	392385	392442	228	7e-05	55	0.0	7e-05	NA	-2.2	16.0	0.9	OR 17890836966140.15
+sense organs	Corneal ulcer	binary	141	397602	397743	564	7e-05	56	2.8e-05	7e-05	NA	-1.4	11.0	0.9	OR 267329578.89
+circulatory system	Cerebral atherosclerosis	binary	227	397136	397363	907	6.9e-05	55	3.5e-05	6.9e-05	NA	-1.2	8.9	0.9	OR 4900790.44
+circulatory system	Atherosclerosis of aorta	binary	286	398706	398992	1143	6.7e-05	53	4.1e-05	6.7e-05	NA	-0.98	7.7	0.9	OR 1119727.12
+circulatory system	Disease of capillaries	binary	144	398705	398849	576	6.7e-05	53	2.7e-05	6.7e-05	NA	-1.4	11.0	0.9	OR 333782586.18
+respiratory	Obstructive chronic bronchitis	binary	2713	373883	376596	10774	6.1e-05	46	5e-05	6.1e-05	NA	-0.41	3.1	0.9	OR 116.16
+digestive	Hereditary disturbances in tooth structure	binary	53	396443	396496	212	6.9e-05	55	0.0	6.9e-05	NA	-2.2	18.0	0.9	OR 69627447327274.89
+digestive	Periodontitis (acute or chronic)	binary	1163	396444	397607	4638	6.9e-05	55	8.1e-05	6.9e-05	NA	0.48	3.8	0.9	OR 910.39
+digestive	Disturbance of salivary secretion	binary	62	401593	401655	248	6.7e-05	54	0.0	6.7e-05	NA	-2.0	16.0	0.9	OR 9737086030107.86
+digestive	Femoral hernia	binary	650	360062	360712	2595	6.6e-05	48	9e-05	6.6e-05	NA	0.63	5.0	0.9	OR 11091.89
+digestive	Other disorders of liver	binary	1493	398277	399770	5950	6.9e-05	55	8.1e-05	6.9e-05	NA	0.41	3.4	0.9	OR 410.06
+digestive	Cyst and pseudocyst of pancreas	binary	364	404503	404867	1455	7e-05	57	9.7e-05	7e-05	NA	0.86	6.7	0.9	OR 176316.83
+genitourinary	Breast disorder NOS	binary	207	405229	405436	828	6.9e-05	56	0.00011	6.9e-05	NA	1.1	8.3	0.9	OR 10134530.71
+dermatologic	Cellulitis and abscess of arm/hand	binary	5486	395974	401460	21644	7e-05	56	6.1e-05	7e-05	NA	-0.23	1.8	0.9	OR 22.91
+dermatologic	Cellulitis and abscess of leg, except foot	binary	5494	395974	401468	21675	7e-05	56	6e-05	7e-05	NA	-0.23	1.8	0.9	OR 22.86
+dermatologic	Cellulitis and abscess of foot, toe	binary	5449	395974	401423	21500	7e-05	56	6.1e-05	7e-05	NA	-0.21	1.8	0.9	OR 23.15
+dermatologic	Seborrheic dermatitis	binary	53	400950	401003	212	7e-05	56	0.0	7e-05	NA	-2.5	20.0	0.9	OR 55404410668822.28
+dermatologic	Psoriasis	binary	2197	396508	398705	8740	6.9e-05	55	5.7e-05	6.9e-05	NA	-0.35	2.8	0.9	OR 143.17
+musculoskeletal	Arthropathy associated with neurological disorders	binary	65	364268	364333	260	6.9e-05	50	0.0	6.9e-05	NA	-2.2	16.0	0.9	OR 3163177129838.46
+musculoskeletal	Ankylosis of joint	binary	102	400908	401010	408	6.9e-05	55	0.00011	6.9e-05	NA	1.6	13.0	0.9	OR 9528148083.18
+musculoskeletal	Villonodular synovitis	binary	54	400908	400962	216	6.9e-05	55	0.0	6.9e-05	NA	-2.1	16.0	0.9	OR 51762413392252.05
+congenital anomalies	Anomalies of respiratory system, congenital	binary	51	406847	406898	204	6.8e-05	55	0.0	6.8e-05	NA	-2.3	18.0	0.9	OR 164026544055258.16
+injuries & poisonings	Injury to other and unspecified nerves	binary	269	406511	406780	1075	6.9e-05	56	0.0001	6.9e-05	NA	0.95	7.6	0.9	OR 1399915.15
+injuries & poisonings	Postoperative shock	binary	55	406709	406764	220	6.9e-05	56	0.0	6.9e-05	NA	-2.3	18.0	0.9	OR 38794789860019.36
+infectious diseases	Hepatitis NOS	binary	427	401601	402028	1706	7e-05	56	9.1e-05	7e-05	NA	0.74	6.2	0.91	OR 69860.31
+infectious diseases	Mycoses	binary	272	404552	404824	1087	6.8e-05	55	4.3e-05	6.8e-05	NA	-0.9	7.8	0.91	OR 1435229.58
+neoplasms	Cancer of mouth	binary	641	405055	405696	2560	6.9e-05	56	4.9e-05	6.9e-05	NA	-0.62	5.3	0.91	OR 9623.49
+hematopoietic	Congenital coagulation defects	binary	470	404523	404993	1878	6.8e-05	55	5e-05	6.8e-05	NA	-0.63	5.8	0.91	OR 48412.11
+sense organs	Corneal degenerations	binary	201	396051	396252	804	6.9e-05	55	3.9e-05	6.9e-05	NA	-1.0	9.2	0.91	OR 12870256.82
+sense organs	Optic neuritis/neuropathy	binary	125	399529	399654	500	7e-05	56	3.1e-05	7e-05	NA	-1.3	11.0	0.91	OR 891160727.89
+circulatory system	Sinoatrial node dysfunction (Bradycardia)	binary	400	379216	379616	1598	6.9e-05	52	4.9e-05	6.9e-05	NA	-0.68	6.3	0.91	OR 109943.10
+circulatory system	Acute vascular insufficiency of intestine	binary	282	398705	398987	1127	6.7e-05	53	9.7e-05	6.7e-05	NA	0.82	7.6	0.91	OR 1235469.72
+circulatory system	Peripheral angiopathy in diseases classified elsewhere	binary	383	398705	399088	1531	6.7e-05	53	8.2e-05	6.7e-05	NA	0.82	7.4	0.91	OR 169008.84
+circulatory system	Other disorders of arteries and arterioles	binary	1324	398706	400030	5278	6.7e-05	54	5.3e-05	6.7e-05	NA	-0.46	3.9	0.91	OR 653.29
+respiratory	Bronchopneumonia and lung abscess	binary	792	396439	397231	3162	7e-05	56	8.4e-05	7e-05	NA	0.52	4.7	0.91	OR 3619.07
+respiratory	Hyperventilation	binary	277	406591	406868	1107	6.9e-05	56	4.2e-05	6.9e-05	NA	-0.88	7.7	0.91	OR 1139615.27
+respiratory	Respiratory complications	binary	325	397697	398022	1299	6.9e-05	55	4.8e-05	6.9e-05	NA	-0.77	7.0	0.91	OR 390849.89
+digestive	Jaundice (not of newborn)	binary	893	398276	399169	3564	6.9e-05	55	5.2e-05	6.9e-05	NA	-0.5	4.5	0.91	OR 2376.43
+congenital anomalies	Spina bifida	binary	208	406643	406851	832	6.9e-05	56	3.8e-05	6.9e-05	NA	-1.0	8.8	0.91	OR 9748658.65
+symptoms	Shock	binary	156	407046	407202	624	6.9e-05	56	0.0001	6.9e-05	NA	1.3	11.0	0.91	OR 117387302.41
+injuries & poisonings	Fracture of clavicle or scapula	binary	1519	386070	387589	6052	7.1e-05	55	7.7e-05	7.1e-05	NA	0.37	3.4	0.91	OR 358.00
+injuries & poisonings	Contusion	binary	1448	405754	407202	5771	6.9e-05	56	7.8e-05	6.9e-05	NA	0.37	3.5	0.91	OR 449.68
+injuries & poisonings	Certain early complications of trauma or procedure	binary	490	406709	407199	1958	6.9e-05	56	8.8e-05	6.9e-05	NA	0.69	6.0	0.91	OR 35898.50
+neoplasms	Cancer of prostate	binary	5993	168999	174992	23151	5.5e-05	19	6.1e-05	5.5e-05	NA	0.22	2.1	0.92	OR 30.45
+neoplasms	Secondary malignancy of brain/spine	binary	848	368850	369698	3384	6.7e-05	50	5.5e-05	6.7e-05	NA	-0.45	4.4	0.92	OR 3279.17
+mental disorders	Antisocial/borderline personality disorder	binary	119	363984	364103	476	6.6e-05	48	3.3e-05	6.6e-05	NA	-1.3	12.0	0.92	OR 2797264547.95
+neurological	Epilepsy, recurrent seizures, convulsions	binary	5031	393435	398466	19870	6.7e-05	53	6e-05	6.8e-05	NA	-0.2	1.9	0.92	OR 28.25
+circulatory system	Aortic valve disease	binary	1279	400663	401942	5100	6.9e-05	55	5.8e-05	6.9e-05	NA	-0.36	3.6	0.92	OR 664.06
+digestive	Temporomandibular joint disorder, unspecified	binary	233	396443	396676	931	6.9e-05	55	0.0001	6.9e-05	NA	0.79	7.9	0.92	OR 4014364.42
+digestive	Leukoplakia of oral mucosa	binary	307	401593	401900	1227	6.7e-05	54	8.9e-05	6.7e-05	NA	0.77	7.6	0.92	OR 689753.24
+digestive	Anal and rectal conditions	binary	14836	385688	400524	57146	7e-05	56	6.6e-05	7e-05	NA	-0.11	1.1	0.92	OR 6.87
+genitourinary	Other nonspecific findings on examination of urine	binary	303	403669	403972	1211	7e-05	57	9e-05	7e-05	NA	0.77	7.5	0.92	OR 562028.63
+genitourinary	Frequency of urination and polyuria	binary	4022	383301	387323	15921	6.8e-05	53	6.2e-05	6.9e-05	NA	-0.2	2.1	0.92	OR 40.64
+genitourinary	Absent or infrequent menstruation	binary	109	189130	189239	436	7.9e-05	30	3.6e-05	7.9e-05	NA	-1.2	12.0	0.92	OR 1054705440.43
+dermatologic	Vascular disorders of skin	binary	117	400950	401067	468	7e-05	56	3.3e-05	7e-05	NA	-1.2	12.0	0.92	OR 1781480724.92
+dermatologic	Rosacea	binary	308	400950	401258	1231	7e-05	56	8.9e-05	7e-05	NA	0.7	7.5	0.92	OR 504600.17
+dermatologic	Decubitus ulcer	binary	907	405244	406151	3620	6.9e-05	56	5.6e-05	6.9e-05	NA	-0.41	4.3	0.92	OR 2237.50
+dermatologic	Sicca syndrome	binary	511	397694	398205	2041	7e-05	56	6.1e-05	7e-05	NA	-0.49	5.0	0.92	OR 26834.97
+musculoskeletal	Spondylosis and allied disorders	binary	7870	390237	398107	30858	6.9e-05	55	6.4e-05	6.9e-05	NA	-0.16	1.5	0.92	OR 14.04
+musculoskeletal	Rupture of tendon, nontraumatic	binary	352	377181	377533	1407	6.8e-05	51	8.9e-05	6.8e-05	NA	0.73	6.9	0.92	OR 258786.43
+injuries & poisonings	Foreign body injury	binary	1198	406004	407202	4778	6.9e-05	56	5.6e-05	6.9e-05	NA	-0.35	3.9	0.93	OR 823.58
+neoplasms	Benign neoplasm of pituitary gland and craniopharyngeal duct (pouch)	binary	308	405668	405976	1231	6.9e-05	56	8.9e-05	6.9e-05	NA	0.68	7.3	0.93	OR 554748.24
+endocrine/metabolic	Nontoxic uninodular goiter	binary	470	389744	390214	1878	6.8e-05	53	9.1e-05	6.8e-05	NA	0.46	5.5	0.93	OR 48423.60
+endocrine/metabolic	Mineral deficiency NEC	binary	241	404730	404971	963	6.9e-05	56	9.7e-05	6.9e-05	NA	0.69	7.8	0.93	OR 3112528.20
+neurological	Insomnia	binary	163	401998	402161	652	6.8e-05	55	9.6e-05	6.8e-05	NA	0.94	10.0	0.93	OR 89611881.45
+neurological	Other conditions of brain, NOS	binary	389	393433	393822	1554	6.8e-05	54	5e-05	6.8e-05	NA	-0.56	6.8	0.93	OR 141002.05
+circulatory system	Chronic pericarditis	binary	113	403885	403998	452	6.8e-05	55	3.5e-05	6.8e-05	NA	-1.1	13.0	0.93	OR 3551776030.37
+circulatory system	Other hypertrophic cardiomyopathy	binary	165	403885	404050	660	6.8e-05	55	0.0	6.8e-05	NA	-0.32	3.8	0.93	OR 80174189.45
+circulatory system	Palpitations	binary	3817	379214	383031	15116	6.9e-05	53	7.5e-05	6.9e-05	NA	0.19	2.1	0.93	OR 43.58
+digestive	Temporomandibular joint disorders	binary	240	396443	396683	959	6.9e-05	55	9.8e-05	6.9e-05	NA	0.73	7.9	0.93	OR 3211136.90
+digestive	Toxic gastroenteritis and colitis	binary	148	385684	385832	592	7e-05	54	0.00011	7e-05	NA	0.93	10.0	0.93	OR 168060065.37
+digestive	Cirrhosis of liver without mention of alcohol	binary	113	398275	398388	452	6.9e-05	55	0.0001	6.9e-05	NA	1.1	12.0	0.93	OR 3026985090.46
+genitourinary	Disorders of uterus, NEC	binary	3320	210804	214124	13074	8e-05	34	7.1e-05	8e-05	NA	-0.18	2.0	0.93	OR 43.35
+genitourinary	Endometrial hyperplasia	binary	1127	207571	208698	4484	7.6e-05	32	6.6e-05	7.6e-05	NA	-0.31	3.5	0.93	OR 737.75
+genitourinary	Premenstrual tension syndromes	binary	159	189130	189289	635	7.9e-05	30	9.8e-05	7.9e-05	NA	0.92	10.0	0.93	OR 29639460.88
+musculoskeletal	Other disorders of cervical region	binary	516	390235	390751	2061	6.9e-05	54	5.3e-05	6.9e-05	NA	-0.49	5.8	0.93	OR 27484.88
+musculoskeletal	Stiffness of joint	binary	613	400905	401518	2448	6.9e-05	55	8.3e-05	6.9e-05	NA	0.46	5.2	0.93	OR 11835.36
+injuries & poisonings	Open wound or laceration of eye or eyelid	binary	272	398899	399171	1087	7e-05	56	8.6e-05	7e-05	NA	0.72	8.1	0.93	OR 1170477.10
+mental disorders	Phobia	binary	501	363983	364484	2001	6.6e-05	48	5.5e-05	6.6e-05	NA	-0.45	5.8	0.94	OR 40404.04
+sense organs	Keratoconus	binary	86	396051	396137	344	6.9e-05	55	9.1e-05	6.9e-05	NA	1.1	15.0	0.94	OR 73707686868.42
+circulatory system	Nonrheumatic mitral valve disorders	binary	2887	400662	403549	11465	6.9e-05	56	7.4e-05	6.9e-05	NA	0.19	2.4	0.94	OR 76.24
+circulatory system	Transient cerebral ischemia	binary	2137	397141	399278	8502	6.9e-05	55	7.1e-05	6.9e-05	NA	0.21	3.0	0.94	OR 153.36
+respiratory	Symptoms involving respiratory system and other chest symptoms	binary	303	397697	398000	1211	6.9e-05	55	5.1e-05	6.9e-05	NA	-0.58	7.3	0.94	OR 618448.01
+digestive	Cysts of oral soft tissues	binary	122	401593	401715	488	6.7e-05	54	9.6e-05	6.7e-05	NA	0.91	12.0	0.94	OR 1819165182.29
+genitourinary	Other specified disorders of breast	binary	326	405230	405556	1303	6.9e-05	56	6e-05	6.9e-05	NA	-0.48	6.5	0.94	OR 383169.75
+genitourinary	Cyst or abscess of Bartholin's gland	binary	752	210934	211686	2997	7.9e-05	33	6.8e-05	7.9e-05	NA	-0.32	4.3	0.94	OR 2756.78
+dermatologic	Sarcoidosis	binary	539	400947	401486	2153	7e-05	56	5.8e-05	7e-05	NA	-0.39	5.4	0.94	OR 20524.08
+musculoskeletal	Bursitis	binary	852	377183	378035	3400	6.8e-05	51	7.3e-05	6.8e-05	NA	0.35	4.7	0.94	OR 3030.73
+musculoskeletal	Acquired deformities of finger	binary	248	393237	393485	991	7.1e-05	56	4.8e-05	7.1e-05	NA	-0.64	8.4	0.94	OR 2042403.87
+symptoms	Abnormal Papanicolaou smear of cervix and cervical HPV	binary	98	193706	193804	392	8.2e-05	32	4e-05	8.2e-05	NA	-1.2	15.0	0.94	OR 2188043116.07
+injuries & poisonings	Fracture of patella	binary	764	386071	386835	3050	7.1e-05	55	8.2e-05	7.1e-05	NA	0.36	4.6	0.94	OR 3958.96
+neoplasms	Cancer of tongue	binary	309	405057	405366	1235	6.9e-05	56	5.1e-05	6.9e-05	NA	-0.5	7.8	0.95	OR 543005.34
+mental disorders	Eating disorder	binary	90	363984	364074	360	6.6e-05	48	4.3e-05	6.6e-05	NA	-0.89	13.0	0.95	OR 72806474680.03
+sense organs	Myopia	binary	1249	404788	406037	4981	6.9e-05	56	6.6e-05	6.9e-05	NA	-0.22	3.5	0.95	OR 717.38
+sense organs	Conjunctivitis, infectious	binary	213	397602	397815	852	7e-05	56	5.5e-05	7e-05	NA	-0.53	8.5	0.95	OR 7194575.24
+sense organs	Disorders of the orbit	binary	86	399529	399615	344	7e-05	56	4.5e-05	7e-05	NA	-0.8	13.0	0.95	OR 61603254981.24
+sense organs	Strabismus and other disorders of binocular eye movements	binary	1412	399532	400944	5628	7e-05	56	7.7e-05	7e-05	NA	0.21	3.4	0.95	OR 464.74
+digestive	Other disorders of biliary tract	binary	1036	389622	390658	4133	7e-05	55	8.3e-05	7e-05	NA	0.24	3.8	0.95	OR 1295.59
+genitourinary	Endometriosis	binary	4036	210927	214963	15841	7.9e-05	34	7.5e-05	7.9e-05	NA	-0.12	1.8	0.95	OR 31.37
+genitourinary	Dyspareunia	binary	1187	210672	211859	4721	7.8e-05	33	8.2e-05	7.8e-05	NA	0.21	3.6	0.95	OR 573.73
+symptoms	Gangrene	binary	548	406654	407202	2189	6.9e-05	56	5.7e-05	6.9e-05	NA	-0.33	5.7	0.95	OR 20304.40
+injuries & poisonings	Antirheumatics causing adverse effects in therapeutic use	binary	475	380140	380615	1898	6.9e-05	53	5.7e-05	6.9e-05	NA	-0.41	6.0	0.95	OR 42319.74
+neoplasms	Cancer of liver and intrahepatic bile duct	binary	399	391484	391883	1594	7.1e-05	56	5.9e-05	7.1e-05	NA	-0.36	6.5	0.96	OR 94579.86
+neoplasms	Benign neoplasm of male genital organs	binary	160	180551	180711	639	5.8e-05	21	7.3e-05	5.8e-05	NA	0.62	12.0	0.96	OR 493243649.91
+endocrine/metabolic	Pituitary hyperfunction	binary	187	403659	403846	748	6.9e-05	56	8.4e-05	6.9e-05	NA	0.44	9.2	0.96	OR 23483106.34
+mental disorders	Other specified nonpsychotic and/or transient mental disorders	binary	837	400600	401437	3341	6.8e-05	55	6.1e-05	6.8e-05	NA	-0.23	4.7	0.96	OR 3253.18
+sense organs	Strabismus (not specified as paralytic)	binary	910	399531	400441	3632	7e-05	56	6.4e-05	7e-05	NA	-0.23	4.2	0.96	OR 2090.89
+pregnancy complications	Problems associated with amniotic cavity and membranes	binary	1400	217129	218529	5564	7.9e-05	35	8.4e-05	7.9e-05	NA	-0.17	3.2	0.96	OR 335.04
+dermatologic	Other local infections of skin and subcutaneous tissue	binary	1333	395971	397304	5314	7e-05	56	7.3e-05	7e-05	NA	0.17	3.5	0.96	OR 555.75
+musculoskeletal	Osteomyelitis, periostitis, and other infections involving bone	binary	600	364268	364868	2396	6.9e-05	50	7.2e-05	6.9e-05	NA	0.24	5.5	0.96	OR 13101.29
+congenital anomalies	Other congenital musculoskeletal anomalies	binary	587	406081	406668	2345	6.9e-05	56	6e-05	6.9e-05	NA	-0.27	5.3	0.96	OR 14529.06
+injuries & poisonings	Poisoning by anticonvulsants and anti-Parkinsonism drugs	binary	511	380139	380650	2041	6.9e-05	53	7.6e-05	6.9e-05	NA	0.29	5.8	0.96	OR 28893.99
+neoplasms	Hodgkin's disease	binary	259	402715	402974	1035	7e-05	56	7.5e-05	7e-05	NA	0.28	8.2	0.97	OR 1654523.08
+endocrine/metabolic	Disorders of parathyroid gland	binary	872	403661	404533	3480	6.9e-05	56	7.2e-05	6.9e-05	NA	-0.14	4.0	0.97	OR 2607.32
+endocrine/metabolic	Cachexia	binary	51	404730	404781	204	6.9e-05	56	7.7e-05	6.9e-05	NA	0.68	20.0	0.97	OR 129283544650196.81
+hematopoietic	Aplastic anemia	binary	435	388396	388831	1738	6.7e-05	52	7.2e-05	6.7e-05	NA	0.21	6.5	0.97	OR 80516.57
+circulatory system	Endocarditis	binary	718	403881	404599	2867	6.8e-05	55	6e-05	6.8e-05	NA	-0.2	5.0	0.97	OR 6189.09
+respiratory	Viral pneumonia	binary	72	396438	396510	288	7e-05	56	5.4e-05	7e-05	NA	-0.5	15.0	0.97	OR 619196993121.30
+digestive	Esophageal bleeding (varices/hemorrhage)	binary	1679	367706	369385	6685	6.9e-05	51	6.5e-05	6.9e-05	NA	-0.11	3.2	0.97	OR 291.66
+genitourinary	Symptomatic menopause	binary	183	189130	189313	731	7.9e-05	30	6.4e-05	7.9e-05	NA	-0.34	8.6	0.97	OR 9228696.30
+dermatologic	Psoriasis vulgaris	binary	1679	396508	398187	6688	6.9e-05	55	7e-05	6.9e-05	NA	0.12	3.2	0.97	OR 291.39
+musculoskeletal	Osteomyelitis	binary	554	364268	364822	2213	6.9e-05	50	7.1e-05	6.9e-05	NA	0.21	5.7	0.97	OR 19256.22
+congenital anomalies	Neural tube defects	binary	252	406644	406896	1007	6.9e-05	56	7.7e-05	6.9e-05	NA	0.25	7.9	0.97	OR 2238176.16
+congenital anomalies	Nervous system congenital anomalies	binary	327	406644	406971	1307	6.9e-05	56	6e-05	6.9e-05	NA	-0.3	7.0	0.97	OR 375704.54
+injuries & poisonings	Fracture of foot	binary	1833	386070	387903	7297	7.1e-05	55	6.8e-05	7.1e-05	NA	-0.11	3.0	0.97	OR 211.75
+injuries & poisonings	Antihypertensive agents causing adverse effects	binary	84	380139	380223	336	6.9e-05	52	4.7e-05	6.9e-05	NA	-0.59	16.0	0.97	OR 99116947806.39
+neoplasms	Cancer of larynx, pharynx, nasal cavities	binary	634	405058	405692	2532	6.9e-05	56	6.8e-05	6.9e-05	NA	0.12	5.5	0.98	OR 10121.10
+endocrine/metabolic	Hyperparathyroidism	binary	780	403661	404441	3114	6.9e-05	56	8e-05	6.9e-05	NA	0.11	4.2	0.98	OR 4089.19
+endocrine/metabolic	Testicular dysfunction	binary	160	185582	185742	639	5.8e-05	22	4.9e-05	5.8e-05	NA	-0.27	12.0	0.98	OR 493125175.58
+hematopoietic	Congenital deficiency of other clotting factors (including factor VII)	binary	303	404523	404826	1211	6.8e-05	55	7.7e-05	6.8e-05	NA	0.21	7.0	0.98	OR 681852.61
+circulatory system	Other cardiomyopathy	binary	60	403885	403945	240	6.8e-05	55	6.5e-05	6.8e-05	NA	0.55	20.0	0.98	OR 12754261144176.01
+respiratory	Acute bronchitis and bronchiolitis	binary	193	396438	396631	772	7e-05	56	6.1e-05	7e-05	NA	-0.24	9.2	0.98	OR 15971961.98
+respiratory	Other diseases of respiratory system, NEC	binary	8893	397695	406588	34794	6.9e-05	56	7e-05	6.9e-05	NA	0.037	1.4	0.98	OR 12.04
+respiratory	Other diseases of respiratory system, not elsewhere classified	binary	9411	397696	407107	36774	6.9e-05	56	7e-05	6.9e-05	NA	0.033	1.4	0.98	OR 11.25
+digestive	Diseases of lips	binary	681	401594	402275	2719	6.7e-05	54	6.9e-05	6.7e-05	NA	0.11	5.2	0.98	OR 8357.02
+digestive	Abnormal findings on exam of gastrointestinal tract/ abdominal area	binary	1643	333377	335020	6540	6.6e-05	44	7.1e-05	6.5e-05	NA	0.076	3.2	0.98	OR 353.34
+digestive	Portal hypertension	binary	527	398276	398803	2105	6.9e-05	55	5.9e-05	6.9e-05	NA	-0.14	6.2	0.98	OR 24690.12
+digestive	Nonspecific abnormal findings on radiological and other examination of biliary tract	binary	346	389621	389967	1383	7e-05	55	6.8e-05	7e-05	NA	-0.14	6.6	0.98	OR 240434.15
+genitourinary	Hyperplasia of prostate	binary	11176	169004	180180	41931	5.5e-05	20	6e-05	5.5e-05	NA	0.04	1.6	0.98	OR 12.66
+pregnancy complications	Malposition and malpresentation of fetus or obstruction	binary	1712	217129	218841	6794	7.9e-05	35	8.9e-05	7.9e-05	NA	-0.075	2.9	0.98	OR 192.78
+musculoskeletal	Other inflammatory spondylopathies	binary	1657	363563	365220	6598	6.9e-05	50	6.6e-05	6.9e-05	NA	0.09	3.3	0.98	OR 302.82
+musculoskeletal	Disorders of sacrum	binary	402	390235	390637	1606	6.9e-05	54	7.8e-05	6.9e-05	NA	0.16	6.1	0.98	OR 106794.82
+musculoskeletal	Osteopenia or other disorder of bone and cartilage	binary	814	399566	400380	3249	6.8e-05	54	6.7e-05	6.8e-05	NA	-0.097	4.4	0.98	OR 3643.27
+injuries & poisonings	Effects radiation NOS	binary	3113	401346	404459	12356	6.9e-05	56	7e-05	6.9e-05	NA	0.059	2.3	0.98	OR 65.03
+neoplasms	Malignant neoplasm of gallbladder and extrahepatic bile ducts	binary	205	391483	391688	820	7.1e-05	56	7.6e-05	7.1e-05	NA	0.12	8.7	0.99	OR 8711341.62
+endocrine/metabolic	Pituitary hypofunction	binary	259	403660	403919	1035	6.9e-05	56	6e-05	6.9e-05	NA	-0.12	8.5	0.99	OR 1834702.84
+endocrine/metabolic	Disorders of the pituitary gland and its hypothalamic control	binary	680	403659	404339	2715	6.9e-05	56	6.9e-05	6.9e-05	NA	0.062	5.0	0.99	OR 7372.51
+endocrine/metabolic	Disorders of adrenal glands	binary	637	403660	404297	2544	6.9e-05	56	7.4e-05	6.9e-05	NA	0.088	5.0	0.99	OR 9904.01
+endocrine/metabolic	Testicular hypofunction	binary	152	185582	185734	608	5.8e-05	22	5.1e-05	5.8e-05	NA	-0.14	13.0	0.99	OR 829074975.99
+endocrine/metabolic	Anorexia	binary	828	404732	405560	3305	6.9e-05	56	7.1e-05	6.9e-05	NA	0.06	4.5	0.99	OR 3203.23
+endocrine/metabolic	Hypopotassemia	binary	1423	399786	401209	5672	6.9e-05	55	6.8e-05	6.9e-05	NA	-0.043	3.4	0.99	OR 474.34
+mental disorders	Dysthymic disorder	binary	53	363984	364037	212	6.6e-05	48	7.4e-05	6.6e-05	NA	0.28	18.0	0.99	OR 142546370706168.84
+mental disorders	Polyneuropathy due to drugs	binary	60	377720	377780	240	6.8e-05	51	6.5e-05	6.8e-05	NA	-0.23	16.0	0.99	OR 12756241358080.38
+neurological	Facial nerve disorders [CN7]	binary	878	392386	393264	3504	7e-05	55	7.1e-05	7e-05	NA	0.041	4.3	0.99	OR 2400.10
+neurological	Muscular dystrophies	binary	127	405102	405229	508	7e-05	57	6.2e-05	7e-05	NA	-0.19	12.0	0.99	OR 757193885.12
+sense organs	Chorioretinal scars	binary	69	396051	396120	276	6.9e-05	55	5.7e-05	6.9e-05	NA	-0.16	17.0	0.99	OR 1356333515976.55
+sense organs	Corneal opacity and other disorders of cornea	binary	647	396051	396698	2584	6.9e-05	55	7.2e-05	6.9e-05	NA	0.084	5.0	0.99	OR 9224.04
+circulatory system	Nonrheumatic aortic valve disorders	binary	275	400663	400938	1099	6.9e-05	55	7.1e-05	6.9e-05	NA	0.059	7.8	0.99	OR 1198832.17
+circulatory system	Other acute and subacute forms of ischemic heart disease	binary	1216	374656	375872	4848	6.8e-05	51	6.4e-05	6.8e-05	NA	0.062	4.0	0.99	OR 823.52
+genitourinary	Other disorders of bladder	binary	9826	393016	402842	38345	7e-05	56	6.8e-05	7e-05	NA	-0.012	1.4	0.99	OR 10.52
+genitourinary	Oliguria and anuria	binary	105	383297	383402	420	6.9e-05	53	7.4e-05	6.9e-05	NA	0.18	13.0	0.99	OR 6847217255.72
+genitourinary	Noninflammatory disorders of vagina	binary	1764	210808	212572	6997	8e-05	34	7.7e-05	8e-05	NA	-0.037	2.8	0.99	OR 172.81
+musculoskeletal	Ganglion and cyst of synovium, tendon, and bursa	binary	3109	377184	380293	12334	6.8e-05	52	6.9e-05	6.8e-05	NA	-0.033	2.3	0.99	OR 67.30
+musculoskeletal	Cyst of bone	binary	310	389420	389730	1239	7.1e-05	55	7.5e-05	7.1e-05	NA	-0.066	6.7	0.99	OR 440989.93
+musculoskeletal	Difficulty in walking	binary	154	400908	401062	616	6.9e-05	55	7.6e-05	6.9e-05	NA	0.17	10.0	0.99	OR 132390186.28
+injuries & poisonings	Opiates and related narcotics causing adverse effects in therapeutic use	binary	1142	380139	381281	4554	6.9e-05	53	7.2e-05	6.9e-05	NA	0.048	3.6	0.99	OR 969.21
+injuries & poisonings	Salicylates causing adverse effects in therapeutic use	binary	403	380139	380542	1610	6.9e-05	53	6.8e-05	6.9e-05	NA	0.085	6.7	0.99	OR 105288.92
+infectious diseases	Aspergillosis	binary	166	404551	404717	664	6.8e-05	55	7.1e-05	6.8e-05	NA	-0.016	9.9	1.0	OR 75892414.26
+neoplasms	Cancer of oropharynx	binary	251	405058	405309	1003	6.9e-05	56	6.2e-05	6.9e-05	NA	-0.015	8.9	1.0	OR 2304256.12
+hematopoietic	Folate-deficiency anemia	binary	183	388395	388578	732	6.7e-05	52	6.4e-05	6.7e-05	NA	-0.027	10.0	1.0	OR 36415516.11
+hematopoietic	Acute posthemorrhagic anemia	binary	270	388396	388666	1079	6.7e-05	52	7.2e-05	6.7e-05	NA	-0.00046	7.5	1.0	OR 1681499.77
+mental disorders	Sexual and gender identity disorders	binary	282	363985	364267	1127	6.6e-05	48	5.5e-05	6.6e-05	NA	-0.047	9.4	1.0	OR 1374082.10
+neurological	Sleep disorders	binary	1164	401998	403162	4643	6.8e-05	55	6.4e-05	6.8e-05	NA	-0.022	4.2	1.0	OR 954.05
+sense organs	Paralytic strabismus	binary	275	399530	399805	1099	7e-05	56	7.1e-05	7e-05	NA	0.028	7.7	1.0	OR 1084404.68
+circulatory system	Anomalous atrioventricular excitation	binary	233	379216	379449	931	6.9e-05	52	6.7e-05	6.9e-05	NA	-0.017	8.5	1.0	OR 4015178.88
+circulatory system	Arterial embolism and thrombosis	binary	921	398706	399627	3676	6.7e-05	54	6.4e-05	6.7e-05	NA	0.028	4.7	1.0	OR 2363.60
+genitourinary	Chronic cystitis	binary	887	378355	379242	3540	6.6e-05	50	7e-05	6.6e-05	NA	0.012	4.3	1.0	OR 2908.20
+congenital anomalies	Congenital musculoskeletal deformities of spine	binary	109	406081	406190	436	6.9e-05	56	7.2e-05	6.9e-05	NA	-0.063	12.0	1.0	OR 4501244038.32
+injuries & poisonings	Poisoning by antibiotics	binary	18309	380143	398452	69871	6.9e-05	55	7e-05	6.9e-05	NA	0.006	0.97	1.0	OR 5.79

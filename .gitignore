@@ -1,0 +1,27 @@
+# Large data: Zenodo or documented download, never git
+*.vcf
+*.vcf.gz
+*.vcf.gz.tbi
+*.vcf.gz.csi
+*.bam
+*.cram
+S5_Dataset.txt
+gnomad_meta_v1.tsv
+tommo_*
+itertools
+
+# Allow the small phylogeny input
+!scripts/04_phylogeny_network/samples_haploid.vcf
+
+# Office / LaTeX / OS cruft
+*.docx
+*.odp
+*.pptx
+.~lock.*
+*.aux
+*.log
+*.synctex.gz
+.DS_Store
+__pycache__/
+*.pyc
+.Rhistory

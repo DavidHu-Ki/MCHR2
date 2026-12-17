@@ -1,0 +1,300 @@
+Category	Phenotype	Trait type	N cases	N controls	N total	Effective N	Effect allele freq	Allele count	Imputation r2	Effect (beta or logOR)	SE	P	Min detectable effect (80% power)	Source
+ICD10 E	Toxic epidermal necrolysis/Stevens-Johnson syndrome	binary	93	171753	171846	372	0.018	6186	0.988	1.5	0.58	0.011	OR 4.50	SakaueKanai2021
+ICD10 B	Chronic hepatitis C	binary	7110	169588	176698	27296	0.018	6361	0.988	0.16	0.067	0.014	OR 1.19	SakaueKanai2021
+ICD10 C	Malignant lymphoma	binary	335	177342	177677	1337	0.018	6396	0.988	0.74	0.3	0.014	OR 2.21	SakaueKanai2021
+ICD10 C	Thyroid cancer	binary	361	178362	178723	1441	0.018	6434	0.988	0.71	0.29	0.014	OR 2.15	SakaueKanai2021
+ICD10 C	Esophageal cancer	binary	1388	159201	160589	5504	0.018	5781	0.988	0.33	0.15	0.028	OR 1.48	SakaueKanai2021
+GxE	Mean arterial pressure (GxE, conbination tests across environments)	quantitative			147655	147655	0.017	5020	NA	NA	NA	0.032	0.078 SD	Namba2026
+ICD10 E	Goiter	binary	1127	172656	173783	4479	0.018	6256	0.988	0.34	0.16	0.033	OR 1.54	SakaueKanai2021
+GxE	Cataract (GxE, conbination tests across environments)	binary	36197	130560	166757	113360	0.018	6003	NA	NA	NA	0.034	OR 1.09	Namba2026
+ICD10 J	Chronic sinusitis	binary	4617	152226	156843	17924	0.018	5646	0.988	-0.17	0.082	0.038	OR 1.24	SakaueKanai2021
+ATC C	Antihypertensives	binary	5688	173038	178726	22028	0.018	6434	0.988	-0.15	0.073	0.039	OR 1.22	SakaueKanai2021
+ICD10 E	Hashimoto's disease	binary	537	172656	173193	2141	0.018	6235	0.988	0.48	0.24	0.041	OR 1.87	SakaueKanai2021
+Behavioral	Smoking (ever vs never)	binary	88277	87889	176166	176165	0.018	6342	0.988	-0.066	0.033	0.043	OR 1.07	Kanai2021
+ATC C	Agents acting on the renin-angiotensin system	binary	45820	132906	178726	136292	0.018	6434	0.988	-0.063	0.031	0.044	OR 1.08	SakaueKanai2021
+ICD10 N	Cystitis	binary	1665	175288	176953	6597	0.018	6370	0.988	0.27	0.13	0.045	OR 1.43	SakaueKanai2021
+ICD10 K	Periodontal disease	binary	9560	169166	178726	36195	0.018	6434	0.988	0.12	0.058	0.045	OR 1.16	SakaueKanai2021
+ICD10 N	Chronic renal failure	binary	2117	174345	176462	8366	0.018	6353	0.988	-0.24	0.12	0.046	OR 1.37	SakaueKanai2021
+GxE	HbA1c (GxE, conbination tests across environments)	quantitative			42444	42444	0.018	1528	NA	NA	NA	0.049	0.141 SD	Namba2026
+ICD10 D	Uterine fibroid	binary	14475	65733	80208	47451	0.018	2887	0.988	-0.1	0.053	0.052	OR 1.14	SakaueKanai2021
+ICD10 E	Hypothyroidism	binary	1114	172656	173770	4427	0.018	6256	0.988	0.31	0.16	0.055	OR 1.55	SakaueKanai2021
+ICD10 I	Myocarditis	binary	102	177745	177847	408	0.018	6402	0.988	-1.0	0.54	0.059	OR 4.20	SakaueKanai2021
+ICD10 U	Severe COVID19 aged less than 65	binary	440	2377	2817	1485	0.018	101	0.9359999999999999	-0.76	0.4	0.06	OR 2.12	NamkoongEdahiro2022
+ICD10 M	Spinal canal stenosis	binary	661	178065	178726	2634	0.018	6434	0.988	-0.39	0.21	0.063	OR 1.76	SakaueKanai2021
+ATC M	Drugs affecting bone structure and mineralization	binary	6143	172583	178726	23727	0.018	6434	0.988	-0.13	0.07	0.064	OR 1.21	SakaueKanai2021
+ICD10 H	Meniere's disease	binary	1290	177436	178726	5123	0.018	6434	0.988	0.28	0.15	0.065	OR 1.50	SakaueKanai2021
+Liver-related	Alkaline phosphatase	quantitative			118886	118886	0.018	4280	0.988	0.027	0.015	0.07	0.084 SD	SakaueKanai2021
+Inflammatory	C-reactive protein	quantitative			83025	83025	0.017	2823	0.988	-0.032	0.018	0.072	0.103 SD	SakaueKanai2021
+ICD10 G	Multiple sclerosis (Japanese meta-analysis; FujimotoOgawa2026)	binary	688	205199	205887	2743	0.018	7412	NA	0.38	0.21	0.072	OR 1.74	FujimotoOgawa2026
+ICD10 G	Multiple sclerosis (Multi-ancestry meta-analysis; FujimotoOgawa2026)	binary	29374	1843563	1872937	115653			NA	0.38	0.21	0.072		FujimotoOgawa2026
+ICD10 Q	Polycystic kidney disease	binary	510	178216	178726	2034	0.018	6434	0.988	-0.43	0.24	0.078	OR 1.90	SakaueKanai2021
+ICD10 N	IgA nephritis	binary	71	175288	175359	284	0.018	6313	0.988	1.1	0.65	0.094	OR 5.59	SakaueKanai2021
+ICD10 H	Chronic suppurative otitis media	binary	2206	176520	178726	8715	0.018	6434	0.988	0.19	0.12	0.098	OR 1.36	SakaueKanai2021
+ICD10 J	Interstitial lung disease	binary	1046	176974	178020	4159	0.018	6409	0.988	-0.28	0.17	0.098	OR 1.57	SakaueKanai2021
+GxE	Albumin (GxE, conbination tests across environments)	quantitative			103199	103199	0.017	3509	NA	NA	NA	0.1	0.093 SD	Namba2026
+ICD10 Z	Food allergy	binary	3777	165939	169716	14772	0.018	6110	0.988	0.15	0.091	0.1	OR 1.27	SakaueKanai2021
+GxE	Hematocrit (GxE, conbination tests across environments)	quantitative			148546	148546	0.018	5348	NA	NA	NA	0.1	0.075 SD	Namba2026
+ICD10 D	Aplastic anemia	binary	53	174057	174110	212	0.018	6268	0.988	1.2	0.73	0.11	OR 7.33	SakaueKanai2021
+GxE	Diastolic blood pressure (GxE, conbination tests across environments)	quantitative			147500	147500	0.018	5310	NA	NA	NA	0.11	0.075 SD	Namba2026
+GxE	Pollinosis (GxE, conbination tests across environments)	binary	19725	147032	166757	69567	0.018	6003	NA	NA	NA	0.11	OR 1.12	Namba2026
+Behavioral	Smoking (cigarettes per day)	quantitative			74893	74893	0.017	2546	0.988	0.03	0.018	0.11	0.109 SD	Kanai2021
+GxE	Total bilirubin (GxE, conbination tests across environments)	quantitative			112052	112052	0.017	3810	NA	NA	NA	0.11	0.089 SD	Namba2026
+Blood cell	Mean corpuscular hemoglobin concentration	quantitative			135482	135482	0.018	4877	0.988	0.021	0.014	0.12	0.079 SD	SakaueKanai2021
+ATC A	Drugs used in diabetes	binary	30515	148211	178726	101220	0.018	6434	0.988	-0.057	0.037	0.13	OR 1.10	SakaueKanai2021
+Blood cell	Hemoglobin	quantitative			152447	152447	0.018	5488	0.988	0.018	0.012	0.13	0.074 SD	SakaueKanai2021
+ICD10 B	Acute hepatitis by Hepatitis A virus	binary	261	166603	166864	1042	0.018	6007	0.988	0.51	0.34	0.14	OR 2.45	SakaueKanai2021
+Anthropometric	Height	quantitative			165056	165056	0.018	5942	0.988	-0.011	0.0076	0.15	0.071 SD	SakaueKanai2021
+ICD10 H	Iritis	binary	110	175543	175653	440	0.018	6324	0.988	-0.75	0.52	0.15	OR 3.99	SakaueKanai2021
+ICD10 U	Severe COVID19	binary	990	3289	4279	3044	0.017	145	0.9359999999999999	-0.36	0.25	0.15	OR 1.72	NamkoongEdahiro2022
+Blood cell	Mean corpuscular volume	quantitative			129832	129832	0.018	4674	0.988	-0.019	0.014	0.16	0.080 SD	SakaueKanai2021
+Blood cell	Neutrophil count	quantitative			82810	82810	0.017	2816	0.988	-0.025	0.018	0.16	0.104 SD	SakaueKanai2021
+ICD10 L	Urticaria	binary	9893	162190	172083	37297	0.018	6195	0.988	0.081	0.058	0.16	OR 1.16	SakaueKanai2021
+ICD10 I	Dilated cardiomyopathy	binary	417	177745	178162	1664	0.018	6414	0.988	-0.37	0.27	0.17	OR 2.04	SakaueKanai2021
+Blood cell	Eosinophil count	quantitative			93063	93063	0.017	3164	0.988	-0.023	0.017	0.17	0.098 SD	SakaueKanai2021
+ICD10 K	Gastric ulcer	binary	12650	161227	173877	46919	0.018	6260	0.988	-0.071	0.051	0.17	OR 1.14	SakaueKanai2021
+ICD10 N	Hunner-type interstitial cystitis	binary	144	41516	41660	574	0.017	1416	0.945	-0.65	0.47	0.17	OR 3.47	AkiyamaSonehara2023
+ICD10 I	Intracerebral hemorrhage	binary	1456	152022	153478	5769	0.018	5525	0.988	0.19	0.14	0.17	OR 1.46	SakaueKanai2021
+ICD10 M	Polymyositis	binary	58	175599	175657	232	0.018	6324	0.988	0.96	0.7	0.17	OR 6.71	SakaueKanai2021
+Kidney-related	Blood urea nitrogen	quantitative			148767	148767	0.018	5356	0.988	0.017	0.013	0.18	0.075 SD	SakaueKanai2021
+Metabolic	HDL-cholesterol	quantitative			74970	74970	0.018	2699	0.988	-0.024	0.018	0.18	0.106 SD	SakaueKanai2021
+ICD10 C	Lung cancer	binary	4444	174282	178726	17334	0.018	6434	0.988	-0.11	0.085	0.18	OR 1.25	SakaueKanai2021
+ICD10 G	Myasthenia gravis	binary	81	178630	178711	324	0.018	6434	0.988	0.81	0.61	0.18	OR 5.01	SakaueKanai2021
+ICD10 G	Epilepsy	binary	2466	175788	178254	9728	0.018	6417	0.988	-0.14	0.11	0.19	OR 1.34	SakaueKanai2021
+ICD10 M	Rheumatoid arthritis (seropositive; East Asian meta-analysis; Ishigaki2022)	binary	8340	162608	170948	31732	0.017	5812	NA	-0.12	0.092	0.19	OR 1.18	Ishigaki2022
+ICD10 M	Rheumatoid arthritis (seropositive; multi-ancestry meta-analysis; Ishigaki2022)	binary	27448	240149	267597	98530	0.017	9098	NA	-0.12	0.092	0.19	OR 1.10	Ishigaki2022
+ICD10 I	Rheumatic fever	binary	152	170247	170399	607	0.018	6134	0.988	0.58	0.45	0.19	OR 3.24	SakaueKanai2021
+ICD10 L	Tatto	binary	224	178502	178726	895	0.018	6434	0.988	0.48	0.37	0.19	OR 2.64	SakaueKanai2021
+ATC N	Anilides	binary	4421	174305	178726	17247	0.018	6434	0.988	0.1	0.079	0.2	OR 1.25	SakaueKanai2021
+ICD10 R	Febrile seizure	binary	574	175272	175846	2289	0.018	6330	0.988	0.29	0.23	0.2	OR 1.83	SakaueKanai2021
+ICD10 M	Rheumatoid arthritis (seropositive + seronegative; East Asian meta-analysis; Ishigaki2022)	binary	11025	162608	173633	41300	0.017	5904	NA	-0.089	0.07	0.2	OR 1.16	Ishigaki2022
+ICD10 M	Rheumatoid arthritis (seropositive + seronegative; multi-ancestry meta-analysis; Ishigaki2022)	binary	35871	240149	276020	124837	0.017	9385	NA	-0.089	0.07	0.2	OR 1.09	Ishigaki2022
+ICD10 B	Ringworm	binary	692	178034	178726	2757	0.018	6434	0.988	-0.27	0.21	0.2	OR 1.74	SakaueKanai2021
+Electrolytes	Calcium	quantitative			83980	83980	0.018	3023	0.988	0.023	0.018	0.21	0.100 SD	SakaueKanai2021
+ICD10 O	Ectopic pregnancy	binary	605	82156	82761	2402	0.018	2979	0.988	0.28	0.22	0.21	OR 1.81	SakaueKanai2021
+ICD10 M	Systemic lupus erythematous	binary	317	175937	176254	1266	0.018	6345	0.988	0.38	0.31	0.21	OR 2.26	SakaueKanai2021
+Reproductive	Age at menopause	quantitative			53063	53063	0.018	1910	0.988	-0.027	0.022	0.22	0.126 SD	Kanai2021
+ICD10 H	Hearing loss, difficulty in hearing	binary	3400	175326	178726	13341	0.018	6434	0.988	-0.12	0.095	0.22	OR 1.29	SakaueKanai2021
+GxE	Height (GxE, conbination tests across environments)	quantitative			160330	160330	0.017	5451	NA	NA	NA	0.22	0.074 SD	Namba2026
+Blood cell	Lymphocyte count	quantitative			95717	95717	0.017	3254	0.988	-0.021	0.017	0.22	0.096 SD	SakaueKanai2021
+ICD10 I	Pericarditis	binary	89	177745	177834	356	0.018	6402	0.988	-0.7	0.57	0.22	OR 4.65	SakaueKanai2021
+Blood cell	Platelet count	quantitative			148623	148623	0.018	5350	0.988	0.015	0.012	0.22	0.075 SD	SakaueKanai2021
+ICD10 N	Pyelonephritis	binary	1811	175288	177099	7170	0.018	6376	0.988	0.16	0.13	0.22	OR 1.41	SakaueKanai2021
+Blood cell	White blood cell count	quantitative			154355	154355	0.018	5557	0.988	-0.016	0.013	0.22	0.074 SD	SakaueKanai2021
+ATC C	Vasodilators used in cardiac diseases	binary	17050	161676	178726	61694	0.018	6434	0.988	-0.056	0.046	0.23	OR 1.12	SakaueKanai2021
+ICD10 J	Asthma	binary	13015	162933	175948	48209	0.018	6334	0.988	-0.06	0.051	0.23	OR 1.14	SakaueKanai2021
+GxE	Dyslipidemia (GxE, conbination tests across environments)	binary	56163	110594	166757	148990	0.018	6003	NA	NA	NA	0.23	OR 1.08	Namba2026
+ICD10 O	Abortion	binary	136	82625	82761	543	0.018	2979	0.988	-0.56	0.48	0.24	OR 3.47	SakaueKanai2021
+ICD10 B	Chronic hepatitis B	binary	2234	169588	171822	8820	0.018	6186	0.988	-0.14	0.12	0.24	OR 1.36	SakaueKanai2021
+ICD10 I	Ischemic stroke	binary	22664	152022	174686	78894	0.018	6289	0.988	0.046	0.04	0.24	OR 1.11	SakaueKanai2021
+Other	Jomon proportion	quantitative			161155	161155	0.021	6769	NA	0.027	0.024	0.25	0.067 SD	Yamamoto2024
+GxE	Inorganic phosphorus (GxE, conbination tests across environments)	quantitative			44654	44654	0.018	1608	NA	NA	NA	0.25	0.137 SD	Namba2026
+ICD10 N	Acute glomerulonephritis	binary	443	174345	174788	1768	0.018	6292	0.988	0.29	0.26	0.26	OR 1.99	SakaueKanai2021
+ICD10 C	Breast cancer	binary	6325	73225	79550	23288	0.018	2864	0.988	0.083	0.074	0.26	OR 1.21	SakaueKanai2021
+ICD10 C	Brain tumor	binary	405	178321	178726	1616	0.018	6434	0.988	-0.3	0.27	0.26	OR 2.06	SakaueKanai2021
+ICD10 U	COVID19 aged less than 65	binary	1484	2377	3861	3654	0.018	139	0.9359999999999999	-0.22	0.19	0.26	OR 1.62	NamkoongEdahiro2022
+ATC C	Beta blocking agents	binary	20367	158359	178726	72184	0.018	6434	0.988	-0.046	0.042	0.27	OR 1.11	SakaueKanai2021
+ATC S	Antiglaucoma preparations and miotics	binary	5911	172815	178726	22862	0.018	6434	0.988	-0.079	0.071	0.27	OR 1.21	SakaueKanai2021
+GxE	Arrhythmia (GxE, conbination tests across environments)	binary	22386	144371	166757	77523	0.018	6003	NA	NA	NA	0.27	OR 1.11	Namba2026
+GxE	Body mass index (GxE, conbination tests across environments)	quantitative			159029	159029	0.017	5407	NA	NA	NA	0.27	0.075 SD	Namba2026
+ICD10 F	Depression	binary	836	177794	178630	3328	0.018	6431	0.988	0.21	0.19	0.27	OR 1.65	SakaueKanai2021
+ICD10 L	Metal allergy	binary	278	161777	162055	1110	0.018	5834	0.988	0.36	0.33	0.27	OR 2.39	SakaueKanai2021
+ICD10 J	Pollinosis	binary	18593	153666	172259	66345	0.018	6201	0.988	0.051	0.046	0.27	OR 1.12	SakaueKanai2021
+ICD10 J	Allergic rhinitis	binary	7897	153666	161563	30044	0.018	5816	0.988	0.071	0.066	0.28	OR 1.18	SakaueKanai2021
+ICD10 J	Nasal polyp	binary	160	151846	152006	639	0.018	5472	0.988	-0.47	0.43	0.28	OR 3.15	SakaueKanai2021
+Kidney-related	Estimated glomerular filtration rate (serum creatinine)	quantitative			154633	154633	0.018	5567	0.988	0.009	0.0083	0.28	0.074 SD	Kanai2021
+ATC M	Anti-inflammatory and antirheumatic products, non-steroids	binary	29694	149032	178726	99042	0.018	6434	0.988	0.036	0.034	0.29	OR 1.10	SakaueKanai2021
+Liver-related	Aspartate transaminase	quantitative			150068	150068	0.018	5402	0.988	-0.014	0.013	0.3	0.075 SD	SakaueKanai2021
+ICD10 C	All-cancer meta-analysis (BBJ)	binary	29753	150462	180215	99363	0.0006	216	NA	-0.037	0.0013	0.3	OR 1.65	Sato2023
+ICD10 H	Allergic conjunctivitis	binary	3900	174719	178619	15259	0.018	6430	0.988	0.093	0.09	0.3	OR 1.26	SakaueKanai2021
+Anthropometric	Body weight	quantitative			165419	165419	0.018	5955	0.988	-0.011	0.01	0.3	0.071 SD	SakaueKanai2021
+ICD10 K	Constipation	binary	397	176232	176629	1584	0.018	6359	0.988	-0.3	0.28	0.3	OR 2.07	SakaueKanai2021
+ICD10 M	Rheumatoid arthritis	binary	5348	173268	178616	20751	0.018	6430	0.988	-0.081	0.078	0.3	OR 1.22	SakaueKanai2021
+GxE	Red blood cell (GxE, conbination tests across environments)	quantitative			148683	148683	0.018	5353	NA	NA	NA	0.3	0.075 SD	Namba2026
+ICD10 K	Chronic pancreatitis	binary	457	177471	177928	1823	0.018	6405	0.988	-0.26	0.25	0.31	OR 1.97	SakaueKanai2021
+ICD10 K	Gastric polyp	binary	1337	158249	159586	5303	0.018	5745	0.988	-0.15	0.15	0.31	OR 1.49	SakaueKanai2021
+Metabolic	Total cholesterol	quantitative			135808	135808	0.018	4889	0.988	0.014	0.013	0.31	0.079 SD	SakaueKanai2021
+Liver-related	Alanine aminotransferase	quantitative			150545	150545	0.018	5420	0.988	0.013	0.013	0.32	0.075 SD	SakaueKanai2021
+Blood cell	Red blood cell count	quantitative			153512	153512	0.018	5526	0.988	0.011	0.012	0.33	0.074 SD	SakaueKanai2021
+ICD10 A	Typhoid fever	binary	257	178071	178328	1027	0.018	6420	0.988	-0.33	0.34	0.33	OR 2.47	SakaueKanai2021
+ICD10 M	Juvenile rheumatoid arthritis	binary	110	173268	173378	440	0.018	6242	0.988	-0.49	0.51	0.34	OR 3.99	SakaueKanai2021
+GxE	Aspartate aminotransferase (GxE, conbination tests across environments)	quantitative			137167	137167	0.018	4938	NA	NA	NA	0.35	0.078 SD	Namba2026
+ICD10 C	Gastric cancer	binary	7921	159201	167122	30182	0.018	6016	0.988	-0.06	0.065	0.36	OR 1.18	SakaueKanai2021
+ICD10 I	Subarachnoid hemorrhage	binary	1203	152022	153225	4774	0.018	5516	0.988	-0.14	0.16	0.36	OR 1.52	SakaueKanai2021
+ICD10 U	COVID19	binary	2393	3289	5682	5541	0.017	193	0.9359999999999999	-0.14	0.16	0.37	OR 1.49	NamkoongEdahiro2022
+ATC R	Adrenergics, inhalants	binary	5880	172846	178726	22746	0.018	6434	0.988	-0.062	0.072	0.39	OR 1.21	SakaueKanai2021
+ICD10 F	Insomnia	binary	389	177864	178253	1553	0.018	6417	0.988	-0.23	0.26	0.39	OR 2.09	SakaueKanai2021
+ICD10 L	Psoriasis vulgaris	binary	206	172289	172495	823	0.018	6210	0.988	0.33	0.39	0.39	OR 2.75	SakaueKanai2021
+ICD10 M	Sjogren's syndrome	binary	303	175599	175902	1210	0.018	6332	0.988	0.27	0.31	0.39	OR 2.30	SakaueKanai2021
+GxE	Uric acid (GxE, conbination tests across environments)	quantitative			112262	112262	0.018	4041	NA	NA	NA	0.39	0.087 SD	Namba2026
+ICD10 I	Angina pectoris	binary	14007	145158	159165	51097	0.018	5730	0.988	0.043	0.051	0.4	OR 1.14	SakaueKanai2021
+Blood cell	Hematocrit	quantitative			153015	153015	0.018	5509	0.988	0.01	0.012	0.4	0.074 SD	SakaueKanai2021
+Blood cell	Basophil count	quantitative			91908	91908	0.017	3125	0.988	-0.014	0.017	0.42	0.098 SD	SakaueKanai2021
+ICD10 M	Osteoporosis	binary	9794	168932	178726	37029	0.018	6434	0.988	0.047	0.059	0.42	OR 1.16	SakaueKanai2021
+ICD10 O	Pre-eclampsia	binary	123	81962	82085	491	0.018	2955	0.988	0.39	0.49	0.42	OR 3.70	SakaueKanai2021
+ATC H	Thyroid preparations	binary	3103	175623	178726	12197	0.018	6434	0.988	0.078	0.098	0.43	OR 1.30	SakaueKanai2021
+ICD10 A	Diphtheria infection	binary	541	170247	170788	2157	0.018	6148	0.988	-0.19	0.24	0.43	OR 1.87	SakaueKanai2021
+ICD10 K	Inguinal hernia	binary	1664	177062	178726	6594	0.018	6434	0.988	-0.11	0.14	0.43	OR 1.43	SakaueKanai2021
+ICD10 C	Skin cancer	binary	154	178572	178726	615	0.018	6434	0.988	0.35	0.44	0.43	OR 3.22	SakaueKanai2021
+GxE	Coronary artery disease (GxE, conbination tests across environments)	binary	30680	136077	166757	100142	0.018	6003	NA	NA	NA	0.45	OR 1.10	Namba2026
+ICD10 J	Pulmonary Fibrosis	binary	126	176974	177100	504	0.018	6376	0.988	-0.36	0.47	0.45	OR 3.64	SakaueKanai2021
+ICD10 I	Unstable angina pectoris	binary	5891	146214	152105	22651	0.018	5476	0.988	0.055	0.074	0.45	OR 1.21	SakaueKanai2021
+ATC L	Immunosuppressants	binary	3483	175243	178726	13660	0.018	6434	0.988	0.071	0.096	0.46	OR 1.28	SakaueKanai2021
+ICD10 C	Pharyngeal and laryngeal cancer	binary	300	178426	178726	1198	0.018	6434	0.988	0.23	0.32	0.46	OR 2.31	SakaueKanai2021
+ICD10 C	Cancer of hepatic bile ducts	binary	418	159201	159619	1668	0.018	5746	0.988	-0.19	0.27	0.47	OR 2.03	SakaueKanai2021
+GxE	Calcium (GxE, conbination tests across environments)	quantitative			80134	80134	0.017	2725	NA	NA	NA	0.47	0.105 SD	Namba2026
+ICD10 C	Cervical cancer	binary	967	60614	61581	3807	0.018	2217	0.988	0.13	0.17	0.47	OR 1.60	SakaueKanai2021
+ICD10 J	Pneumothorax	binary	692	176298	176990	2757	0.018	6372	0.988	-0.15	0.21	0.47	OR 1.74	SakaueKanai2021
+GxE	Systolic blood pressure (GxE, conbination tests across environments)	quantitative			147630	147630	0.018	5315	NA	NA	NA	0.47	0.075 SD	Namba2026
+GxE	Stroke (GxE, conbination tests across environments)	binary	21290	145467	166757	74288	0.018	6003	NA	NA	NA	0.47	OR 1.11	Namba2026
+ICD10 K	Cirrhosis	binary	2551	176175	178726	10058	0.018	6434	0.988	0.077	0.11	0.48	OR 1.34	SakaueKanai2021
+ICD10 H	Retinitis pigmentosa	binary	155	168903	169058	619	0.018	6086	0.988	-0.3	0.42	0.48	OR 3.21	SakaueKanai2021
+ICD10 K	Acute pancreatitis	binary	827	177471	178298	3293	0.018	6419	0.988	0.13	0.19	0.5	OR 1.66	SakaueKanai2021
+Electrolytes	Phosphate	quantitative			46848	46848	0.018	1687	0.988	-0.016	0.024	0.5	0.134 SD	Kanai2021
+ATC R	Glucocorticoids	binary	13102	165624	178726	48566	0.018	6434	0.988	-0.032	0.049	0.51	OR 1.14	SakaueKanai2021
+GxE	Mean Corpuscular hemoglobin concentration (GxE, conbination tests across environments)	quantitative			141484	141484	0.018	5093	NA	NA	NA	0.51	0.077 SD	Namba2026
+Blood cell	Monocyte count	quantitative			95119	95119	0.017	3234	0.988	0.011	0.017	0.51	0.097 SD	SakaueKanai2021
+ICD10 N	Neuropathic bladder	binary	308	178418	178726	1230	0.018	6434	0.988	0.2	0.31	0.52	OR 2.29	SakaueKanai2021
+ICD10 I	Peripheral arterial disease	binary	4112	173601	177713	16067	0.018	6398	0.988	-0.057	0.088	0.52	OR 1.26	SakaueKanai2021
+ICD10 J	Pneumonia	binary	7423	171303	178726	28459	0.018	6434	0.988	0.042	0.065	0.52	OR 1.19	SakaueKanai2021
+ICD10 E	Type 2 diabetes	binary	45383	132032	177415	135096	0.018	6387	0.988	-0.022	0.035	0.52	OR 1.08	SakaueKanai2021
+Kidney-related	Uric acids	quantitative			129405	129405	0.018	4659	0.988	-0.0086	0.013	0.52	0.081 SD	SakaueKanai2021
+ICD10 I	Cerebral aneurysm	binary	3132	152022	155154	12275	0.018	5586	0.988	-0.063	0.1	0.53	OR 1.30	SakaueKanai2021
+GxE	Hemoglobin (GxE, conbination tests across environments)	quantitative			148447	148447	0.018	5344	NA	NA	NA	0.53	0.075 SD	Namba2026
+ICD10 B	Herpes infection	binary	772	166603	167375	3074	0.018	6025	0.988	0.13	0.2	0.53	OR 1.69	SakaueKanai2021
+GxE	Low-density lipoprotein cholesterol (GxE, conbination tests across environments)	quantitative			102666	102666	0.018	3696	NA	NA	NA	0.53	0.090 SD	Namba2026
+ATC A	Drugs for peptic ulcer and gastro-esophageal reflux disease	binary	53363	125363	178726	149721	0.018	6434	0.988	-0.017	0.028	0.54	OR 1.08	SakaueKanai2021
+ICD10 L	Contact dermatitis	binary	247	161777	162024	986	0.018	5833	0.988	-0.21	0.34	0.54	OR 2.52	SakaueKanai2021
+ICD10 K	Ileus	binary	1771	176232	178003	7014	0.018	6408	0.988	0.08	0.13	0.54	OR 1.41	SakaueKanai2021
+ICD10 N	Nephrotic syndrome	binary	1314	177412	178726	5217	0.018	6434	0.988	0.094	0.15	0.54	OR 1.49	SakaueKanai2021
+GxE	Total colesterol (GxE, conbination tests across environments)	quantitative			133475	133475	0.018	4805	NA	NA	NA	0.54	0.079 SD	Namba2026
+GxE	Pulse pressure (GxE, conbination tests across environments)	quantitative			146960	146960	0.018	5291	NA	NA	NA	0.55	0.076 SD	Namba2026
+GxE	Estimated glomerular filtration rate (GxE, conbination tests across environments)	quantitative			144629	144629	0.018	5207	NA	NA	NA	0.55	0.076 SD	Namba2026
+ICD10 E	Hyperthyroidism	binary	994	172656	173650	3953	0.018	6251	0.988	0.1	0.17	0.56	OR 1.59	SakaueKanai2021
+GxE	Triglyceride (GxE, conbination tests across environments)	quantitative			122765	122765	0.018	4420	NA	NA	NA	0.56	0.083 SD	Namba2026
+ICD10 I	Atrial flutter/fibrillation	binary	4150	155540	159690	16169	0.018	5749	0.988	0.049	0.088	0.57	OR 1.26	SakaueKanai2021
+GxE	Mean corpuscular hemoglobin (GxE, conbination tests across environments)	quantitative			137833	137833	0.018	4962	NA	NA	NA	0.57	0.078 SD	Namba2026
+ICD10 N	Urolithiasis	binary	11699	167027	178726	43733	0.018	6434	0.988	0.031	0.054	0.57	OR 1.15	SakaueKanai2021
+ICD10 N	Uterine prolapse	binary	423	82338	82761	1683	0.018	2979	0.988	0.15	0.26	0.57	OR 2.03	SakaueKanai2021
+ICD10 E	Diabetic nephropathy	binary	220	132764	132984	879	0.018	4787	0.988	0.2	0.37	0.58	OR 2.66	SakaueKanai2021
+ICD10 I	Hypertrophic cardiomyopathy	binary	383	177745	178128	1529	0.018	6413	0.988	-0.15	0.28	0.58	OR 2.10	SakaueKanai2021
+ICD10 K	Colon polyp	binary	4768	166052	170820	18540	0.018	6150	0.988	-0.044	0.082	0.59	OR 1.24	SakaueKanai2021
+ICD10 G	Facial nerve palsy (Bell's palsy)	binary	343	178191	178534	1369	0.018	6427	0.988	-0.16	0.3	0.59	OR 2.19	SakaueKanai2021
+ICD10 E	Grave's disease	binary	2809	172656	175465	11056	0.018	6317	0.988	0.058	0.11	0.59	OR 1.32	SakaueKanai2021
+ICD10 J	Pulmonary alveolar proteinosis	binary	198	395	593	528	0.014	17	0.86	0.36	0.67	0.59	OR 4.17	Sakaue2021
+ICD10 J	Pneumoconiosis	binary	85	176974	177059	340	0.018	6374	0.988	-0.32	0.59	0.59	OR 4.82	SakaueKanai2021
+ATC C	HMG CoA reductase inhibitors	binary	33295	145431	178726	108370	0.018	6434	0.988	-0.018	0.035	0.6	OR 1.09	SakaueKanai2021
+ICD10 I	Cardiac valvular disease	binary	1995	176731	178726	7891	0.018	6434	0.988	-0.065	0.12	0.6	OR 1.39	SakaueKanai2021
+Blood cell	Mean corpuscular hemoglobin	quantitative			128028	128028	0.018	4609	0.988	-0.0072	0.014	0.6	0.081 SD	SakaueKanai2021
+ICD10 G	Neuromyelitis optica spectrum disorder	binary	240	50578	50818	955	0.017	1728	NA	-0.18	0.35	0.6	OR 2.62	YataSatoOgawa2025
+ICD10 F	Substance dependence	binary	118	178608	178726	472	0.018	6434	0.988	-0.26	0.5	0.6	OR 3.80	SakaueKanai2021
+ICD10 J	Bronchitis	binary	1465	170000	171465	5810	0.018	6173	0.988	0.073	0.14	0.61	OR 1.46	SakaueKanai2021
+GxE	C-reactive protein (GxE, conbination tests across environments)	quantitative			74514	74514	0.017	2533	NA	NA	NA	0.61	0.109 SD	Namba2026
+GxE	Platelet (GxE, conbination tests across environments)	quantitative			141084	141084	0.018	5079	NA	NA	NA	0.61	0.077 SD	Namba2026
+ICD10 K	Ulcerative colitis	binary	314	178375	178689	1254	0.018	6433	0.988	-0.15	0.31	0.61	OR 2.27	SakaueKanai2021
+ICD10 S	Compression_ fracture	binary	2856	175870	178726	11241	0.018	6434	0.988	0.051	0.1	0.62	OR 1.31	SakaueKanai2021
+ICD10 C	Endometrial cancer	binary	1200	60614	61814	4707	0.018	2225	0.988	-0.08	0.16	0.62	OR 1.53	SakaueKanai2021
+ICD10 E	Type 1 diabetes	binary	1219	132032	133251	4831	0.018	4797	0.988	0.076	0.15	0.62	OR 1.52	SakaueKanai2021
+ICD10 I	Ventricular arrhythmia	binary	1673	155540	157213	6621	0.018	5660	0.988	0.065	0.13	0.62	OR 1.43	SakaueKanai2021
+ATC C	Diuretics	binary	22356	156370	178726	78238	0.018	6434	0.988	-0.019	0.04	0.63	OR 1.11	SakaueKanai2021
+Anthropometric	Body mass index	quantitative			163835	163835	0.018	5898	0.988	-0.0058	0.012	0.63	0.072 SD	SakaueKanai2021
+GxE	Eosinophil (%) (GxE, conbination tests across environments)	quantitative			89379	89379	0.017	3039	NA	NA	NA	0.63	0.100 SD	Namba2026
+Metabolic	LDL-cholesterol	quantitative			72866	72866	0.018	2623	0.988	0.0087	0.018	0.63	0.107 SD	SakaueKanai2021
+ICD10 C	Ovarian cancer	binary	843	60614	61457	3326	0.018	2212	0.988	0.091	0.19	0.63	OR 1.65	SakaueKanai2021
+Protein	Non-albumin protein	quantitative			117608	117608	0.018	4234	0.988	-0.0071	0.015	0.64	0.085 SD	Kanai2021
+ICD10 L	Atopic dermatitis	binary	4296	163807	168103	16745	0.018	6052	0.988	-0.044	0.096	0.65	OR 1.25	SakaueKanai2021
+ICD10 N	Chronic glomerulonephritis	binary	210	174345	174555	839	0.018	6284	0.988	-0.17	0.38	0.65	OR 2.72	SakaueKanai2021
+ATC N	Salicylic acid and derivatives	binary	41461	137265	178726	127371	0.018	6434	0.988	0.014	0.032	0.66	OR 1.08	SakaueKanai2021
+ICD10 H	Glaucoma	binary	8448	168903	177351	32182	0.018	6385	0.988	-0.027	0.061	0.66	OR 1.18	SakaueKanai2021
+Blood pressure	Pulse pressure	quantitative			145445	145445	0.018	5236	0.988	0.0057	0.013	0.66	0.076 SD	SakaueKanai2021
+ICD10 I	Stable angina pectoris	binary	18833	146214	165047	66736	0.018	5942	0.988	0.02	0.045	0.66	OR 1.12	SakaueKanai2021
+Liver-related	Total Bilirubin	quantitative			124341	124341	0.018	4476	0.988	0.0064	0.014	0.66	0.082 SD	SakaueKanai2021
+ATC B	Antithrombotic agents	binary	54220	124506	178726	151085	0.018	6434	0.988	0.013	0.03	0.67	OR 1.08	SakaueKanai2021
+ICD10 S	Achilles tendon rupture	binary	312	175979	176291	1246	0.018	6346	0.988	-0.13	0.31	0.67	OR 2.27	SakaueKanai2021
+ICD10 M	Behçet's disease	binary	78	171966	172044	312	0.018	6194	0.988	-0.26	0.61	0.67	OR 5.16	SakaueKanai2021
+ICD10 J	Chronic bronchitis	binary	271	161803	162074	1082	0.018	5835	0.988	0.14	0.33	0.67	OR 2.41	SakaueKanai2021
+ICD10 C	Intracranial germ cell tumors	binary	133	762	895	453	0.019	34	0.87	-0.24	0.56	0.67	OR 3.77	Sonehara2022
+ICD10 N	Recurrent pregnancy loss	binary	1728	24315	26043	6453	0.017	885	0.987	-0.063	0.15	0.67	OR 1.45	SoneharaYano2024
+ICD10 I	Coronary artery disease	binary	32512	146214	178726	106391	0.018	6434	0.988	0.015	0.037	0.68	OR 1.09	Kanai2021
+Liver-related	γ-glutamyl transpeptidase	quantitative			133471	133471	0.018	4805	0.988	-0.0054	0.013	0.68	0.079 SD	SakaueKanai2021
+ICD10 L	Keloid	binary	1055	177671	178726	4195	0.018	6434	0.988	0.07	0.17	0.68	OR 1.56	SakaueKanai2021
+GxE	Alanine aminotransferase (GxE, conbination tests across environments)	quantitative			137793	137793	0.018	4961	NA	NA	NA	0.69	0.078 SD	Namba2026
+ICD10 E, M	Autoimmune multi-trait (BBJ)	binary	5020	142192	147212	19395	0.017	5005	0.987	-0.03	0.0064	0.7	OR 1.24	Shirai2022
+ICD10 I	Unruptured cerebral aneurysm	binary	91	152022	152113	364	0.018	5476	0.988	0.21	0.55	0.7	OR 4.57	SakaueKanai2021
+ICD10 C	Hepatic cancer	binary	2122	159201	161323	8376	0.018	5808	0.988	-0.048	0.12	0.7	OR 1.37	SakaueKanai2021
+ICD10 A	Pulmonary tuberculosis	binary	7800	170871	178671	29838	0.018	6432	0.988	0.024	0.064	0.7	OR 1.18	SakaueKanai2021
+GxE	Serum creatinine (GxE, conbination tests across environments)	quantitative			143709	143709	0.018	5174	NA	NA	NA	0.7	0.076 SD	Namba2026
+ICD10 G	Carpal tunnel syndrome	binary	192	178534	178726	767	0.018	6434	0.988	-0.14	0.38	0.71	OR 2.85	SakaueKanai2021
+GxE	Urolithiasis (GxE, conbination tests across environments)	binary	11755	155002	166757	43705	0.018	6003	NA	NA	NA	0.71	OR 1.15	Namba2026
+ICD10 I	Cardiomegaly	binary	743	177983	178726	2960	0.018	6434	0.988	-0.07	0.2	0.72	OR 1.70	SakaueKanai2021
+Metabolic	Glucose	quantitative			133336	133336	0.018	4800	0.988	0.0046	0.013	0.72	0.079 SD	SakaueKanai2021
+GxE	Total protein (GxE, conbination tests across environments)	quantitative			113854	113854	0.017	3871	NA	NA	NA	0.72	0.088 SD	Namba2026
+ICD10 I	Aortic aneurysm	binary	1155	173601	174756	4589	0.018	6291	0.988	-0.057	0.16	0.73	OR 1.53	SakaueKanai2021
+GxE	Alkaline phosphatase (GxE, conbination tests across environments)	quantitative			105711	105711	0.017	3594	NA	NA	NA	0.73	0.092 SD	Namba2026
+ICD10 J	Pleurisy	binary	541	176974	177515	2157	0.018	6391	0.988	0.081	0.23	0.73	OR 1.87	SakaueKanai2021
+ICD10 C	Prostate cancer	binary	5672	84660	90332	21263	0.018	3252	0.988	-0.028	0.08	0.73	OR 1.22	SakaueKanai2021
+ATC C	Calcium channel blockers	binary	49327	129399	178726	142853	0.018	6434	0.988	-0.01	0.031	0.74	OR 1.08	SakaueKanai2021
+ATC N	Antidepressants	binary	3288	175438	178726	12910	0.018	6434	0.988	0.031	0.093	0.74	OR 1.29	SakaueKanai2021
+ICD10 H	Uveitis	binary	125	174600	174725	500	0.018	6290	0.988	0.16	0.49	0.74	OR 3.66	SakaueKanai2021
+ICD10 O	Cesarian section	binary	451	82310	82761	1794	0.018	2979	0.988	0.08	0.26	0.75	OR 1.98	SakaueKanai2021
+ICD10 K	Gall bladder polyp	binary	843	167459	168302	3355	0.018	6059	0.988	0.057	0.19	0.76	OR 1.65	SakaueKanai2021
+ICD10 S	Head injury	binary	2440	176286	178726	9627	0.018	6434	0.988	0.034	0.11	0.76	OR 1.34	SakaueKanai2021
+ICD10 K	Cholelithiasis	binary	9305	168253	177558	35269	0.018	6392	0.988	0.017	0.059	0.77	OR 1.17	SakaueKanai2021
+ICD10 N	Endometriosis	binary	1786	80975	82761	6990	0.018	2979	0.988	0.038	0.13	0.77	OR 1.41	SakaueKanai2021
+ICD10 G	Sleep apnea syndrome	binary	473	177864	178337	1887	0.018	6420	0.988	-0.072	0.25	0.77	OR 1.95	SakaueKanai2021
+Protein	Total protein	quantitative			133321	133321	0.018	4800	0.988	-0.0042	0.014	0.77	0.079 SD	SakaueKanai2021
+Protein	Albumin/Globulin ratio	quantitative			117733	117733	0.018	4238	0.988	-0.0041	0.015	0.78	0.084 SD	Kanai2021
+ICD10 I	Chronic heart failure	binary	10540	168186	178726	39674	0.018	6434	0.988	-0.015	0.055	0.78	OR 1.16	SakaueKanai2021
+ICD10 D	Idiopathic thrombocytopenic purpura	binary	168	178558	178726	671	0.018	6434	0.988	-0.12	0.43	0.78	OR 3.06	SakaueKanai2021
+ICD10 C	Malignant tumor	binary	39564	122481	162045	119617	0.018	5834	0.988	-0.0091	0.033	0.78	OR 1.09	Kanai2021
+ICD10 I	Varicose	binary	474	178252	178726	1891	0.018	6434	0.988	-0.072	0.25	0.78	OR 1.95	SakaueKanai2021
+Protein	Albumin	quantitative			120539	120539	0.017	4098	0.988	-0.0037	0.014	0.79	0.086 SD	SakaueKanai2021
+GxE	Monocyte (%) (GxE, conbination tests across environments)	quantitative			90379	90379	0.017	3073	NA	NA	NA	0.79	0.099 SD	Namba2026
+Blood pressure	Diastolic blood pressure	quantitative			145515	145515	0.018	5239	0.988	-0.0033	0.013	0.8	0.076 SD	SakaueKanai2021
+ICD10 I	Esophageal varix	binary	264	177516	177780	1054	0.018	6400	0.988	0.083	0.33	0.8	OR 2.44	SakaueKanai2021
+ICD10 J, L	Allergy multi-trait (BBJ)	binary	14733	142192	156925	53399	0.017	5335	0.987	0.012	0.0025	0.81	OR 1.14	Shirai2022
+GxE	Gamma glutamyl transferase (GxE, conbination tests across environments)	quantitative			124352	124352	0.018	4477	NA	NA	NA	0.81	0.082 SD	Namba2026
+ICD10 D	Iron deficiency anemia	binary	4618	174057	178675	17995	0.018	6432	0.988	-0.02	0.082	0.81	OR 1.24	SakaueKanai2021
+ICD10 B	Zoster infection	binary	2209	166603	168812	8720	0.018	6077	0.988	-0.028	0.12	0.81	OR 1.36	SakaueKanai2021
+ATC N	Antimigraine preparations	binary	387	178339	178726	1545	0.018	6434	0.988	0.063	0.27	0.82	OR 2.09	SakaueKanai2021
+GxE	Asthma (GxE, conbination tests across environments)	binary	12658	154099	166757	46789	0.018	6003	NA	NA	NA	0.82	OR 1.14	Namba2026
+ICD10 H	Cataract	binary	38194	140532	178726	120128	0.018	6434	0.988	-0.0076	0.034	0.82	OR 1.09	SakaueKanai2021
+GxE	Neutrophil (%) (GxE, conbination tests across environments)	quantitative			82392	82392	0.017	2801	NA	NA	NA	0.82	0.104 SD	Namba2026
+ICD10 F	Schizophrenia	binary	99	177794	177893	396	0.018	6404	0.988	-0.12	0.55	0.82	OR 4.29	SakaueKanai2021
+Kidney-related	Serum creatinine	quantitative			150266	150266	0.018	5410	0.988	-0.0025	0.011	0.82	0.075 SD	SakaueKanai2021
+ICD10 K	Cholecystitis	binary	1860	168253	170113	7359	0.018	6124	0.988	-0.024	0.13	0.85	OR 1.40	SakaueKanai2021
+ICD10 H	Retinal detachment	binary	1389	168903	170292	5511	0.018	6131	0.988	0.027	0.15	0.85	OR 1.48	SakaueKanai2021
+ICD10 D	Sarcoidosis	binary	220	177667	177887	879	0.018	6404	0.988	-0.07	0.37	0.85	OR 2.66	SakaueKanai2021
+GxE	White blood cell (GxE, conbination tests across environments)	quantitative			145854	145854	0.018	5251	NA	NA	NA	0.85	0.076 SD	Namba2026
+ICD10 K	Gastroesophageal reflux disease	binary	948	177516	178464	3772	0.018	6425	0.988	0.032	0.18	0.86	OR 1.60	SakaueKanai2021
+GxE	Lymphocyte (%) (GxE, conbination tests across environments)	quantitative			91473	91473	0.017	3110	NA	NA	NA	0.86	0.099 SD	Namba2026
+GxE	Blood sugar (random glucose) (GxE, conbination tests across environments)	quantitative			72717	72717	0.018	2618	NA	NA	NA	0.87	0.108 SD	Namba2026
+ICD10 N	Acute renal failure	binary	465	174345	174810	1855	0.018	6293	0.988	-0.039	0.25	0.88	OR 1.96	SakaueKanai2021
+ICD10 M	Back pain	binary	1732	176994	178726	6861	0.018	6434	0.988	-0.02	0.13	0.88	OR 1.42	SakaueKanai2021
+ICD10 J	Chronic obstructive pulmonary disease	binary	4017	162653	166670	15681	0.018	6000	0.988	0.013	0.088	0.88	OR 1.26	SakaueKanai2021
+ICD10 N	Ovarian cyst	binary	2896	79865	82761	11179	0.018	2979	0.988	0.016	0.1	0.88	OR 1.32	SakaueKanai2021
+ICD10 M	Autoimmune disease	binary	6326	172400	178726	24408	0.018	6434	0.988	0.0095	0.072	0.89	OR 1.20	Kanai2021
+ICD10 J	Pediatric asthma	binary	547	161803	162350	2181	0.018	5845	0.988	0.032	0.24	0.89	OR 1.86	SakaueKanai2021
+Blood pressure	Systolic blood pressure	quantitative			145505	145505	0.018	5238	0.988	0.0017	0.013	0.89	0.076 SD	SakaueKanai2021
+Metabolic	Triglycerides	quantitative			111667	111667	0.018	4020	0.988	-0.0021	0.015	0.89	0.087 SD	SakaueKanai2021
+ICD10 N	Mastopathy	binary	575	82186	82761	2284	0.018	2979	0.988	-0.03	0.23	0.9	OR 1.83	SakaueKanai2021
+ICD10 A	Nontuberculous Mycobacterial infection	binary	64	172320	172384	256	0.018	6206	0.988	-0.085	0.67	0.9	OR 6.13	SakaueKanai2021
+GxE	High-density lipoprotein cholesterol (GxE, conbination tests across environments)	quantitative			101023	101023	0.018	3637	NA	NA	NA	0.91	0.091 SD	Namba2026
+Blood pressure	Mean arterial pressure	quantitative			145502	145502	0.018	5238	0.988	-0.0014	0.013	0.91	0.076 SD	SakaueKanai2021
+ICD10 G	Myasthenia gravis	binary	1434	42913	44347	5551	0.018	1596	0.988	-0.016	0.15	0.91	OR 1.48	Ueda2026
+ICD10 I	Myocardial infarction	binary	14992	146214	161206	54391	0.018	5803	0.988	-0.0056	0.051	0.91	OR 1.13	SakaueKanai2021
+GxE	Type 2 diabetes (GxE, conbination tests across environments)	binary	39047	121475	160522	118195	0.018	5779	NA	NA	NA	0.91	OR 1.09	Namba2026
+Reproductive	Age at menarche	quantitative			70394	70394	0.018	2534	0.988	0.0016	0.016	0.92	0.109 SD	Kanai2021
+ICD10 C	Colorectal cancer	binary	8305	159386	167691	31575	0.018	6037	0.988	0.0065	0.064	0.92	OR 1.18	SakaueKanai2021
+ICD10 J	Bronchiectasis	binary	241	161803	162044	963	0.018	5834	0.988	-0.029	0.35	0.93	OR 2.55	SakaueKanai2021
+ATC R	Antihistamines for systemic use	binary	10163	168563	178726	38340	0.018	6434	0.988	0.004	0.055	0.94	OR 1.16	SakaueKanai2021
+ICD10 K	Autoimmune hepatitis	binary	85	166529	166614	340	0.018	5998	0.988	0.04	0.59	0.95	OR 4.82	SakaueKanai2021
+ICD10 A	Dysentery	binary	411	178071	178482	1640	0.018	6425	0.988	0.019	0.27	0.95	OR 2.05	SakaueKanai2021
+ICD10 G	Parkinson's disease	binary	340	175788	176128	1357	0.018	6341	0.988	-0.017	0.29	0.95	OR 2.20	SakaueKanai2021
+GxE	Mean corpuscular volume (GxE, conbination tests across environments)	quantitative			138332	138332	0.018	4980	NA	NA	NA	0.96	0.078 SD	Namba2026
+ICD10 K	Chronic gastritis	binary	744	177982	178726	2964	0.018	6434	0.988	-0.0075	0.2	0.97	OR 1.70	SakaueKanai2021
+ICD10 C	Pancreatic cancer	binary	499	159201	159700	1990	0.018	5749	0.988	-0.011	0.25	0.97	OR 1.92	SakaueKanai2021
+Metabolic	HbA1c	quantitative			71221	71221	0.018	2564	0.988	0.00047	0.016	0.98	0.109 SD	SakaueKanai2021
+ICD10 E, J, L, M	Autoimmune & Allergy multi-trait (BBJ)	binary	19609	142192	161801	68930	0.017	5501	0.987	0.00052	0.0019	0.99	OR 1.12	Shirai2022
+GxE	Blood urea nitrogen (GxE, conbination tests across environments)	quantitative			140891	140891	0.018	5072	NA	NA	NA	0.99	0.077 SD	Namba2026
+ICD10 J	Tonsillitis	binary	420	151846	152266	1675	0.018	5482	0.988	-0.0042	0.27	0.99	OR 2.03	SakaueKanai2021
+ATC N	Opioids	binary	3566	175160	178726	13979	0.018	6434	0.988	0.00036	0.091	1.0	OR 1.28	SakaueKanai2021
